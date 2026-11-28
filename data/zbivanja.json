@@ -1,6 +1,10 @@
 {
-  "generated_at": "2026-11-28T19:01:20.680Z",
+  "generated_at": "2026-11-28T20:01:19.831Z",
   "stats": {
+    "muzika.hr": {
+      "ok": true,
+      "count": 25
+    },
     "Mochvara": {
       "ok": true,
       "count": 11
@@ -17,10 +21,6 @@
       "ok": true,
       "count": 1
     },
-    "muzika.hr": {
-      "ok": true,
-      "count": 25
-    },
     "ZeKaeM": {
       "ok": true,
       "count": 1
@@ -28,6 +28,10 @@
     "Komedija": {
       "ok": true,
       "count": 0
+    },
+    "HNK Zagreb": {
+      "ok": true,
+      "count": 113
     },
     "Kerempuh": {
       "ok": true,
@@ -40,28 +44,9 @@
     "Trešnja": {
       "ok": true,
       "count": 0
-    },
-    "HNK Zagreb": {
-      "ok": true,
-      "count": 113
     }
   },
   "concerts": [
-    {
-      "id": "dc7c572c25",
-      "title": "Clan of Xymox u Tvornici kulture",
-      "venue": "Tvornica kulture Šubićeva 2",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "concert",
-      "date_iso": "2026-11-13T20:00:00",
-      "date_display": "pet, 13. 11. 2026.",
-      "time": "20:00",
-      "link": "https://www.muzika.hr/event/clan-of-xymox-u-tvornici-kulture/",
-      "source": "muzika.hr",
-      "is_new": false,
-      "first_seen": "2026-11-10T16:01:23.966Z"
-    },
     {
       "id": "d9b87bd1cf",
       "title": "RØLØ, Tidal Pull i Turbo Trans Turisti",
@@ -3154,21 +3139,6 @@
     }
   ],
   "theater": [
-    {
-      "id": "6fd7b1c8fc",
-      "title": "William Shakespeare Richard III.",
-      "venue": "HNK Zagreb",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "theater",
-      "date_iso": "2026-11-13T19:30:00",
-      "date_display": "pet, 13. 11. 2026.",
-      "time": "19:30",
-      "link": "https://hnk.hr/hr/drama/predstave/richard-iii/#13.11.19.30",
-      "source": "HNK Zagreb",
-      "is_new": false,
-      "first_seen": "2026-08-27T14:01:12.544Z"
-    },
     {
       "id": "be6dc8f315",
       "title": "Cyrano de Bergerac",
