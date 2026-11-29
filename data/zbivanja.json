@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T21:56:06.731Z",
+  "generated_at": "2026-11-29T06:01:17.964Z",
   "stats": {
     "Mochvara": {
       "ok": true,
@@ -25,11 +25,15 @@
       "ok": true,
       "count": 59
     },
+    "Trešnja": {
+      "ok": true,
+      "count": 0
+    },
     "Tvornica": {
       "ok": true,
       "count": 1
     },
-    "Trešnja": {
+    "Kerempuh": {
       "ok": true,
       "count": 0
     },
@@ -37,31 +41,12 @@
       "ok": true,
       "count": 0
     },
-    "Kerempuh": {
-      "ok": true,
-      "count": 0
-    },
     "HNK Zagreb": {
       "ok": true,
-      "count": 113
+      "count": 108
     }
   },
   "concerts": [
-    {
-      "id": "d5d17bbcb3",
-      "title": "Majmuniranje – indie party",
-      "venue": "Mochvara",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "concert",
-      "date_iso": "2026-11-13T23:00:00",
-      "date_display": "pet, 13. 11. 2026.",
-      "time": "23:00",
-      "link": "https://mochvara.hr/event-detail/6af0a60f5b67d31433d22702/",
-      "source": "Mochvara",
-      "is_new": false,
-      "first_seen": "2026-11-09T23:37:38.909Z"
-    },
     {
       "id": "751ec2610f",
       "title": "Razgled kazališta 166 sezona iza kulisa – kombinirani razgled HNK-a i HNK2",
@@ -2418,6 +2403,21 @@
       "first_seen": "2026-11-15T21:01:21.957Z"
     },
     {
+      "id": "bb2b63d3b5",
+      "title": "Josipa Lisac",
+      "venue": "Vatroslav Lisinski Trg Stjepana Radića 4",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "concert",
+      "date_iso": "2026-12-23T00:00:00",
+      "date_display": "sri, 23. 12. 2026.",
+      "time": null,
+      "link": "https://www.muzika.hr/event/josipa-lisac-15/",
+      "source": "muzika.hr",
+      "is_new": true,
+      "first_seen": "2026-11-29T06:01:17.964Z"
+    },
+    {
       "id": "4e638c0950",
       "title": "Petar Iljič Čajkovski — Rudolf Nurejev Orašar",
       "venue": "HNK Zagreb",
@@ -2431,6 +2431,21 @@
       "source": "HNK Zagreb",
       "is_new": false,
       "first_seen": "2026-10-27T16:01:26.594Z"
+    },
+    {
+      "id": "c2a1984970",
+      "title": "Indira Forza u Areni Zagreb",
+      "venue": "Areni Zagreb Arena Zagreb Lanište bb",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "concert",
+      "date_iso": "2026-12-23T20:00:00",
+      "date_display": "sri, 23. 12. 2026.",
+      "time": "20:00",
+      "link": "https://www.muzika.hr/event/indira-forza-arena-zagreb-2026/",
+      "source": "muzika.hr",
+      "is_new": true,
+      "first_seen": "2026-11-29T06:01:17.964Z"
     },
     {
       "id": "11a7014f78",
@@ -2461,6 +2476,21 @@
       "source": "HNK Zagreb",
       "is_new": false,
       "first_seen": "2026-11-15T21:01:21.957Z"
+    },
+    {
+      "id": "d99fb982c6",
+      "title": "Zadruga",
+      "venue": "Grada Vukovara 68",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "concert",
+      "date_iso": "2026-12-26T21:00:00",
+      "date_display": "sub, 26. 12. 2026.",
+      "time": "21:00",
+      "link": "https://www.muzika.hr/event/zadruga-boogaloo-zagreb-2026/",
+      "source": "muzika.hr",
+      "is_new": true,
+      "first_seen": "2026-11-29T06:01:17.964Z"
     },
     {
       "id": "be07c05b31",
@@ -3124,36 +3154,6 @@
     }
   ],
   "theater": [
-    {
-      "id": "be6dc8f315",
-      "title": "Cyrano de Bergerac",
-      "venue": "Gavella",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "theater",
-      "date_iso": "2026-11-14T00:00:00",
-      "date_display": "sub, 14. 11. 2026.",
-      "time": null,
-      "link": "https://www.gavella.hr/predstave/aktualne-predstave/cyrano-de-bergerac",
-      "source": "Gavella",
-      "is_new": false,
-      "first_seen": "2026-09-14T15:01:15.174Z"
-    },
-    {
-      "id": "3fa4001e20",
-      "title": "Rondo",
-      "venue": "Gavella",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "theater",
-      "date_iso": "2026-11-14T00:00:00",
-      "date_display": "sub, 14. 11. 2026.",
-      "time": null,
-      "link": "https://www.gavella.hr/predstave/aktualne-predstave/rondo",
-      "source": "Gavella",
-      "is_new": false,
-      "first_seen": "2026-09-14T15:01:15.174Z"
-    },
     {
       "id": "29827b8cd9",
       "title": "William Shakespeare Richard III.",
@@ -5137,5 +5137,5 @@
       "first_seen": "2026-11-27T23:47:42.832Z"
     }
   ],
-  "new_count": 3
+  "new_count": 6
 }
