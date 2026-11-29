@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T18:01:20.124Z",
+  "generated_at": "2026-11-29T19:01:22.315Z",
   "stats": {
     "Mochvara": {
       "ok": true,
@@ -9,13 +9,13 @@
       "ok": true,
       "count": 0
     },
-    "Tvornica": {
-      "ok": true,
-      "count": 1
-    },
     "Gavella": {
       "ok": true,
       "count": 59
+    },
+    "Tvornica": {
+      "ok": true,
+      "count": 1
     },
     "muzika.hr": {
       "ok": true,
@@ -37,13 +37,13 @@
       "ok": true,
       "count": 0
     },
-    "HNK Zagreb": {
-      "ok": true,
-      "count": 108
-    },
     "Trešnja": {
       "ok": true,
       "count": 0
+    },
+    "HNK Zagreb": {
+      "ok": true,
+      "count": 108
     }
   },
   "concerts": [
@@ -1559,7 +1559,7 @@
       "time": "20:00",
       "link": "https://mochvara.hr/event-detail/6aba39cd285befa19b3eba6d/",
       "source": "Mochvara",
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-11-29T18:01:20.124Z"
     },
     {
@@ -5107,5 +5107,5 @@
       "first_seen": "2026-11-27T23:47:42.832Z"
     }
   ],
-  "new_count": 4
+  "new_count": 3
 }
