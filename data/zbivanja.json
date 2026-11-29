@@ -1,7 +1,35 @@
 {
-  "generated_at": "2026-11-29T17:01:24.894Z",
+  "generated_at": "2026-11-29T18:01:20.124Z",
   "stats": {
     "Mochvara": {
+      "ok": true,
+      "count": 11
+    },
+    "Lisinski": {
+      "ok": true,
+      "count": 0
+    },
+    "Tvornica": {
+      "ok": true,
+      "count": 1
+    },
+    "Gavella": {
+      "ok": true,
+      "count": 59
+    },
+    "muzika.hr": {
+      "ok": true,
+      "count": 25
+    },
+    "ZeKaeM": {
+      "ok": true,
+      "count": 1
+    },
+    "Komedija": {
+      "ok": true,
+      "count": 0
+    },
+    "Kerempuh": {
       "ok": true,
       "count": 0
     },
@@ -9,74 +37,16 @@
       "ok": true,
       "count": 0
     },
-    "muzika.hr": {
+    "HNK Zagreb": {
       "ok": true,
-      "count": 25
-    },
-    "Lisinski": {
-      "ok": true,
-      "count": 0
-    },
-    "Gavella": {
-      "ok": true,
-      "count": 59
-    },
-    "Tvornica": {
-      "ok": true,
-      "count": 1
-    },
-    "Kerempuh": {
-      "ok": true,
-      "count": 0
-    },
-    "ZeKaeM": {
-      "ok": true,
-      "count": 0
+      "count": 108
     },
     "Trešnja": {
       "ok": true,
       "count": 0
-    },
-    "Komedija": {
-      "ok": true,
-      "count": 0
-    },
-    "HNK Zagreb": {
-      "ok": true,
-      "count": 108
     }
   },
   "concerts": [
-    {
-      "id": "27747e11d0",
-      "title": "Joe Masteroff — John Kander — Fred Ebb CABARET",
-      "venue": "HNK Zagreb",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "concert",
-      "date_iso": "2026-11-14T18:00:00",
-      "date_display": "sub, 14. 11. 2026.",
-      "time": "18:00",
-      "link": "https://hnk.hr/hr/hnk2/cabaret/#14.11.18.00",
-      "source": "HNK Zagreb",
-      "is_new": false,
-      "first_seen": "2026-08-27T14:01:12.544Z"
-    },
-    {
-      "id": "cbced70a7b",
-      "title": "Književnost u Močvari: Ana Fazekaš, Rebeka Petković",
-      "venue": "Mochvara",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "concert",
-      "date_iso": "2026-11-14T18:00:00",
-      "date_display": "sub, 14. 11. 2026.",
-      "time": "18:00",
-      "link": "https://mochvara.hr/event-detail/6af5acef6f44c2a5708a838d/",
-      "source": "Mochvara",
-      "is_new": false,
-      "first_seen": "2026-11-12T13:01:22.270Z"
-    },
     {
       "id": "9a638afb1f",
       "title": "Balkan rock",
@@ -1576,6 +1546,21 @@
       "source": "HNK Zagreb",
       "is_new": false,
       "first_seen": "2026-10-27T16:01:26.594Z"
+    },
+    {
+      "id": "286702ad91",
+      "title": "Human Rights Film Festival: Foltin",
+      "venue": "Mochvara",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "concert",
+      "date_iso": "2026-12-03T20:00:00",
+      "date_display": "čet, 03. 12. 2026.",
+      "time": "20:00",
+      "link": "https://mochvara.hr/event-detail/6aba39cd285befa19b3eba6d/",
+      "source": "Mochvara",
+      "is_new": true,
+      "first_seen": "2026-11-29T18:01:20.124Z"
     },
     {
       "id": "5d099110cd",
@@ -3154,21 +3139,6 @@
     }
   ],
   "theater": [
-    {
-      "id": "29827b8cd9",
-      "title": "William Shakespeare Richard III.",
-      "venue": "HNK Zagreb",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "theater",
-      "date_iso": "2026-11-14T18:00:00",
-      "date_display": "sub, 14. 11. 2026.",
-      "time": "18:00",
-      "link": "https://hnk.hr/hr/drama/predstave/richard-iii/#14.11.18.00",
-      "source": "HNK Zagreb",
-      "is_new": false,
-      "first_seen": "2026-08-27T14:01:12.544Z"
-    },
     {
       "id": "9f5479a1f7",
       "title": "Majka",
@@ -5137,5 +5107,5 @@
       "first_seen": "2026-11-27T23:47:42.832Z"
     }
   ],
-  "new_count": 3
+  "new_count": 4
 }
