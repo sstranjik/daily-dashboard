@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-11-29T12:01:18.345Z",
+  "generated_at": "2026-11-29T13:01:20.725Z",
   "stats": {
     "muzika.hr": {
       "ok": true,
       "count": 25
     },
-    "Mochvara": {
-      "ok": true,
-      "count": 11
-    },
     "Lisinski": {
       "ok": true,
       "count": 0
     },
-    "Tvornica": {
+    "Mochvara": {
       "ok": true,
-      "count": 1
+      "count": 11
     },
     "Gavella": {
       "ok": true,
       "count": 59
+    },
+    "Tvornica": {
+      "ok": true,
+      "count": 1
     },
     "ZeKaeM": {
       "ok": true,
@@ -1591,6 +1591,21 @@
       "source": "HNK Zagreb",
       "is_new": false,
       "first_seen": "2026-10-27T16:01:26.594Z"
+    },
+    {
+      "id": "5d099110cd",
+      "title": "Svemirko",
+      "venue": "Vintage Industrial Bar Savska ulica 160",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "concert",
+      "date_iso": "2026-12-03T21:00:00",
+      "date_display": "čet, 03. 12. 2026.",
+      "time": "21:00",
+      "link": "https://www.muzika.hr/event/svemirko-zagreb-2026/",
+      "source": "muzika.hr",
+      "is_new": true,
+      "first_seen": "2026-11-29T13:01:20.725Z"
     },
     {
       "id": "85a8e110cb",
@@ -5137,5 +5152,5 @@
       "first_seen": "2026-11-27T23:47:42.832Z"
     }
   ],
-  "new_count": 3
+  "new_count": 4
 }
