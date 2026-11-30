@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T07:01:20.693Z",
+  "generated_at": "2026-11-30T08:01:27.412Z",
   "stats": {
     "Lisinski": {
       "ok": true,
@@ -9,19 +9,19 @@
       "ok": true,
       "count": 11
     },
-    "Gavella": {
-      "ok": true,
-      "count": 59
-    },
-    "Tvornica": {
-      "ok": true,
-      "count": 1
-    },
     "muzika.hr": {
       "ok": true,
       "count": 25
     },
+    "Gavella": {
+      "ok": true,
+      "count": 59
+    },
     "ZeKaeM": {
+      "ok": true,
+      "count": 1
+    },
+    "Tvornica": {
       "ok": true,
       "count": 1
     },
@@ -29,19 +29,19 @@
       "ok": true,
       "count": 0
     },
-    "HNK Zagreb": {
-      "ok": true,
-      "count": 107
-    },
     "Kerempuh": {
       "ok": true,
       "count": 0
     },
-    "Trešnja": {
+    "HNK Zagreb": {
       "ok": true,
-      "count": 0
+      "count": 107
     },
     "Pogon": {
+      "ok": false,
+      "error": "The operation was aborted due to timeout"
+    },
+    "Trešnja": {
       "ok": false,
       "error": "The operation was aborted due to timeout"
     }
