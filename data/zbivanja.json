@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-30T12:01:31.392Z",
+  "generated_at": "2026-11-30T13:01:34.265Z",
   "stats": {
-    "muzika.hr": {
+    "Mochvara": {
       "ok": true,
-      "count": 25
+      "count": 11
     },
     "Lisinski": {
       "ok": true,
@@ -13,15 +13,7 @@
       "ok": true,
       "count": 59
     },
-    "Mochvara": {
-      "ok": true,
-      "count": 11
-    },
     "Tvornica": {
-      "ok": true,
-      "count": 1
-    },
-    "ZeKaeM": {
       "ok": true,
       "count": 1
     },
@@ -29,21 +21,29 @@
       "ok": true,
       "count": 0
     },
-    "HNK Zagreb": {
+    "ZeKaeM": {
       "ok": true,
-      "count": 109
+      "count": 1
+    },
+    "muzika.hr": {
+      "ok": true,
+      "count": 25
     },
     "Kerempuh": {
       "ok": true,
       "count": 0
     },
-    "Pogon": {
+    "HNK Zagreb": {
       "ok": true,
-      "count": 0
+      "count": 109
     },
     "Trešnja": {
       "ok": true,
       "count": 0
+    },
+    "Pogon": {
+      "ok": false,
+      "error": "The operation was aborted due to timeout"
     }
   },
   "concerts": [
@@ -4940,6 +4940,21 @@
       "first_seen": "2026-11-12T15:01:27.232Z"
     },
     {
+      "id": "5f83cee4dc",
+      "title": "Oscar Wilde Idealan muž Zamjenska izvedba za predstavu Sorry",
+      "venue": "HNK Zagreb",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "theater",
+      "date_iso": "2027-02-16T19:30:00",
+      "date_display": "uto, 16. 02. 2027.",
+      "time": "19:30",
+      "link": "https://hnk.hr/hr/drama/predstave/idealan-mu%C5%BE/#16.02.19.30",
+      "source": "HNK Zagreb",
+      "is_new": true,
+      "first_seen": "2026-11-30T13:01:34.265Z"
+    },
+    {
       "id": "560a69c482",
       "title": "Mediteranski brevijar, na valovima Radio Mediterana",
       "venue": "Gavella",
@@ -5167,5 +5182,5 @@
       "first_seen": "2026-11-27T23:47:42.832Z"
     }
   ],
-  "new_count": 3
+  "new_count": 4
 }
