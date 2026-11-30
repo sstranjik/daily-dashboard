@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "date": "2026-11-29",
-  "generated_at": "2026-11-29T13:56:48.205Z",
-  "date_hr": "Nedjelja, 29. studenog 2026.",
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T06:03:09.639Z",
+  "date_hr": "Ponedjeljak, 30. studenog 2026.",
   "weather": {
-    "icon": "🌧️",
-    "summary": "0–3°C, lagana kiša",
+    "icon": "☁️",
+    "summary": "-2–0°C, oblačno",
     "alerts": []
   },
   "fuel": {
-    "current_date": "29.11.2026",
+    "current_date": "30.11.2026",
     "eurodiesel": [
       {
         "company": "Adria Oil",
@@ -63,31 +63,36 @@
     "upcoming_premium": null
   },
   "market": {
-    "updated_at": "2026-11-29T13:56:48.205Z",
-    "btc_usd": 59601,
-    "btc_eur": 54430,
-    "btc_change_24h": 0.9,
-    "usd_eur": 0.9136
+    "updated_at": "2026-11-30T06:03:09.639Z",
+    "btc_usd": 60055,
+    "btc_eur": 55000,
+    "btc_change_24h": 0.84,
+    "usd_eur": 0.9143
   },
   "ai_news": [
     {
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "source": "TechCrunch AI"
+      "title": "Abilene builders tell CNBC AI data centres are luring away their workers",
+      "link": "https://thenextweb.com/news/abilene-builders-tell-cnbc-ai-data-centres-are-luring-away-their-workers",
+      "source": "The Next Web"
     },
     {
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "source": "TechCrunch AI"
+      "title": "Indijci kupili zagrebački startup za devet milijuna eura: Doznali smo što planiraju i gdje AI agenti još griješe",
+      "link": "https://www.tportal.hr/tehno/clanak/indijci-kupili-zagrebacki-startup-za-devet-milijuna-eura-doznali-smo-sto-planiraju-i-gdje-ai-agenti-jos-grijese-20261129",
+      "source": "Tportal"
+    },
+    {
+      "title": "Musk says Google wants to rent more computing power from SpaceX",
+      "link": "https://thenextweb.com/news/musk-says-google-wants-to-rent-more-computing-power-from-spacex",
+      "source": "The Next Web"
     }
   ],
   "micro_tips": {
     "vscode": {
-      "tip": "Quick Fix i Code Actions na trenutnoj poziciji",
-      "keys": "Ctrl+."
+      "tip": "Toggle integrirani terminal",
+      "keys": "Ctrl+`"
     },
-    "sql": "Window funkcije (ROW_NUMBER, LAG, LEAD) umjesto self-join za redosljed i razlike",
-    "oracle": "/*+ RESULT_CACHE */ cache-ira rezultat funkcije u SGA za ponovljene pozive",
-    "regex": ".+? lazy quantifier: stane na prvom mogućem podudaranju, ne zadnjem"
+    "sql": "EXPLAIN ANALYZE prikazuje stvarne vs procijenjene redove — ključno za tuning",
+    "oracle": "CONNECT BY LEVEL <= n generira broj redova bez pomoćne tablice",
+    "regex": "[^\\n]* svaki znak osim newline — dohvati cijelu liniju bez dotall flaga"
   }
 }
