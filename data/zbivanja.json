@@ -1,21 +1,13 @@
 {
-  "generated_at": "2026-11-30T06:01:21.368Z",
+  "generated_at": "2026-11-30T07:01:20.693Z",
   "stats": {
-    "Mochvara": {
-      "ok": true,
-      "count": 11
-    },
-    "Mochvara": {
-      "ok": true,
-      "count": 11
-    },
     "Lisinski": {
       "ok": true,
       "count": 0
     },
-    "Tvornica": {
+    "Mochvara": {
       "ok": true,
-      "count": 1
+      "count": 11
     },
     "Gavella": {
       "ok": true,
@@ -25,6 +17,10 @@
       "ok": true,
       "count": 1
     },
+    "muzika.hr": {
+      "ok": true,
+      "count": 25
+    },
     "ZeKaeM": {
       "ok": true,
       "count": 1
@@ -33,6 +29,10 @@
       "ok": true,
       "count": 0
     },
+    "HNK Zagreb": {
+      "ok": true,
+      "count": 107
+    },
     "Kerempuh": {
       "ok": true,
       "count": 0
@@ -40,10 +40,6 @@
     "Trešnja": {
       "ok": true,
       "count": 0
-    },
-    "HNK Zagreb": {
-      "ok": true,
-      "count": 107
     },
     "Pogon": {
       "ok": false,
@@ -1593,7 +1589,7 @@
       "time": "20:00",
       "link": "https://mochvara.hr/event-detail/6ab812ba2b7bc72ad760d106/",
       "source": "Mochvara",
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-11-30T06:01:21.368Z"
     },
     {
@@ -2538,7 +2534,7 @@
       "time": null,
       "link": "https://www.muzika.hr/event/plavi-orkestar-8/",
       "source": "muzika.hr",
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-11-30T06:01:21.368Z"
     },
     {
@@ -2613,7 +2609,7 @@
       "time": "21:00",
       "link": "https://www.muzika.hr/event/flesh-kamenolom-zagreb/",
       "source": "muzika.hr",
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-11-30T06:01:21.368Z"
     },
     {
@@ -5126,5 +5122,5 @@
       "first_seen": "2026-11-27T23:47:42.832Z"
     }
   ],
-  "new_count": 6
+  "new_count": 3
 }
