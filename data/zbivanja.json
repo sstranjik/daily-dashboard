@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-11-30T21:01:28.947Z",
+  "generated_at": "2026-12-01T06:01:22.590Z",
   "stats": {
     "muzika.hr": {
       "ok": true,
       "count": 25
     },
+    "Mochvara": {
+      "ok": true,
+      "count": 11
+    },
     "Lisinski": {
       "ok": true,
       "count": 0
-    },
-    "Gavella": {
-      "ok": true,
-      "count": 59
     },
     "Tvornica": {
       "ok": true,
       "count": 1
     },
-    "Mochvara": {
+    "Gavella": {
       "ok": true,
-      "count": 11
+      "count": 59
     },
     "ZeKaeM": {
       "ok": true,
@@ -29,10 +29,6 @@
       "ok": true,
       "count": 0
     },
-    "HNK Zagreb": {
-      "ok": true,
-      "count": 109
-    },
     "Kerempuh": {
       "ok": true,
       "count": 0
@@ -41,27 +37,16 @@
       "ok": true,
       "count": 0
     },
+    "HNK Zagreb": {
+      "ok": true,
+      "count": 107
+    },
     "Trešnja": {
       "ok": true,
       "count": 0
     }
   },
   "concerts": [
-    {
-      "id": "6ff5849635",
-      "title": "Još gori u Začaranoj Močvari, dan drugi Ponedjeljak 16.11.2026.",
-      "venue": "Mochvara",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "concert",
-      "date_iso": "2026-11-16T00:00:00",
-      "date_display": "pon, 16. 11. 2026.",
-      "time": null,
-      "link": "https://mochvara.hr/event-detail/6af18900004429833c744d2d/",
-      "source": "Mochvara",
-      "is_new": false,
-      "first_seen": "2026-11-09T10:01:21.241Z"
-    },
     {
       "id": "0d62ac75ce",
       "title": "Peter Lund Vještica Hillary ide u operu Gostovanje u HNK u Varaždinu u sklopu K-HNK",
@@ -1713,6 +1698,21 @@
       "first_seen": "2026-10-27T16:01:26.594Z"
     },
     {
+      "id": "b20fc3b078",
+      "title": "Književnost u Močvari: Ana Fazekaš, Matej Gabud, Robert Perišić",
+      "venue": "Mochvara",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "concert",
+      "date_iso": "2026-12-05T18:00:00",
+      "date_display": "sub, 05. 12. 2026.",
+      "time": "18:00",
+      "link": "https://mochvara.hr/event-detail/6b0d9864e24893e2705f731a/",
+      "source": "Mochvara",
+      "is_new": true,
+      "first_seen": "2026-12-01T06:01:22.590Z"
+    },
+    {
       "id": "4f48848026",
       "title": "Föllakzoid, Beau Wanzer Nedjelja 6.12.2026.",
       "venue": "Mochvara",
@@ -3169,21 +3169,6 @@
     }
   ],
   "theater": [
-    {
-      "id": "9f5479a1f7",
-      "title": "Majka",
-      "venue": "Gavella",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "theater",
-      "date_iso": "2026-11-16T00:00:00",
-      "date_display": "pon, 16. 11. 2026.",
-      "time": null,
-      "link": "https://www.gavella.hr/predstave/aktualne-predstave/majka",
-      "source": "Gavella",
-      "is_new": false,
-      "first_seen": "2026-09-14T15:01:15.174Z"
-    },
     {
       "id": "0ec4eff450",
       "title": "Majka",
@@ -5152,5 +5137,5 @@
       "first_seen": "2026-11-27T23:47:42.832Z"
     }
   ],
-  "new_count": 3
+  "new_count": 4
 }
