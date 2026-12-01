@@ -1,10 +1,6 @@
 {
-  "generated_at": "2026-12-01T19:01:24.325Z",
+  "generated_at": "2026-12-01T20:01:26.892Z",
   "stats": {
-    "Mochvara": {
-      "ok": true,
-      "count": 11
-    },
     "muzika.hr": {
       "ok": true,
       "count": 25
@@ -13,115 +9,44 @@
       "ok": true,
       "count": 0
     },
-    "Komedija": {
-      "ok": false,
-      "error": "fetch failed"
-    },
-    "Kerempuh": {
-      "ok": false,
-      "error": "fetch failed"
-    },
-    "Trešnja": {
-      "ok": false,
-      "error": "fetch failed"
-    },
-    "Gavella": {
+    "Mochvara": {
       "ok": true,
-      "count": 58
+      "count": 11
     },
     "Tvornica": {
       "ok": true,
       "count": 1
     },
+    "Gavella": {
+      "ok": true,
+      "count": 58
+    },
     "ZeKaeM": {
       "ok": true,
       "count": 1
     },
-    "Pogon": {
-      "ok": false,
-      "error": "The operation was aborted due to timeout"
+    "Komedija": {
+      "ok": true,
+      "count": 0
     },
     "HNK Zagreb": {
-      "ok": false,
-      "error": "The operation was aborted due to timeout"
+      "ok": true,
+      "count": 107
+    },
+    "Kerempuh": {
+      "ok": true,
+      "count": 0
+    },
+    "Trešnja": {
+      "ok": true,
+      "count": 0
+    },
+    "Pogon": {
+      "ok": true,
+      "count": 0
     }
   },
   "concerts": [
-    {
-      "id": "69f2c341d7",
-      "title": "Joe Masteroff — John Kander — Fred Ebb CABARET",
-      "venue": "HNK Zagreb",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "concert",
-      "date_iso": "2026-11-16T19:30:00",
-      "date_display": "pon, 16. 11. 2026.",
-      "time": "19:30",
-      "link": "https://hnk.hr/hr/hnk2/cabaret/#16.11.19.30",
-      "source": "HNK Zagreb",
-      "is_new": false,
-      "first_seen": "2026-08-27T15:01:20.279Z"
-    },
-    {
-      "id": "619443a3f1",
-      "title": "LADO – Ansambl narodnih plesova i pjesama Hrvatske VRIJEME PLESA - Svečani godišnji koncert Ansambla LADO",
-      "venue": "HNK Zagreb",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "concert",
-      "date_iso": "2026-11-16T19:30:00",
-      "date_display": "pon, 16. 11. 2026.",
-      "time": "19:30",
-      "link": "https://hnk.hr/hr/ostalo/predstave/vrijeme-plesa-sve%C4%8Dani-godi%C5%A1nji-koncert-ansambla-lado/#16.11.19.30",
-      "source": "HNK Zagreb",
-      "is_new": false,
-      "first_seen": "2026-09-15T13:01:12.929Z"
-    },
-    {
-      "id": "100ebf8ff5",
-      "title": "Joe Masteroff — John Kander — Fred Ebb CABARET Kupnja isključivo uz Kulturnu iskaznicu",
-      "venue": "HNK Zagreb",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "concert",
-      "date_iso": "2026-11-16T19:30:00",
-      "date_display": "pon, 16. 11. 2026.",
-      "time": "19:30",
-      "link": "https://hnk.hr/hr/hnk2/cabaret/#16.11.19.30",
-      "source": "HNK Zagreb",
-      "is_new": true,
-      "first_seen": "2026-09-23T12:01:17.211Z"
-    },
-    {
-      "id": "f34d3dde28",
-      "title": "Još gori u Začaranoj Močvari, dan drugi",
-      "venue": "Mochvara",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "concert",
-      "date_iso": "2026-11-16T20:00:00",
-      "date_display": "pon, 16. 11. 2026.",
-      "time": "20:00",
-      "link": "https://mochvara.hr/event-detail/6af18900004429833c744d2d/",
-      "source": "Mochvara",
-      "is_new": false,
-      "first_seen": "2026-11-13T06:01:14.485Z"
-    },
-    {
-      "id": "d6463b6b42",
-      "title": "Rasprodano: Još gori u Začaranoj Močvari, dan drugi",
-      "venue": "Mochvara",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "concert",
-      "date_iso": "2026-11-16T20:00:00",
-      "date_display": "pon, 16. 11. 2026.",
-      "time": "20:00",
-      "link": "https://mochvara.hr/event-detail/6af18900004429833c744d2d/",
-      "source": "Mochvara",
-      "is_new": false,
-      "first_seen": "2026-11-15T15:01:21.481Z"
-    },
     {
       "id": "ba2c4424a2",
       "title": "Joe Masteroff — John Kander — Fred Ebb CABARET",
@@ -5107,5 +5032,5 @@
       "first_seen": "2026-11-27T23:47:42.832Z"
     }
   ],
-  "new_count": 3
+  "new_count": 2
 }
