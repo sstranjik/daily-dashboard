@@ -1,61 +1,61 @@
 {
   "version": 2,
-  "date": "2026-11-30",
-  "generated_at": "2026-11-30T16:31:31.089Z",
-  "date_hr": "Ponedjeljak, 30. studenog 2026.",
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T06:02:37.251Z",
+  "date_hr": "Utorak, 1. prosinca 2026.",
   "weather": {
     "icon": "☁️",
-    "summary": "-2–0°C, oblačno",
+    "summary": "-3–-1°C, oblačno",
     "alerts": []
   },
   "fuel": {
-    "current_date": "30.11.2026",
+    "current_date": "01.12.2026",
     "eurodiesel": [
       {
-        "company": "Adria Oil",
-        "price": 1.79
-      },
-      {
         "company": "Coral Croatia",
-        "price": 1.79
+        "price": 1.76
       },
       {
         "company": "INA",
-        "price": 1.79
+        "price": 1.76
       },
       {
         "company": "LUKOIL Croatia",
-        "price": 1.79
+        "price": 1.76
       },
       {
         "company": "Petrol",
-        "price": 1.79
+        "price": 1.76
       },
       {
         "company": "Tifon",
+        "price": 1.76
+      },
+      {
+        "company": "Adria Oil",
         "price": 1.79
       }
     ],
     "premium_eurodiesel": [
       {
         "company": "LUKOIL Croatia",
-        "price": 1.95
+        "price": 1.92
       },
       {
         "company": "INA",
-        "price": 2.02
-      },
-      {
-        "company": "Tifon",
-        "price": 2.04
+        "price": 1.98
       },
       {
         "company": "Petrol",
-        "price": 2.07
+        "price": 1.99
+      },
+      {
+        "company": "Tifon",
+        "price": 2
       },
       {
         "company": "Coral Croatia",
-        "price": 2.15
+        "price": 2.12
       }
     ],
     "upcoming_date": null,
@@ -63,46 +63,46 @@
     "upcoming_premium": null
   },
   "market": {
-    "updated_at": "2026-11-30T16:31:31.089Z",
-    "btc_usd": 58913,
-    "btc_eur": 54179,
-    "btc_change_24h": -1.79,
-    "usd_eur": 0.9143
+    "updated_at": "2026-12-01T06:02:37.251Z",
+    "btc_usd": 60395,
+    "btc_eur": 55472,
+    "btc_change_24h": 0.57,
+    "usd_eur": 0.9183
   },
   "ai_news": [
     {
-      "title": "Mistral releases open-weight model for image and video search",
-      "link": "https://thenextweb.com/news/mistral-clipstral-multimodal-embedding",
+      "title": "OpenAI echoes Anthropic&#8217;s call to pace AI, minus the details",
+      "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "title": "The hardest part of building with AI starts after production",
+      "link": "https://thenextweb.com/news/building-with-ai-after-production-procesio",
       "source": "The Next Web"
     },
     {
-      "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
-      "link": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
       "source": "The Verge"
     },
     {
-      "title": "About 15% of ChatGPT chats seek life advice, The New York Times reports",
-      "link": "https://thenextweb.com/news/chatgpt-life-advice-internal-openai-document-relationships",
+      "title": "An unreleased Anthropic model found an 18-year-old flaw in server firmware",
+      "link": "https://thenextweb.com/news/anthropic-ai-model-18-year-old-firmware-flaw-edk-ii",
       "source": "The Next Web"
     },
     {
-      "title": "Anthropic denies training Claude to sabotage users’ machine learning work",
-      "link": "https://thenextweb.com/news/anthropic-claude-sabotage-claims-overcaution",
-      "source": "The Next Web"
-    },
-    {
-      "title": "Anthropic plans post-quantum encryption announcement, Reuters reports",
-      "link": "https://thenextweb.com/news/anthropic-post-quantum-encryption-announcement",
+      "title": "PwC and AWS form a new group to put AI agents to work inside companies",
+      "link": "https://thenextweb.com/news/pwc-aws-intelligent-cloud-group-agentic-ai",
       "source": "The Next Web"
     }
   ],
   "micro_tips": {
     "vscode": {
-      "tip": "Toggle integrirani terminal",
-      "keys": "Ctrl+`"
+      "tip": "Selektiraj sva pojavljivanja trenutne riječi",
+      "keys": "Ctrl+Shift+L"
     },
-    "sql": "EXPLAIN ANALYZE prikazuje stvarne vs procijenjene redove — ključno za tuning",
-    "oracle": "CONNECT BY LEVEL <= n generira broj redova bez pomoćne tablice",
-    "regex": "[^\\n]* svaki znak osim newline — dohvati cijelu liniju bez dotall flaga"
+    "sql": "Partial index s WHERE klauzulom smanjuje veličinu i ubrzava specifična filtriranja",
+    "oracle": "LISTAGG(col, ',') WITHIN GROUP (ORDER BY col) konkatenira u jedan string",
+    "regex": "(?<ime>\\d{4}) named group — referenciraj s \\k<ime> ili $<ime> u replace"
   }
 }
