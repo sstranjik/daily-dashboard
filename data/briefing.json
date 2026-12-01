@@ -1,16 +1,20 @@
 {
   "version": 2,
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T06:02:37.251Z",
+  "generated_at": "2026-12-01T23:25:17.832Z",
   "date_hr": "Utorak, 1. prosinca 2026.",
   "weather": {
-    "icon": "☁️",
-    "summary": "-3–-1°C, oblačno",
+    "icon": "🌤️",
+    "summary": "-4–-1°C, djelomično oblačno",
     "alerts": []
   },
   "fuel": {
-    "current_date": "01.12.2026",
+    "current_date": "02.12.2026",
     "eurodiesel": [
+      {
+        "company": "Adria Oil",
+        "price": 1.76
+      },
       {
         "company": "Coral Croatia",
         "price": 1.76
@@ -30,10 +34,6 @@
       {
         "company": "Tifon",
         "price": 1.76
-      },
-      {
-        "company": "Adria Oil",
-        "price": 1.79
       }
     ],
     "premium_eurodiesel": [
@@ -63,36 +63,36 @@
     "upcoming_premium": null
   },
   "market": {
-    "updated_at": "2026-12-01T06:02:37.251Z",
-    "btc_usd": 60395,
-    "btc_eur": 55472,
-    "btc_change_24h": 0.57,
+    "updated_at": "2026-12-01T23:25:17.832Z",
+    "btc_usd": 59559,
+    "btc_eur": 54837,
+    "btc_change_24h": -0.06,
     "usd_eur": 0.9183
   },
   "ai_news": [
     {
-      "title": "OpenAI echoes Anthropic&#8217;s call to pace AI, minus the details",
-      "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
       "source": "TechCrunch AI"
     },
     {
-      "title": "The hardest part of building with AI starts after production",
-      "link": "https://thenextweb.com/news/building-with-ai-after-production-procesio",
+      "title": "OpenAI brings its GPT-6 Cyber hacking model to AWS with $25M in credits",
+      "link": "https://thenextweb.com/news/openai-aws-gpt-6-cyber-bedrock-daybreak-credits",
       "source": "The Next Web"
     },
     {
-      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
-      "source": "The Verge"
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "link": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "source": "TechCrunch AI"
     },
     {
-      "title": "An unreleased Anthropic model found an 18-year-old flaw in server firmware",
-      "link": "https://thenextweb.com/news/anthropic-ai-model-18-year-old-firmware-flaw-edk-ii",
-      "source": "The Next Web"
+      "title": "Nakon Anthropica i OpenAI zagovara ograničavanje razvoja naprednog AI-a",
+      "link": "https://www.bug.hr/umjetna-inteligencija/nakon-anthropica-i-openai-zagovara-ogranicavanje-razvoja-naprednog-ai-a-64803",
+      "source": "Bug.hr"
     },
     {
-      "title": "PwC and AWS form a new group to put AI agents to work inside companies",
-      "link": "https://thenextweb.com/news/pwc-aws-intelligent-cloud-group-agentic-ai",
+      "title": "Anthropic says Claude found theoretical attack on post-quantum encryption",
+      "link": "https://thenextweb.com/news/anthropic-claude-theoretical-attack-post-quantum-encryption",
       "source": "The Next Web"
     }
   ],
