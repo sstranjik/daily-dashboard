@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "date": "2026-12-01",
-  "generated_at": "2026-12-01T23:25:17.832Z",
-  "date_hr": "Utorak, 1. prosinca 2026.",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T06:03:48.028Z",
+  "date_hr": "Srijeda, 2. prosinca 2026.",
   "weather": {
     "icon": "🌤️",
-    "summary": "-4–-1°C, djelomično oblačno",
+    "summary": "-5–-1°C, djelomično oblačno",
     "alerts": []
   },
   "fuel": {
@@ -47,7 +47,7 @@
       },
       {
         "company": "Petrol",
-        "price": 1.99
+        "price": 1.98
       },
       {
         "company": "Tifon",
@@ -63,11 +63,11 @@
     "upcoming_premium": null
   },
   "market": {
-    "updated_at": "2026-12-01T23:25:17.832Z",
-    "btc_usd": 59559,
-    "btc_eur": 54837,
-    "btc_change_24h": -0.06,
-    "usd_eur": 0.9183
+    "updated_at": "2026-12-02T06:03:48.028Z",
+    "btc_usd": 59840,
+    "btc_eur": 55096,
+    "btc_change_24h": -0.92,
+    "usd_eur": 0.9194
   },
   "ai_news": [
     {
@@ -98,11 +98,11 @@
   ],
   "micro_tips": {
     "vscode": {
-      "tip": "Selektiraj sva pojavljivanja trenutne riječi",
-      "keys": "Ctrl+Shift+L"
+      "tip": "Pomakni liniju gore ili dolje bez cut/paste",
+      "keys": "Alt+↑ / Alt+↓"
     },
-    "sql": "Partial index s WHERE klauzulom smanjuje veličinu i ubrzava specifična filtriranja",
-    "oracle": "LISTAGG(col, ',') WITHIN GROUP (ORDER BY col) konkatenira u jedan string",
-    "regex": "(?<ime>\\d{4}) named group — referenciraj s \\k<ime> ili $<ime> u replace"
+    "sql": "GROUP BY s ROLLUP za subtotale u jednom prolasku: GROUP BY ROLLUP(god, mj)",
+    "oracle": "TRUNC(datum_kolona) = TRUNC(SYSDATE) koristi B-tree index na datumskoj koloni",
+    "regex": "\\d{4}-\\d{2}-\\d{2} ISO datum pattern; za validaciju zatvori s ^...$"
   }
 }
