@@ -1,6 +1,10 @@
 {
-  "generated_at": "2026-12-03T04:32:00.136Z",
+  "generated_at": "2026-12-03T05:46:28.248Z",
   "stats": {
+    "muzika.hr": {
+      "ok": true,
+      "count": 25
+    },
     "Mochvara": {
       "ok": true,
       "count": 11
@@ -9,17 +13,13 @@
       "ok": true,
       "count": 0
     },
-    "Tvornica": {
-      "ok": true,
-      "count": 1
-    },
     "Gavella": {
       "ok": true,
       "count": 57
     },
-    "muzika.hr": {
+    "Tvornica": {
       "ok": true,
-      "count": 25
+      "count": 1
     },
     "ZeKaeM": {
       "ok": true,
@@ -33,6 +33,10 @@
       "ok": true,
       "count": 0
     },
+    "HNK Zagreb": {
+      "ok": true,
+      "count": 103
+    },
     "Kerempuh": {
       "ok": true,
       "count": 0
@@ -40,10 +44,6 @@
     "Trešnja": {
       "ok": true,
       "count": 0
-    },
-    "HNK Zagreb": {
-      "ok": true,
-      "count": 103
     }
   },
   "concerts": [
@@ -1619,7 +1619,7 @@
       "time": "11:00",
       "link": "https://mochvara.hr/event-detail/6aeb39ce127f60f1bc9f0f61/",
       "source": "Mochvara",
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-03T04:32:00.136Z"
     },
     {
@@ -1634,7 +1634,7 @@
       "time": "20:00",
       "link": "https://mochvara.hr/event-detail/6ac38a598012ef50cfc2ddb7/",
       "source": "Mochvara",
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-03T04:32:00.136Z"
     },
     {
@@ -2534,7 +2534,7 @@
       "time": "21:00",
       "link": "https://www.muzika.hr/event/iron-maiden-tribute-by-made-in-iron-zagreb/",
       "source": "muzika.hr",
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-03T04:32:00.136Z"
     },
     {
@@ -5017,5 +5017,5 @@
       "first_seen": "2026-11-27T23:47:42.832Z"
     }
   ],
-  "new_count": 5
+  "new_count": 2
 }
