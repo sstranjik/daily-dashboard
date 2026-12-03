@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "date": "2026-12-02",
-  "generated_at": "2026-12-02T06:03:48.028Z",
-  "date_hr": "Srijeda, 2. prosinca 2026.",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T04:34:22.354Z",
+  "date_hr": "Četvrtak, 3. prosinca 2026.",
   "weather": {
     "icon": "🌤️",
-    "summary": "-5–-1°C, djelomično oblačno",
+    "summary": "-6–-1°C, pretežno vedro",
     "alerts": []
   },
   "fuel": {
-    "current_date": "02.12.2026",
+    "current_date": "03.12.2026",
     "eurodiesel": [
       {
         "company": "Adria Oil",
@@ -63,46 +63,46 @@
     "upcoming_premium": null
   },
   "market": {
-    "updated_at": "2026-12-02T06:03:48.028Z",
-    "btc_usd": 59840,
-    "btc_eur": 55096,
-    "btc_change_24h": -0.92,
-    "usd_eur": 0.9194
+    "updated_at": "2026-12-03T04:34:22.354Z",
+    "btc_usd": 59086,
+    "btc_eur": 54628,
+    "btc_change_24h": -1.61,
+    "usd_eur": 0.9219
   },
   "ai_news": [
     {
-      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-      "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-      "source": "TechCrunch AI"
-    },
-    {
-      "title": "OpenAI brings its GPT-6 Cyber hacking model to AWS with $25M in credits",
-      "link": "https://thenextweb.com/news/openai-aws-gpt-6-cyber-bedrock-daybreak-credits",
+      "title": "OpenAI brings its dots agents to all ChatGPT Plus users, Europe included",
+      "link": "https://thenextweb.com/news/openai-dots-chatgpt-plus-worldwide-europe-wallet",
       "source": "The Next Web"
     },
     {
-      "title": "AWS is making Anthropic Claude available on-premises for the first time",
-      "link": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "title": "OpenAI just dropped the cost of Dots by $80 a month",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+      "source": "The Verge"
+    },
+    {
+      "title": "Sequoia, Index, and Bessemer back Ora&#8217;s $75M bet to make the web ready for AI agents",
+      "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
       "source": "TechCrunch AI"
     },
     {
-      "title": "Nakon Anthropica i OpenAI zagovara ograničavanje razvoja naprednog AI-a",
-      "link": "https://www.bug.hr/umjetna-inteligencija/nakon-anthropica-i-openai-zagovara-ogranicavanje-razvoja-naprednog-ai-a-64803",
-      "source": "Bug.hr"
+      "title": "Microsoft’s Suleyman calls Anthropic’s Claude welfare work ‘very dangerous’",
+      "link": "https://thenextweb.com/news/suleyman-anthropic-claude-welfare-very-dangerous",
+      "source": "The Next Web"
     },
     {
-      "title": "Anthropic says Claude found theoretical attack on post-quantum encryption",
-      "link": "https://thenextweb.com/news/anthropic-claude-theoretical-attack-post-quantum-encryption",
+      "title": "Anthropic says how people use Claude tracks wellbeing more than how much",
+      "link": "https://thenextweb.com/news/anthropic-wellbeing-study-claude-users-intentional-use",
       "source": "The Next Web"
     }
   ],
   "micro_tips": {
     "vscode": {
-      "tip": "Pomakni liniju gore ili dolje bez cut/paste",
-      "keys": "Alt+↑ / Alt+↓"
+      "tip": "Format Document (auto-format cijelog fajla)",
+      "keys": "Shift+Alt+F"
     },
-    "sql": "GROUP BY s ROLLUP za subtotale u jednom prolasku: GROUP BY ROLLUP(god, mj)",
-    "oracle": "TRUNC(datum_kolona) = TRUNC(SYSDATE) koristi B-tree index na datumskoj koloni",
-    "regex": "\\d{4}-\\d{2}-\\d{2} ISO datum pattern; za validaciju zatvori s ^...$"
+    "sql": "NOT EXISTS brži od NOT IN kad subquery može vratiti NULL vrijednost",
+    "oracle": "DBMS_STATS.GATHER_TABLE_STATS osvježava statistike za točniji execution plan",
+    "regex": "(?i) inline flag za case-insensitive bez mijenjanja ostatka patternahe"
   }
 }

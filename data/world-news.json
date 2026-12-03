@@ -1,9 +1,465 @@
 {
-  "last_updated": "2026-12-02T21:01:22.321Z",
+  "last_updated": "2026-12-03T04:31:54.586Z",
   "source_count": 6,
   "items": [
     {
       "id": "jutarnji-0",
+      "title": "Upravo su stigle vrlo zabrinjavajuće izjave estonske šefice zdravstva",
+      "summary": "Istočna Europa nije spremna za rat i mora intenzivirati vježbe kojima se simuliraju krizne situacije s velikim brojem stradalih, poslala je jezivo upozorenje čelnica estonskog zdravstvenog sustava, a prenosi Politico. Rizik od incidenata s velikim brojem žrtava danas je veći nego ikada prije, no Eur",
+      "link": "https://www.jutarnji.hr/vijesti/svijet/upravo-su-stigle-vrlo-zabrinjavajuce-izjave-iz-vrha-estonije-15771122",
+      "published": "2026-12-03T03:52:00.000Z",
+      "source": "Jutarnji",
+      "category": "general",
+      "xml_category": "svijet",
+      "tags": [],
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/03/f_40068182_1280.jpg?1796270127"
+    },
+    {
+      "id": "al-jazeera-0",
+      "title": "AI users as satisfied with life as general public, Anthropic study says",
+      "summary": "Claude users who engage with AI intentionally report greater wellbeing, study finds.",
+      "link": "https://www.aljazeera.com/economy/2026/12/3/ai-users-as-satisfied-with-life-as-general-public-anthropic-study-says?traffic_source=rss",
+      "published": "2026-12-03T03:50:29.000Z",
+      "source": "Al Jazeera",
+      "category": "ai",
+      "xml_category": "news",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "bbc-6",
+      "title": "Trump condemns decision to strip John Wayne's name from California airport",
+      "summary": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport.",
+      "link": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T03:46:06.000Z",
+      "source": "BBC",
+      "category": "ai",
+      "xml_category": "",
+      "tags": [],
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cbca/live/bc645de0-ee73-11f1-b90e-97940d1d4fba.jpg"
+    },
+    {
+      "id": "al-jazeera-1",
+      "title": "Ressa recounts ‘hog tied’ drug-war victims at Duterte trial",
+      "summary": "Philippines journalist Maria Ressa has told the ICC that drug-war linked murders began when Duterte took office in 2016.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/ressa-recounts-hog-tied-drug-war-victims-at-duterte-trial?traffic_source=rss",
+      "published": "2026-12-03T03:31:53.000Z",
+      "source": "Al Jazeera",
+      "category": "general",
+      "xml_category": "show types",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "jutarnji-1",
+      "title": "Propala šansa da NATO postigne prijelomni dogovor. POLITICO: ‘Strah je opipljiv!‘",
+      "summary": "Članice NATO-a u srijedu nisu uspjele postići dogovor o odlučnijem odgovoru na ruske aktivnosti. Dok su države na istočnom krilu Saveza inzistirale na konkretnim potezima, druge su upozoravale da bi snažnija reakcija mogla izazvati eskalaciju sukoba. Glavni razlog? Strah od prelijevanja rata između.",
+      "link": "https://www.jutarnji.hr/vijesti/svijet/drama-iza-zatvorenih-vrata-propala-prilika-da-nato-postigne-kljucni-dogovor-politico-strah-je-opipljiv-15771121",
+      "published": "2026-12-03T03:23:00.000Z",
+      "source": "Jutarnji",
+      "category": "general",
+      "xml_category": "svijet",
+      "tags": [],
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/03/f_40068057_1280.jpg?1796270127"
+    },
+    {
+      "id": "al-jazeera-2",
+      "title": "Italy’s Salvini calls ‘Islamic hatred’ the country’s ‘number one problem’",
+      "summary": "The deputy prime minister attacks Islam as he rallies young League supporters ahead of next year&#039;s elections.",
+      "link": "https://www.aljazeera.com/news/2026/12/3/italys-salvini-calls-islamic-hatred-the-countrys-number-one-problem?traffic_source=rss",
+      "published": "2026-12-03T03:05:08.000Z",
+      "source": "Al Jazeera",
+      "category": "general",
+      "xml_category": "news",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "al-jazeera-3",
+      "title": "BBC launches independent review of its coverage of Israel and Palestine",
+      "summary": "Five-member panel to spend a year assessing the BBC&#039;s reporting for accuracy, fairness and context.",
+      "link": "https://www.aljazeera.com/news/2026/12/3/bbc-launches-independent-review-of-its-coverage-of-israel-and-palestine?traffic_source=rss",
+      "published": "2026-12-03T02:41:59.000Z",
+      "source": "Al Jazeera",
+      "category": "general",
+      "xml_category": "news",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "al-jazeera-4",
+      "title": "Moment missile hits central Kyiv",
+      "summary": "Dashcam footage captures a missile striking central Kyiv during a Russian attack.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/moment-missile-hits-central-kyiv?traffic_source=rss",
+      "published": "2026-12-03T02:24:57.000Z",
+      "source": "Al Jazeera",
+      "category": "general",
+      "xml_category": "show types",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "al-jazeera-5",
+      "title": "US Supreme Court weighs challenge to bans on AR-15-style rifles",
+      "summary": "A major Second Amendment case could determine how far states can go in banning the firearms owned by millions.",
+      "link": "https://www.aljazeera.com/news/2026/12/3/us-supreme-court-weighs-challenge-to-bans-on-ar-15-style-rifles?traffic_source=rss",
+      "published": "2026-12-03T02:18:48.000Z",
+      "source": "Al Jazeera",
+      "category": "general",
+      "xml_category": "news",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "jutarnji-2",
+      "title": "Ni državni revizori nisu mogli vjerovati što su s novcem radili Vučić i Dodik",
+      "summary": "Više od 108 milijuna eura iz državnog proračuna Srbije u proteklih je deset godina dodijeljeno Republici Srpskoj i općinama s većinskim srpskim stanovništvom u Federaciji Bosne i Hercegovine, pokazala je analiza Radija Slobodna Europa (RSE). Vlada Republike Srpske uglavnom je samostalno odlučivala o",
+      "link": "https://www.jutarnji.hr/vijesti/svijet/ni-drzavni-revizori-nisu-mogli-vjerovati-sto-su-s-novcem-radili-vucic-i-dodik-15771120",
+      "published": "2026-12-03T02:13:23.000Z",
+      "source": "Jutarnji",
+      "category": "general",
+      "xml_category": "svijet",
+      "tags": [],
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/03/f_40067576_1280.jpg?1796270127"
+    },
+    {
+      "id": "al-jazeera-6",
+      "title": "US appeals court clears the way for Nidal Hasan’s execution",
+      "summary": "The appeals court finds that a lower court erred in granting Hasan a stay of execution pending a habeas corpus petition.",
+      "link": "https://www.aljazeera.com/news/2026/12/3/us-appeals-court-clears-the-way-for-nidal-hasans-execution?traffic_source=rss",
+      "published": "2026-12-03T01:45:39.000Z",
+      "source": "Al Jazeera",
+      "category": "tech",
+      "xml_category": "news",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "al-jazeera-7",
+      "title": "Israel’s Bennett rejects an Eisenkot government backed by Arab-led parties",
+      "summary": "Naftali Bennett&#039;s decision complicates Gadi Eisenkot&#039;s bid to remove Benjamin Netanyahu from power.",
+      "link": "https://www.aljazeera.com/news/2026/12/3/israels-bennett-rejects-an-eisenkot-government-backed-by-arab-led-parties?traffic_source=rss",
+      "published": "2026-12-03T01:30:20.000Z",
+      "source": "Al Jazeera",
+      "category": "general",
+      "xml_category": "news",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "al-jazeera-8",
+      "title": "As Rubio warns Ukraine war could spread, how could NATO be drawn in?",
+      "summary": "Poland urges missile interceptions over Ukraine, as Italy warns against escalation beyond NATO&#039;s southern flank.",
+      "link": "https://www.aljazeera.com/news/2026/12/3/as-rubio-warns-ukraine-war-could-spread-how-could-nato-be-drawn-in?traffic_source=rss",
+      "published": "2026-12-03T00:55:43.000Z",
+      "source": "Al Jazeera",
+      "category": "ai",
+      "xml_category": "news",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "al-jazeera-9",
+      "title": "Paraguay’s former first lady charged with money laundering",
+      "summary": "Paraguay’s former first lady faces money laundering charges over alleged cash payments to furnish her summer home.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/paraguays-former-first-lady-charged-with-money-laundering?traffic_source=rss",
+      "published": "2026-12-03T00:36:27.000Z",
+      "source": "Al Jazeera",
+      "category": "general",
+      "xml_category": "show types",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "al-jazeera-10",
+      "title": "Morocco’s Hakimi named African Player of the Year",
+      "summary": "Paris St-Germain defender Achraf Hakimi has been named African Player of the Year for a second consecutive year.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/moroccos-hakimi-named-african-player-of-the-year?traffic_source=rss",
+      "published": "2026-12-03T00:36:14.000Z",
+      "source": "Al Jazeera",
+      "category": "general",
+      "xml_category": "show types",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "al-jazeera-11",
+      "title": "Judge dismisses Trump administration transgender sports case against Maine",
+      "summary": "A federal judge has ruled that the administration did not properly apply Title IX in seeking to overturn Maine&#039;s policy.",
+      "link": "https://www.aljazeera.com/news/2026/12/3/judge-dismisses-trump-administration-transgender-sports-case-against-maine?traffic_source=rss",
+      "published": "2026-12-03T00:29:00.000Z",
+      "source": "Al Jazeera",
+      "category": "ai",
+      "xml_category": "news",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "al-jazeera-12",
+      "title": "Famine warnings ‘flashing red’ in Somalia, South Sudan and Sudan, UN says",
+      "summary": "Antonio Guterres calls for urgent action, saying millions in the three African countries were facing acute hunger.",
+      "link": "https://www.aljazeera.com/news/2026/12/3/famine-signs-flashing-red-in-somalia-south-sudan-and-sudan-un-says?traffic_source=rss",
+      "published": "2026-12-03T00:15:55.000Z",
+      "source": "Al Jazeera",
+      "category": "general",
+      "xml_category": "news",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "bbc-1",
+      "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+      "summary": "Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\".",
+      "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T00:15:42.000Z",
+      "source": "BBC",
+      "category": "ai",
+      "xml_category": "",
+      "tags": [],
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg"
+    },
+    {
+      "id": "al-jazeera-13",
+      "title": "Priced out of paradise: Cape Town’s housing crisis",
+      "summary": "Rising housing costs and short-term rentals are pushing Cape Town residents farther from jobs and opportunity.",
+      "link": "https://www.aljazeera.com/news/2026/12/3/priced-out-of-paradise-cape-towns-housing-crisis?traffic_source=rss",
+      "published": "2026-12-03T00:02:08.000Z",
+      "source": "Al Jazeera",
+      "category": "general",
+      "xml_category": "news",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "al-jazeera-14",
+      "title": "Iran war live: Houthi missile debris hits Riyadh office tower; four injured",
+      "summary": "Saudi-led coalition says four injured after intercepted Houthi cruise missile debris hits Riyadh office tower.",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked?traffic_source=rss",
+      "published": "2026-12-03T00:00:00.000Z",
+      "source": "Al Jazeera",
+      "category": "general",
+      "xml_category": "news",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "bbc-0",
+      "title": "Rubio warns Ukraine war risks spreading into other countries",
+      "summary": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+      "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-02T23:41:16.000Z",
+      "source": "BBC",
+      "category": "ai",
+      "xml_category": "",
+      "tags": [],
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79a5/live/689335c0-ee6d-11f1-b90e-97940d1d4fba.jpg"
+    },
+    {
+      "id": "al-jazeera-15",
+      "title": "US court approves $35m payout from Epstein estate to victims",
+      "summary": "The deal brings to a close a 2024 lawsuit that accused Epstein&#039;s advisers of aiding sex trafficking.",
+      "link": "https://www.aljazeera.com/news/2026/12/2/us-court-approves-35m-payout-from-epstein-estate-to-victims?traffic_source=rss",
+      "published": "2026-12-02T23:40:45.000Z",
+      "source": "Al Jazeera",
+      "category": "tech",
+      "xml_category": "news",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "bbc-8",
+      "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+      "summary": "The nine justices are hearing arguments about whether bans on rifles like the AR-15s, which have been used in recent mass shootings, are constitutional.",
+      "link": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-02T23:01:50.000Z",
+      "source": "BBC",
+      "category": "general",
+      "xml_category": "",
+      "tags": [],
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb6d/live/f2740e40-ee81-11f1-a647-5d854ff6b6ff.jpg"
+    },
+    {
+      "id": "al-jazeera-16",
+      "title": "Newcastle beat Manchester United 2-1 as Premier League relegation woes grow",
+      "summary": "Harvey Barnes double seals win as Mauricio Pochettino makes worst start by United manager in 105 years.",
+      "link": "https://www.aljazeera.com/sports/2026/12/2/newcastle-beat-manchester-united-2-1-as-premier-league-relegation-woe-grows?traffic_source=rss",
+      "published": "2026-12-02T22:58:00.000Z",
+      "source": "Al Jazeera",
+      "category": "general",
+      "xml_category": "sport",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "index-0",
+      "title": "BBC najavio reviziju izvještavanja o izraelsko-palestinskom sukobu",
+      "summary": "BRITANSKI javni servis BBC najavio je neovisnu reviziju svojeg izvještavanja o izraelsko-palestinskom sukobu nakon opetovanih optužbi za pristranost u izvještavanju od listopada 2023. godine.",
+      "link": "https://www.index.hr/vijesti/clanak/bbc-najavio-reviziju-izvjestavanja-o-izraelskopalestinskom-sukobu/2863854.aspx",
+      "published": "2026-12-02T22:42:00.000Z",
+      "source": "Index",
+      "category": "general",
+      "xml_category": "vijesti",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "jutarnji-3",
+      "title": "Američki analitičari otišli u Ukrajinu: Bili smo na prvim linijama, evo kakvo je zaista stanje na bojištu...",
+      "summary": "Postižemo velik napredak u pogledu toga kako će izgledati poslijeratna sigurnosna arhitektura, rekao je Jared Kushner, zet američkog predsjednika Donalda Trumpa, o situaciji u mirovnim pregovorima između Rusije i Ukrajine poslije dvosatnog zatvorenog briefinga za članove Senata SAD-a. --- Steve Witk",
+      "link": "https://www.jutarnji.hr/vijesti/svijet/americki-analiticari-otisli-u-ukrajinu-bili-smo-na-prvim-linijama-evo-kakvo-je-zaista-stanje-na-bojistu-15771114",
+      "published": "2026-12-02T22:37:00.000Z",
+      "source": "Jutarnji",
+      "category": "ai",
+      "xml_category": "svijet",
+      "tags": [],
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/02/f_39919690_1280.gif?1796270127"
+    },
+    {
+      "id": "jutarnji-4",
+      "title": "U ruskim napadima diljem Ukrajine ubijene 24 osobe",
+      "summary": "Ruski dron srušio se u blizini njemačkog veleposlanstva u Kijevu, dok su u napadima diljem Ukrajine tijekom dana poginule najmanje 24 osobe. Njemački ministar vanjskih poslova Johann Wadephul rekao je da je eksplozija oštetila pročelje veleposlanstva i razbila prozore. Nitko u veleposlanstvu nije oz",
+      "link": "https://www.jutarnji.hr/vijesti/svijet/u-ruskim-napadima-diljem-ukrajine-ubijene-24-osobe-15771110",
+      "published": "2026-12-02T22:27:06.000Z",
+      "source": "Jutarnji",
+      "category": "general",
+      "xml_category": "svijet",
+      "tags": [],
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/02/f_40065088_1280.jpg?1796270127"
+    },
+    {
+      "id": "index-1",
+      "title": "U ruskim napadima diljem Ukrajine ubijeno 24 ljudi",
+      "summary": "U NIZU ruskih napada na Kijev 2. prosinca poginulo je osam ljudi, a 47 ih je ranjeno. U gradu je izbilo više požara, a oštećena je i zgrada njemačkog veleposlanstva.",
+      "link": "https://www.index.hr/vijesti/clanak/u-ruskim-napadima-diljem-ukrajine-ubijeno-24-ljudi/2863852.aspx",
+      "published": "2026-12-02T22:20:00.000Z",
+      "source": "Index",
+      "category": "general",
+      "xml_category": "vijesti",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "al-jazeera-17",
+      "title": "Why are Democrats seeking to block Trump’s nuclear deal with Saudi Arabia?",
+      "summary": "US senators are days away from voting on a resolution to block a civilian nuclear agreement with Saudi Arabia.",
+      "link": "https://www.aljazeera.com/features/2026/12/2/why-are-democrats-seeking-to-block-trumps-nuclear-deal-with-saudi-arabia?traffic_source=rss",
+      "published": "2026-12-02T22:16:12.000Z",
+      "source": "Al Jazeera",
+      "category": "general",
+      "xml_category": "news",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "al-jazeera-18",
+      "title": "Achraf Hakimi, Temwa Chawinga win 2026 African Player of the Year awards",
+      "summary": "Hakimi wins back-to-back awards, as Morocco also bag the Men&#039;s National Coach and Team of the Year honours.",
+      "link": "https://www.aljazeera.com/sports/2026/12/2/achraf-hakimi-temwa-chawinga-win-2026-african-player-of-the-year-awards?traffic_source=rss",
+      "published": "2026-12-02T22:15:16.000Z",
+      "source": "Al Jazeera",
+      "category": "general",
+      "xml_category": "sport",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "al-jazeera-19",
+      "title": "Bernie Sanders calls AI a national emergency, urges bold action",
+      "summary": "The US senator pushes for AI guardrails amid warnings of risks to humanity, employment and critical infrastructure.",
+      "link": "https://www.aljazeera.com/economy/2026/12/2/bernie-sanders-calls-ai-a-national-emergency-urges-bold-action?traffic_source=rss",
+      "published": "2026-12-02T21:54:19.000Z",
+      "source": "Al Jazeera",
+      "category": "ai",
+      "xml_category": "news",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "jutarnji-5",
+      "title": "Francuskoj izručen osumnjičenik za kemijski napad u kojem je poginulo više od 1400 ljudi",
+      "summary": "Libanonske vlasti u srijedu su Francuskoj izručile Basama Hasana, bivšeg visokog vojnog i sigurnosnog savjetnika svrgnutog sirijskog predsjednika Bašara al-Asada, zbog navodne uloge u napadima kemijskim oružjem, izjavile su za Reuters četiri osobe. Francuski istražni suci izdali su nalog za uhićenje",
+      "link": "https://www.jutarnji.hr/vijesti/svijet/francuskoj-izrucen-osumnjicenik-za-kemijski-napad-u-kojem-je-poginulo-vise-od-1400-ljudi-15771104",
+      "published": "2026-12-02T21:53:35.000Z",
+      "source": "Jutarnji",
+      "category": "general",
+      "xml_category": "svijet",
+      "tags": [],
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/02/f_40066467_1280.jpg?1796270127"
+    },
+    {
+      "id": "index-2",
+      "title": "Nezaposlenost u eurozoni najviša u tri godine. Hrvatska stoji dosta dobro",
+      "summary": "NEZAPOSLENOST u eurozoni blago je porasla u listopadu, dosegnuvši najvišu razinu u tri godine, dok se u Hrvatskoj zadržala osjetno ispod europskog prosjeka, pokazalo je danas izvješće Eurostata.",
+      "link": "https://www.index.hr/vijesti/clanak/nezaposlenost-u-eurozoni-najvisa-u-tri-godine-hrvatska-stoji-dosta-dobro/2863838.aspx",
+      "published": "2026-12-02T21:29:00.000Z",
+      "source": "Index",
+      "category": "general",
+      "xml_category": "vijesti",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "index-3",
+      "title": "AI divovi otvoreno priznaju da ne mogu kontrolirati ono što grade",
+      "summary": "VODEĆE svjetske kompanije za razvoj umjetne inteligencije mole da ih se uspori ili zaustavi.",
+      "link": "https://www.index.hr/vijesti/clanak/ai-divovi-otvoreno-priznaju-da-ne-mogu-kontrolirati-ono-sto-grade/2863623.aspx",
+      "published": "2026-12-02T21:19:00.000Z",
+      "source": "Index",
+      "category": "ai",
+      "xml_category": "vijesti",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "index-4",
+      "title": "VIDEO Hormuz se zacrvenio",
+      "summary": "OBILNE kiše na iranskom otoku Hormuzu, smještenom u blizini istoimenog tjesnaca, izazvale su neobičan prirodni fenomen. Kišnica je isprala crveno tlo s otoka prema obali i obojila more u intenzivnu crvenu boju.",
+      "link": "https://www.index.hr/vijesti/clanak/video-hormuz-se-zacrvenio/2863839.aspx",
+      "published": "2026-12-02T21:09:00.000Z",
+      "source": "Index",
+      "category": "general",
+      "xml_category": "vijesti",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "jutarnji-6",
+      "title": "Objavljen vjerni scenarij: Ovako bi izgledala prva 72 sata rata Rusije i NATO-a!",
+      "summary": "Estonija i njezini saveznici u NATO-u teško bi odbili koordinirani ruski vojni napad na tu malu baltičku državu, ali bi uspjeli zaustaviti napredovanje ruskih snaga izvan pograničnog područja, pokazala je ratna simulacija koju je proveo Međunarodni institut za strateške studije (IISS), o kojoj su iz",
+      "link": "https://www.jutarnji.hr/vijesti/svijet/objavljen-vjerni-scenarij-ovako-bi-izgledala-prva-72-sata-rata-rusije-i-nato-a-15771095",
+      "published": "2026-12-02T21:04:00.000Z",
+      "source": "Jutarnji",
+      "category": "general",
+      "xml_category": "svijet",
+      "tags": [],
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/02/f_40054931_1280.jpg?1796270127"
+    },
+    {
+      "id": "n1-info-2",
+      "title": "Amerikanci bi mogli doznati nove detalje o Epsteinu, sve ovisi o Trumpu",
+      "summary": "Američki Senat jednoglasno je usvojio novi prijedlog zakona kojim se Ministarstvo pravosuđa želi prisiliti na objavu dodatnih dokumenata povezanih s J",
+      "link": "https://n1info.hr/svijet/amerikanci-bi-mogli-doznati-nove-detalje-o-epsteinu-sve-ovisi-o-trumpu/",
+      "published": "2026-12-02T21:02:28.000Z",
+      "source": "N1 Info",
+      "category": "general",
+      "xml_category": "svijet",
+      "tags": [],
+      "image": "https://n1info.hr/media/images/2026/2/1771567546_Jeffrey_Epstein_AFP.width-1200.jpg"
+    },
+    {
+      "id": "index-5",
+      "title": "Ovi ljudi žele bolje povezati Baltik i Jadran, Europu i Aziju",
+      "summary": "U BRUXELLESU je održana konferencija \"Regionalna dimenzija Inicijative triju mora\", na kojoj se raspravljalo o snažnijem uključivanju regija, gradova i lokalnih zajednica u velike europske projekte prometnog, energetskog i digitalnog povezivanja, priopćio je ured HDZ-ova eurozastupnika Davora Ive St",
+      "link": "https://www.index.hr/vijesti/clanak/ovi-ljudi-zele-bolje-povezati-baltik-i-jadran-europu-i-aziju/2863835.aspx",
+      "published": "2026-12-02T21:01:00.000Z",
+      "source": "Index",
+      "category": "general",
+      "xml_category": "vijesti",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "jutarnji-7",
       "title": "Warren Buffett pretkraj života promijenio plan, njegovo troje djece neće naslijediti golemo bogatstvo!",
       "summary": "Američki milijarder i filantrop Warren Buffett, koji je preminuo u utorak u dobi od 96 godina, svojoj djeci nije ostavio bogatstvo koje je zaradio tijekom više od sedam desetljeća karijere. No, iako nisu naslijedili očevo bogatstvo, djeca su naslijedila kontrolu nad njim. --- Warren Buffett Saul Loe",
       "link": "https://www.jutarnji.hr/vijesti/svijet/warren-buffett-pretkraj-zivota-promijenio-plan-njegovo-troje-djece-nece-naslijediti-golemo-bogatstvo-15771094",
@@ -12,7 +468,7 @@
       "category": "general",
       "xml_category": "svijet",
       "tags": [],
-      "image": "https://media.jutarnji.hr/images/slike/2026/12/02/f_36734879_1280.jpg?1796244377"
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/02/f_36734879_1280.jpg?1796270127"
     },
     {
       "id": "bbc-4",
@@ -27,7 +483,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f135/live/4fc906d0-ee8d-11f1-99a1-253766e7ad8b.jpg"
     },
     {
-      "id": "index-0",
+      "id": "index-6",
       "title": "EU priprema nova ograničenja za Ruse. Ministri sutra raspravljaju o vizama",
       "summary": "ZBOG niza hibridnih napada, EU sutra planira pooštriti izdavanje viza ruskim turistima, sportašima i vojnicima radi zaštite sigurnosti Unije.",
       "link": "https://www.index.hr/vijesti/clanak/eu-priprema-nova-ogranicenja-za-ruse-ministri-sutra-raspravljaju-o-vizama/2863828.aspx",
@@ -39,7 +495,7 @@
       "image": null
     },
     {
-      "id": "n1-info-0",
+      "id": "n1-info-3",
       "title": "Iran zaprijetio napadima diljem regije: \"Nećemo ostaviti nikakvu infrastrukturu\"",
       "summary": "Načelnik glavnog stožera iranskih oružanih snaga Ali Abdollahi izjavio je u srijedu da će Teheran ciljati energetsku infrastrukturu diljem regije, ukl",
       "link": "https://n1info.hr/svijet/iran-zaprijetio-napadima-diljem-regije-necemo-ostaviti-nikakvu-infrastrukturu/",
@@ -63,7 +519,7 @@
       "image": null
     },
     {
-      "id": "index-1",
+      "id": "index-7",
       "title": "Libanon Francuskoj izručio bivšeg Asadova savjetnika",
       "summary": "LIBANONSKE vlasti su Francuskoj izručile Basama Hasana, bivšeg visokog vojnog i sigurnosnog savjetnika svrgnutog sirijskog predsjednika Bašara al-Asada, zbog navodne uloge u napadima kemijskim oružjem, izjavile su za Reuters četiri osobe.",
       "link": "https://www.index.hr/vijesti/clanak/libanon-francuskoj-izrucio-bivseg-asadova-savjetnika/2863830.aspx",
@@ -75,7 +531,7 @@
       "image": null
     },
     {
-      "id": "jutarnji-1",
+      "id": "jutarnji-8",
       "title": "Skandal u Njemačkoj: Ova pjesma upravo je zasjela na vrh ljestvice, YouTube odmah blokirao spot!",
       "summary": "Njemački pjevač Heino (87) izazvao je kontroverze nakon što je objavio techno obradu pjesme „Erika”, popularne vojne koračnice iz vremena nacističke Njemačke. Pjesma je ubrzo postala viralna na društvenim mrežama, a pjevač se našao na udaru kritika zbog optužbi da pridonosi normalizaciji nacističke.",
       "link": "https://www.jutarnji.hr/vijesti/svijet/skandal-u-njemackoj-ova-pjesma-upravo-je-zasjela-na-vrh-ljestvice-youtube-odmah-blokirao-spot-15771091",
@@ -84,10 +540,10 @@
       "category": "general",
       "xml_category": "svijet",
       "tags": [],
-      "image": "https://media.jutarnji.hr/images/slike/2026/12/02/f_40063077_1280.jpg?1796244377"
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/02/f_40063077_1280.jpg?1796270127"
     },
     {
-      "id": "jutarnji-2",
+      "id": "jutarnji-9",
       "title": "EU čelnici raspravljali o AI-ju, Plenković rekao da mogu pomoći i male države",
       "summary": "Europski čelnici u srijedu su se sastali u „izvanrednom modu” kako bi raspravili kašnjenje za Kinom i SAD-om po pitanju AI-ja, rekao je francuski predsjednik Emmanuel Macron na skupu u Parizu na kojem je hrvatski premijer Andrej Plenković naglasio da europskom razvoju na tom polju mogu pomoći i manj",
       "link": "https://www.jutarnji.hr/vijesti/svijet/eu-celnici-raspravljali-o-ai-ju-plenkovic-rekao-da-mogu-pomoci-i-male-drzave-15771089",
@@ -96,7 +552,7 @@
       "category": "ai",
       "xml_category": "svijet",
       "tags": [],
-      "image": "https://media.jutarnji.hr/images/slike/2026/12/02/f_40064758_1280.jpg?1796244377"
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/02/f_40064758_1280.jpg?1796270127"
     },
     {
       "id": "al-jazeera-1",
@@ -147,7 +603,7 @@
       "image": null
     },
     {
-      "id": "index-2",
+      "id": "index-8",
       "title": "Iran: Ako napadnu našu energetsku infrastrukturu, uzvratit ćemo diljem regije",
       "summary": "IRAN prijeti uništenjem energetske infrastrukture diljem regije u slučaju napada na njihova postrojenja.",
       "link": "https://www.index.hr/vijesti/clanak/iran-ako-napadnu-nasu-energetsku-infrastrukturu-uzvratit-cemo-diljem-regije/2863820.aspx",
@@ -159,7 +615,7 @@
       "image": null
     },
     {
-      "id": "n1-info-3",
+      "id": "n1-info-6",
       "title": "Čelnici EU-a žele ubrzati razvoj AI-ja, Plenković predstavio hrvatske adute",
       "summary": "Europski čelnici u srijedu su se sastali u „izvanrednom modu” kako bi raspravili kašnjenje za Kinom i SAD-om po pitanju AI-ja, rekao je francuski pred",
       "link": "https://n1info.hr/svijet/celnici-eu-a-zele-ubrzati-razvoj-ai-ja-plenkovic-predstavio-hrvatske-adute/",
@@ -171,7 +627,7 @@
       "image": "https://n1info.hr/media/images/2026/12/2/1796241970_macron_plenkovic.width-1200.png"
     },
     {
-      "id": "index-3",
+      "id": "index-9",
       "title": "EU čelnici raspravljali o AI-ju. Plenković: I male države mogu pomoći",
       "summary": "EUROPSKI čelnici u Parizu su raspravili o bržem razvoju umjetne inteligencije.",
       "link": "https://www.index.hr/vijesti/clanak/eu-celnici-raspravljali-o-aiju-plenkovic-rekao-da-mogu-pomoci-i-male-drzave/2863821.aspx",
@@ -195,7 +651,7 @@
       "image": null
     },
     {
-      "id": "index-4",
+      "id": "index-10",
       "title": "Američki Senat odobrio objavu novih dokumenata o Epsteinu",
       "summary": "AMERIČKI Senat jednoglasno je usvojio novi zakon kojim se od Ministarstva pravosuđa traži objava dodatnih dokumenata o Jeffreyju Epsteinu. Prijedlog je sada poslan predsjedniku Trumpu na potpis.",
       "link": "https://www.index.hr/vijesti/clanak/americki-senat-odobrio-objavu-novih-dokumenata-o-epsteinu/2863822.aspx",
@@ -207,7 +663,7 @@
       "image": null
     },
     {
-      "id": "index-5",
+      "id": "index-11",
       "title": "Muškarac u New Jerseyju ubio policajca i dvoje djece. Policija ubila njega",
       "summary": "MUŠKARAC u New Jerseyju ubio je policajca i dvoje djece tijekom napada u tri grada.",
       "link": "https://www.index.hr/vijesti/clanak/muskarac-u-new-jerseyju-ubio-policajca-i-dvoje-djece-policija-ubila-njega/2863819.aspx",
@@ -219,7 +675,7 @@
       "image": null
     },
     {
-      "id": "jutarnji-3",
+      "id": "jutarnji-10",
       "title": "Iran zaprijetio najozbiljnije dosad",
       "summary": "Načelnik glavnog stožera iranskih oružanih snaga Ali Abdollahi izjavio je u srijedu da će Teheran ciljati energetsku infrastrukturu diljem regije, uključujući naftne terminale, ako iranska energetska infrastruktura bude napadnuta. \"Ako napadnu naše elektrane, naše plinske elektrane ili naše rafineri",
       "link": "https://www.jutarnji.hr/vijesti/svijet/iran-zaprijetio-najozbiljnije-dosad-15771079",
@@ -228,10 +684,10 @@
       "category": "general",
       "xml_category": "svijet",
       "tags": [],
-      "image": "https://media.jutarnji.hr/images/slike/2026/12/02/f_40065802_1280.jpg?1796244377"
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/02/f_40065802_1280.jpg?1796270127"
     },
     {
-      "id": "jutarnji-4",
+      "id": "jutarnji-11",
       "title": "Predsjednik srpske Skupštine nakon sastanka s ruskim ambasadorom poslao jasnu poruku",
       "summary": "Predsjednik Skupštine Srbije Aleksandar Čupić poručio je ruskom ambasadoru Aleksandru Bocan-Harčenku da Srbija neće uvesti sankcije Rusiji te da ne očekuje promjene u snabdijevanju ruskim plinom u okviru postojećeg aranžmana, piše N1. Na sastanku održanom u utorak Čupić je istaknuo da je trenutačni.",
       "link": "https://www.jutarnji.hr/vijesti/svijet/predsjednik-srpske-skupstine-nakon-sastanka-s-ruskim-ambasadorom-poslao-jasnu-poruku-15771076",
@@ -240,7 +696,7 @@
       "category": "politika",
       "xml_category": "svijet",
       "tags": [],
-      "image": "https://media.jutarnji.hr/images/slike/2026/12/02/f_40033201_1280.jpg?1796244377"
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/02/f_40033201_1280.jpg?1796270127"
     },
     {
       "id": "al-jazeera-6",
@@ -255,7 +711,7 @@
       "image": null
     },
     {
-      "id": "jutarnji-5",
+      "id": "jutarnji-12",
       "title": "Slavni list na udaru zbog snimki našminkanih dječaka iz Afganistana: ‘Pa znate li zašto tako izgledaju, istina je brutalna!‘",
       "summary": "Fotoreportaža Washington Posta o afganistanskim dječacima i mladićima, našminkanima i u odjeći jarkih boja, izazvala je oštre kritike zbog prešućivanja brutalne stvarnosti o seksualnom zlostavljanju dječaka. Ono što su oni predstavili kao specifičan modni izričaj mladih u zabačenom selu na istoku Af",
       "link": "https://www.jutarnji.hr/vijesti/svijet/slavni-list-na-udaru-zbog-snimki-nasminkanih-djecaka-iz-afganistana-pa-znate-li-zasto-tako-izgledaju-istina-je-brutalna-15771074",
@@ -264,7 +720,7 @@
       "category": "general",
       "xml_category": "svijet",
       "tags": [],
-      "image": "https://media.jutarnji.hr/images/slike/2026/12/02/f_40063422_1280.jpg?1796244377"
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/02/f_40063422_1280.jpg?1796270127"
     },
     {
       "id": "al-jazeera-7",
@@ -279,7 +735,7 @@
       "image": null
     },
     {
-      "id": "index-6",
+      "id": "index-12",
       "title": "Uhićeni muškarac i žena kod Londona. Sumnja se da su pomagali Iranu",
       "summary": "UHIĆENI su muškarac i žena kod Londona zbog sumnje da su pomagali iranskoj obavještajnoj službi.",
       "link": "https://www.index.hr/vijesti/clanak/uhiceni-muskarac-i-zena-kod-londona-sumnja-se-da-su-pomagali-iranu/2863809.aspx",
@@ -303,7 +759,7 @@
       "image": null
     },
     {
-      "id": "index-7",
+      "id": "index-13",
       "title": "Francuska i Nizozemska potpisale sporazum o nuklearnom odvraćanju",
       "summary": "FRANCUSKI predsjednik Emmanuel Macron i nizozemski premijer Rob Jetten potpisali su danas u Parizu \"okvir za bilateralnu suradnju\" u području nuklearnog odvraćanja koji će, kako su istaknuli, ojačati stratešku stabilnost Europe.",
       "link": "https://www.index.hr/vijesti/clanak/francuska-i-nizozemska-potpisale-sporazum-o-nuklearnom-odvracanju/2863806.aspx",
@@ -363,19 +819,7 @@
       "image": null
     },
     {
-      "id": "bbc-1",
-      "title": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
-      "summary": "Six others have been killed in a Russian air strike on the main bus terminal in Ukraine's second largest city, Kharkiv, local officials say.",
-      "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02T19:01:39.000Z",
-      "source": "BBC",
-      "category": "ai",
-      "xml_category": "",
-      "tags": [],
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg"
-    },
-    {
-      "id": "index-8",
+      "id": "index-14",
       "title": "U JAR-u pronađena 122 tijela. Pogrebna poduzeća obiteljima davala lažni pepeo",
       "summary": "POLICIJA u Cape Townu istražuje prevaru pogrebnih poduzeća nakon pronalaska 122 tijela na više lokacija.",
       "link": "https://www.index.hr/vijesti/clanak/u-jaru-pronadjena-122-tijela-pogrebna-poduzeca-obiteljima-davala-lazni-pepeo/2863802.aspx",
@@ -423,7 +867,7 @@
       "image": null
     },
     {
-      "id": "n1-info-9",
+      "id": "n1-info-12",
       "title": "Huang je vraćen na posao nakon izvanbračne afere, ali žena s kojom ju je imao - nije",
       "summary": "Kimberly Powell, potpredsjednica Nvidije zadužena za područje zdravstva, na dopustu je nakon što su mediji izvijestili o njezinoj navodnoj vezi s glav",
       "link": "https://n1info.hr/svijet/huang-je-vracen-na-posao-nakon-izvanbracne-afere-ali-zena-s-kojom-ju-je-imao-nije/",
@@ -435,7 +879,7 @@
       "image": "https://n1info.hr/media/images/2026/11/10/1794293287_000_D3XH82F.width-1200.jpg"
     },
     {
-      "id": "index-9",
+      "id": "index-15",
       "title": "Predsjednik odbora za Nobelovu nagradu za mir neće dobiti novi mandat",
       "summary": "ODLUKA laburista da uskrate novi mandat predsjedniku Nobelova odbora za mir izazvala je sumnje u politički utjecaj na to neovisno tijelo.",
       "link": "https://www.index.hr/vijesti/clanak/predsjednik-odbora-za-nobelovu-nagradu-za-mir-nece-dobiti-novi-mandat/2863793.aspx",
@@ -459,7 +903,7 @@
       "image": null
     },
     {
-      "id": "index-10",
+      "id": "index-16",
       "title": "Rusija: Ukrajinski napad na brodove kod Libije izveden je iz Albanije",
       "summary": "RUSIJA tvrdi da je ukrajinski napad na ruske brodove u Libiji pokrenut iz Albanije.",
       "link": "https://www.index.hr/vijesti/clanak/rusija-ukrajinski-napad-na-brodove-kod-libije-izveden-je-iz-albanije/2863783.aspx",
@@ -471,7 +915,7 @@
       "image": null
     },
     {
-      "id": "n1-info-10",
+      "id": "n1-info-13",
       "title": "Rusija pozvala veleposlanike Albanije i Libije na razgovor zbog ukrajinskih dronove",
       "summary": "Rusija je pozvala veleposlanike Albanije i Libije kako bi izrazila prosvjed zbog ukrajinskog napada na ruska plovila u tranzitu, kako ih je nazvala, u",
       "link": "https://n1info.hr/svijet/rusija-pozvala-veleposlanike-albanije-i-libije-na-razgovor-zbog-ukrajinskih-dronove/",
@@ -483,7 +927,7 @@
       "image": "https://n1info.hr/media/original_images/1787593872_1200x675_cmsv2_e11e1287-5fee-5f97-b9ae-52b58d417b6f-.avif"
     },
     {
-      "id": "index-11",
+      "id": "index-17",
       "title": "Rekordno zagrijavanje Zemlje. Znanstvenik: Studeni je bio nevjerojatno topao",
       "summary": "STUDENI je prvi mjesec u povijesti s temperaturom dva stupnja iznad predindustrijske razine.",
       "link": "https://www.index.hr/vijesti/clanak/rekordno-zagrijavanje-zemlje-znanstvenik-studeni-je-bio-nevjerojatno-topao/2863778.aspx",
@@ -495,7 +939,7 @@
       "image": null
     },
     {
-      "id": "index-12",
+      "id": "index-18",
       "title": "VIDEO Centar Kijeva gori, raste broj mrtvih u masovnim ruskim napadima",
       "summary": "U NIZU ruskih napada na Kijev 2. prosinca poginulo je osam ljudi, a 47 ih je ranjeno. U gradu je izbilo više požara, a oštećena je i zgrada njemačkog veleposlanstva.",
       "link": "https://www.index.hr/vijesti/clanak/video-centar-kijeva-gori-raste-broj-mrtvih-u-golemim-ruskim-napadima/2863780.aspx",
@@ -507,19 +951,7 @@
       "image": null
     },
     {
-      "id": "bbc-6",
-      "title": "Trump condemns decision to strip John Wayne's name from California airport",
-      "summary": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport.",
-      "link": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02T17:59:24.000Z",
-      "source": "BBC",
-      "category": "ai",
-      "xml_category": "",
-      "tags": [],
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cbca/live/bc645de0-ee73-11f1-b90e-97940d1d4fba.jpg"
-    },
-    {
-      "id": "jutarnji-6",
+      "id": "jutarnji-13",
       "title": "Dodik opet prijeti",
       "summary": "Čelnik vladajuće stranke u Republici Srpskoj Milorad Dodik ponovo je u srijedu doveo u pitanje uspostavu vlasti u BiH na temelju rezultata izbora iz listopada zaprijetivši kako dogovora o tome neće biti ne ispune li se uvjeti na kojima inzistira. Dodik je pred novinarima na Jahorini omalovažavao zak",
       "link": "https://www.jutarnji.hr/vijesti/svijet/dodik-opet-prijeti-15771061",
@@ -528,7 +960,7 @@
       "category": "general",
       "xml_category": "svijet",
       "tags": [],
-      "image": "https://media.jutarnji.hr/images/slike/2026/12/02/f_37588256_1280.jpg?1796244377"
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/02/f_37588256_1280.jpg?1796270127"
     },
     {
       "id": "index-1",
@@ -543,7 +975,7 @@
       "image": null
     },
     {
-      "id": "n1-info-12",
+      "id": "n1-info-15",
       "title": "Dodik prijeti novim blokadama u BiH: Postavio uvjete za uspostavu vlasti",
       "summary": "Čelnik vladajuće stranke u Republici Srpskoj Milorad Dodik ponovo je u srijedu doveo u pitanje uspostavu vlasti u BiH na temelju rezultata izbora iz l",
       "link": "https://n1info.hr/regija/dodik-prijeti-novim-blokadama-u-bih-postavio-uvjete-za-uspostavu-vlasti/",
@@ -553,18 +985,6 @@
       "xml_category": "regija",
       "tags": [],
       "image": "https://n1info.hr/media/images/2026/12/2/1796233415_PXL_221126_162946228_1.width-1200.jpg"
-    },
-    {
-      "id": "bbc-0",
-      "title": "Rubio warns Ukraine war risks spreading into other countries",
-      "summary": "The US Secretary of State was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
-      "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02T17:43:20.000Z",
-      "source": "BBC",
-      "category": "ai",
-      "xml_category": "",
-      "tags": [],
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79a5/live/689335c0-ee6d-11f1-b90e-97940d1d4fba.jpg"
     },
     {
       "id": "al-jazeera-16",
@@ -591,7 +1011,7 @@
       "image": null
     },
     {
-      "id": "jutarnji-7",
+      "id": "jutarnji-14",
       "title": "Znakovit potez Danske: Pogledajte kakvo pojačanje stiže u NATO! Putinu se ovo neće svidjeti",
       "summary": "Danska kupuje dronove dugog dometa kojima bi mogla gađati ciljeve na ruskom teritoriju ako Rusija Vladimira Putina napadne NATO, doznala je danska televizija TV 2, a prenosi norveški Nettavisen. Riječ je o dronovima tipa Alphawing, koje proizvodi tvrtka Integrate DG, navodi TV 2. Koliko je točno let",
       "link": "https://www.jutarnji.hr/vijesti/svijet/znakovit-potez-danske-pogledajte-kakvo-pojacanje-stize-u-nato-putinu-se-ovo-nece-svidjeti-15771053",
@@ -600,7 +1020,7 @@
       "category": "general",
       "xml_category": "svijet",
       "tags": [],
-      "image": "https://media.jutarnji.hr/images/slike/2026/12/02/f_40062874_1280.jpg?1796244377"
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/02/f_40062874_1280.jpg?1796270127"
     },
     {
       "id": "al-jazeera-18",
@@ -615,7 +1035,7 @@
       "image": null
     },
     {
-      "id": "bbc-11",
+      "id": "bbc-9",
       "title": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
       "summary": "Leticia Ocampos, wife of jailed former President Santiago Peña, denies being a co-perpetrator in the collapse which triggered a financial crisis.",
       "link": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
@@ -663,7 +1083,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1a1/live/6bb98f20-ee85-11f1-abd1-5701c4c00f42.jpg"
     },
     {
-      "id": "index-13",
+      "id": "index-19",
       "title": "Trump želi ugostiti Putina i Xija na svom luksuznom imanju na Floridi",
       "summary": "TRUMP planira premjestiti summit G20 u Mar-a-Lago radi susreta s Putinom i Xijem.",
       "link": "https://www.index.hr/vijesti/clanak/trump-zeli-ugostiti-putina-i-xija-na-svom-luksuznom-imanju-na-floridi/2863750.aspx",
@@ -675,7 +1095,7 @@
       "image": null
     },
     {
-      "id": "n1-info-15",
+      "id": "n1-info-18",
       "title": "SAD istražuje navodno kinesko testiranje oružja u svemiru, oglasio se Trump",
       "summary": "Sjedinjene Države istražuju izvješća o navodnom kineskom testiranju oružja u niskoj Zemljinoj orbiti do kojeg je došlo u listopadu, izjavio je u utora",
       "link": "https://n1info.hr/svijet/sad-istrazuje-navodno-kinesko-testiranje-oruzja-u-svemiru-oglasio-se-trump/",
@@ -735,7 +1155,7 @@
       "image": null
     },
     {
-      "id": "bbc-8",
+      "id": "bbc-10",
       "title": "Two children and police officer killed by man in New Jersey",
       "summary": "The suspect, Landy Acevedo-Rodriguez, was later killed after he fired at police, the authorities say.",
       "link": "https://www.bbc.co.uk/news/articles/c8qlqkpr4n0wo?at_medium=RSS&at_campaign=rss",
@@ -855,7 +1275,7 @@
       "image": null
     },
     {
-      "id": "jutarnji-8",
+      "id": "jutarnji-15",
       "title": "VIDEO Masivni ruski udar kod njemačkog veleposlanstva u Kijevu, stižu užasne snimke",
       "summary": "Ruski dron pogodio je parkiralište u blizini ulaza u zgradu njemačkog veleposlanstva u središtu Kijeva oko 16 sati po lokalnom vremenu, odnosno 15 sati po hrvatskom. Trenutačno nema informacija o žrtvama ili šteti na zgradi njemačkog diplomatskog predstavništva. Sjedište njemačkog veleposlanstva nal",
       "link": "https://www.jutarnji.hr/vijesti/svijet/video-masivni-ruski-udar-kod-njemackog-veleposlanstva-u-kijevu-stizu-uzasne-snimke-15771028",
@@ -864,7 +1284,7 @@
       "category": "general",
       "xml_category": "svijet",
       "tags": [],
-      "image": "https://media.jutarnji.hr/images/slike/2026/12/02/f_40064582_1280.jpg?1796244377"
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/02/f_40064582_1280.jpg?1796270127"
     },
     {
       "id": "al-jazeera-12",
@@ -891,7 +1311,7 @@
       "image": "https://n1info.hr/media/images/1796215118_2026-11-06T110108Z_816645926_RC2W89AZ3AZT_RTRMADP_3_U.width-1200.JPG"
     },
     {
-      "id": "jutarnji-9",
+      "id": "jutarnji-16",
       "title": "Slovenska predsjednica neočekivano dobiva veliku ulogu u pregovorima s Putinom?",
       "summary": "Bivša austrijska ministrica vanjskih poslova Karin Kneissl predložila je u utorak slovensku predsjednicu Natašu Pirc Musar za moguću europsku pregovaračicu o Ukrajini, navodeći njezine veze s američkom prvom damom Melanijom Trump te neutralan stav prema ruskom i ukrajinskom vodstvu, objavila je rusk",
       "link": "https://www.jutarnji.hr/vijesti/svijet/slovenska-predsjednica-neocekivano-dobiva-veliku-ulogu-u-pregovorima-s-putinom-15771021",
@@ -900,7 +1320,7 @@
       "category": "general",
       "xml_category": "svijet",
       "tags": [],
-      "image": "https://media.jutarnji.hr/images/slike/2026/12/02/f_39393981_1280.jpg?1796244377"
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/02/f_39393981_1280.jpg?1796270127"
     },
     {
       "id": "al-jazeera-13",
@@ -915,7 +1335,7 @@
       "image": null
     },
     {
-      "id": "jutarnji-10",
+      "id": "jutarnji-17",
       "title": "Zaoštravaju se odnosi Irana i BiH zbog protjerivanja, Teheran prijeti reciprocitetom",
       "summary": "Vlasti Bosne i Hercegovine pozvale su Iran da na diplomatsku službu u Sarajevo pošalju osobe koje će se doista baviti diplomacijom, a ne \"drugim poslovima\", odbacivši kritike i prijetnje iz Teherana nakon što su iz BiH protjerani Iranci proglašeni sigurnosnom prijetnjom. Takvu poruku u srijedu je pr",
       "link": "https://www.jutarnji.hr/vijesti/svijet/zaostravaju-se-odnosi-irana-i-bih-zbog-protjerivanja-teheran-prijeti-reciprocitetom-15771020",
@@ -924,7 +1344,7 @@
       "category": "general",
       "xml_category": "svijet",
       "tags": [],
-      "image": "https://media.jutarnji.hr/images/slike/2026/12/02/f_40055569_1280.jpg?1796244377"
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/02/f_40055569_1280.jpg?1796270127"
     },
     {
       "id": "al-jazeera-14",
@@ -987,7 +1407,7 @@
       "image": null
     },
     {
-      "id": "jutarnji-11",
+      "id": "jutarnji-18",
       "title": "Estonci otkrili što je ruska vojska napravila u 2.00 ujutro, tik prije zatvaranja granice",
       "summary": "Estonske vlasti objavile su da je lokalni proizvođač bespilotnih letjelica po drugi put bio meta napada u razdoblju kada je ta baltička država zatvorila svoju granicu s Rusijom, objavio je Bloomberg. Uredi tvrtke Threod Systems našli su se na meti u ponedjeljak u 2 sata ujutro, priopćilo je u srijed",
       "link": "https://www.jutarnji.hr/vijesti/svijet/estonci-otkrili-sto-je-ruska-vojska-napravila-u-2-00-ujutro-tik-prije-zatvaranja-granice-15771011",
@@ -996,7 +1416,7 @@
       "category": "general",
       "xml_category": "svijet",
       "tags": [],
-      "image": "https://media.jutarnji.hr/images/slike/2026/12/02/f_40058347_1280.jpg?1796244377"
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/02/f_40058347_1280.jpg?1796270127"
     },
     {
       "id": "al-jazeera-16",
@@ -1011,7 +1431,7 @@
       "image": null
     },
     {
-      "id": "jutarnji-12",
+      "id": "jutarnji-19",
       "title": "Najnoviji podaci iz EU otkrivaju: Ovo se dogodilo prvi put u povijesti autoindustrije",
       "summary": "Prodaja električnih automobila po prvi je put u razdoblju od punih godinu dana nadmašila prodaju automobila na benzinski pogon u Europskoj uniji, objavio je energetski institut Ember. Udio baterijskih električnih vozila (BEV) u novim registracijama automobila u EU dosegnuo je 23 posto u razdoblju od",
       "link": "https://www.jutarnji.hr/vijesti/svijet/najnoviji-podaci-iz-eu-otkrivaju-ovo-se-dogodilo-prvi-put-u-povijesti-autoindustrije-15771004",
@@ -1020,7 +1440,7 @@
       "category": "general",
       "xml_category": "svijet",
       "tags": [],
-      "image": "https://media.jutarnji.hr/images/slike/2026/12/02/f_40063766_1280.jpg?1796244377"
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/02/f_40063766_1280.jpg?1796270127"
     },
     {
       "id": "index-16",
@@ -1035,7 +1455,7 @@
       "image": null
     },
     {
-      "id": "bbc-10",
+      "id": "bbc-11",
       "title": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
       "summary": "Analysis of shipping data by BBC Verify shows the tanker also has longstanding links with Iran.",
       "link": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss",
@@ -1491,7 +1911,7 @@
       "image": "https://n1info.hr/media/images/1796210523_2026-12-01T122325Z_1968005763_RC2BCOAXBR5L_RTRMADP_3_.width-1200.JPG"
     },
     {
-      "id": "bbc-13",
+      "id": "bbc-14",
       "title": "Several injured in fire at Central African Republic facility housing US-deported migrants",
       "summary": "Hundreds of migrants have been deported from the US to third-party African countries they have no ties to.",
       "link": "https://www.bbc.co.uk/news/articles/cme8766k31l5o?at_medium=RSS&at_campaign=rss",
@@ -1539,7 +1959,7 @@
       "image": null
     },
     {
-      "id": "bbc-14",
+      "id": "bbc-15",
       "title": "UK to sanction 'Russia's answer' to Starlink satellite system",
       "summary": "Ed Miliband says Britain's support for Ukraine is \"unshakeable\" as he arrived to a meeting of Nato foreign secretaries.",
       "link": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss",
@@ -1575,7 +1995,7 @@
       "image": null
     },
     {
-      "id": "bbc-12",
+      "id": "bbc-13",
       "title": "China tested a new space-based weapon, Pentagon says",
       "summary": "The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests.",
       "link": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
@@ -1851,7 +2271,7 @@
       "image": null
     },
     {
-      "id": "bbc-9",
+      "id": "bbc-12",
       "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
       "summary": "Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away.",
       "link": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
@@ -1923,7 +2343,7 @@
       "image": null
     },
     {
-      "id": "bbc-17",
+      "id": "bbc-18",
       "title": "Ugandan music legend Jose Chameleone dies aged 47",
       "summary": "No official cause of death has been announced but the singer had been battling ill health in recent years.",
       "link": "https://www.bbc.co.uk/news/articles/c6rrgk2vvgdpo?at_medium=RSS&at_campaign=rss",
@@ -2175,7 +2595,7 @@
       "image": null
     },
     {
-      "id": "bbc-15",
+      "id": "bbc-16",
       "title": "Chinese cuisine gains Unesco cultural heritage status",
       "summary": "Techniques for making Lanzhou beef noodles, fermented tofu and steamed buns were part of China's submission.",
       "link": "https://www.bbc.co.uk/news/articles/cqd01k4znkpko?at_medium=RSS&at_campaign=rss",
@@ -2355,7 +2775,7 @@
       "image": "https://n1info.hr/media/images/2026/12/1/1796146994_rutte_i_putin.width-1200.png"
     },
     {
-      "id": "bbc-18",
+      "id": "bbc-19",
       "title": "MLB lockout begins after failure to agree deal",
       "summary": "The start of the 2027 Major League Baseball season is in doubt after owners and the players' union fail to agree on a collective bargaining agreement.",
       "link": "https://www.bbc.co.uk/sport/baseball/articles/cwp9dk7eyxkjo?at_medium=RSS&at_campaign=rss",
@@ -2415,7 +2835,7 @@
       "image": null
     },
     {
-      "id": "bbc-16",
+      "id": "bbc-17",
       "title": "Chinese man to be charged with murder after pushing woman onto Tokyo train tracks",
       "summary": "The man said he targeted the woman so that he would receive the death penalty.",
       "link": "https://www.bbc.co.uk/news/articles/c5n4edjzjx7jo?at_medium=RSS&at_campaign=rss",
@@ -3011,522 +3431,6 @@
       "source": "Al Jazeera",
       "category": "general",
       "xml_category": "show types",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "al-jazeera-19",
-      "title": "France strike puts wages and students’ futures in the spotlight",
-      "summary": "Workers and students have taken to the streets of Paris to demand higher wages and better funding for schools.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/aje-onl-nf_2-12-sv-workers-students-nationwide-strike-021226?traffic_source=rss",
-      "published": "2026-12-02T04:28:20.000Z",
-      "source": "Al Jazeera",
-      "category": "general",
-      "xml_category": "show types",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "al-jazeera-16",
-      "title": "Paraguay arrests former first lady in Ueno bank collapse inquiry",
-      "summary": "Former Paraguayan first lady Leticia Ocampos has been arrested on suspicion of money laundering and illicit enrichment.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/paraguay-arrests-former-first-lady-in-ueno-bank-collapse-inquiry?traffic_source=rss",
-      "published": "2026-12-02T04:28:06.000Z",
-      "source": "Al Jazeera",
-      "category": "general",
-      "xml_category": "show types",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "al-jazeera-17",
-      "title": "Tributes flow for Michael Caine, dead at 93",
-      "summary": "Tributes have been flowing in for British actor Michael Caine who died at age 93.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/tributes-flow-for-michael-caine-dead-at-93?traffic_source=rss",
-      "published": "2026-12-02T04:15:21.000Z",
-      "source": "Al Jazeera",
-      "category": "ai",
-      "xml_category": "show types",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "jutarnji-17",
-      "title": "VIDEO Pomalo je nadrealno kakav je poklon dobio Trump od predsjednika Azerbejdžana. Trump u esktazi: ‘Remek-djelo‘",
-      "summary": "Azerbajdžanski predsjednik Ilham Alijev stigao je u utorak u Bijelu kuću s neobičnim diplomatskim darom za američkog predsjednika Donalda Trumpa – velikim, bogato ukrašenim tepihom u perzijskom stilu, na kojem je istkan lik samog Trumpa. Tepih je bio izložen na stolu u dvorani za sastanke američke v",
-      "link": "https://www.jutarnji.hr/vijesti/svijet/pomalo-je-nadrealno-kakav-je-poklon-dobio-trump-od-predsjednika-azerbejdzana-trump-u-esktazi-remek-djelo-15770783",
-      "published": "2026-12-02T04:07:00.000Z",
-      "source": "Jutarnji",
-      "category": "politika",
-      "xml_category": "svijet",
-      "tags": [],
-      "image": "https://media.jutarnji.hr/images/slike/2026/12/02/f_40062295_1280.gif?1796216425"
-    },
-    {
-      "id": "jutarnji-18",
-      "title": "Novi veliki inicident na Baltiku",
-      "summary": "Dva poljska borbena zrakoplova presrela su u utorak, 1. prosinca, ruski izviđački zrakoplov iznad Baltičkog mora, objavio je poljski ministar obrane Władysław Kosiniak-Kamysz. Incident se dogodio manje od dva tjedna nakon što su tri ruska balistička projektila pala na istok Poljske, dodatno zaoštriv",
-      "link": "https://www.jutarnji.hr/vijesti/svijet/novi-veliki-inicident-na-baltiku-15770782",
-      "published": "2026-12-02T03:43:00.000Z",
-      "source": "Jutarnji",
-      "category": "general",
-      "xml_category": "svijet",
-      "tags": [],
-      "image": "https://media.jutarnji.hr/images/slike/2026/12/02/f_40062191_1280.jpg?1796216425"
-    },
-    {
-      "id": "jutarnji-19",
-      "title": "Kijev iznenadio priznanjem nakon međunarodne bure koju je izazvao Trumpov zet",
-      "summary": "Ukrajinski pregovarači ne očekuju smjenu izaslanika američkog predsjednika Donalda Trumpa, unatoč kontroverzama koje su izazvale njihove izjave o Rusiji i Ukrajini, otkrili su za Kyiv Independent izvori upućeni u tijek pregovora. Štoviše, ni sami ne vide osobit razlog da inzistiraju na njihovoj smje",
-      "link": "https://www.jutarnji.hr/vijesti/svijet/iznenadujuce-priznanje-u-kijevu-nakon-medunarodne-bure-koju-je-izazvao-trumpov-zet-pa-nije-ni-steve-budala-15770781",
-      "published": "2026-12-02T03:26:00.000Z",
-      "source": "Jutarnji",
-      "category": "general",
-      "xml_category": "svijet",
-      "tags": [],
-      "image": "https://media.jutarnji.hr/images/slike/2026/12/02/f_39025028_1280.jpg?1796216425"
-    },
-    {
-      "id": "al-jazeera-18",
-      "title": "Trump praises Azerbaijani rug featuring his face",
-      "summary": "Donald Trump praised a portrait rug gifted by Azerbaijan, calling it a ‘magnificent masterpiece’.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/2-12-clip-trump-praises-portrait-rug-from-azerbaijan?traffic_source=rss",
-      "published": "2026-12-02T03:09:44.000Z",
-      "source": "Al Jazeera",
-      "category": "ai",
-      "xml_category": "show types",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "al-jazeera-19",
-      "title": "Saudi Arabia, Qatar sign defence cooperation agreement",
-      "summary": "Pact will contribute to the Qatari-Saudi &#039;defence partnership and enhanced joint coordination&#039;, minister says.",
-      "link": "https://www.aljazeera.com/news/2026/12/2/saudi-arabia-qatar-sign-defence-cooperation-agreement?traffic_source=rss",
-      "published": "2026-12-02T02:52:13.000Z",
-      "source": "Al Jazeera",
-      "category": "general",
-      "xml_category": "news",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "al-jazeera-16",
-      "title": "US business leaders pay tribute to legendary investor Warren Buffett",
-      "summary": "Bill Gates and Tim Cook lead tributes to &#039;Oracle of Omaha&#039;.",
-      "link": "https://www.aljazeera.com/economy/2026/12/2/business-leaders-pay-tribute-to-legendary-investor-warren-buffett?traffic_source=rss",
-      "published": "2026-12-02T02:30:39.000Z",
-      "source": "Al Jazeera",
-      "category": "general",
-      "xml_category": "news",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "al-jazeera-17",
-      "title": "Canada reveals 125,000 global affairs files were breached in cyberattacks",
-      "summary": "Officials have blamed &#039;malicious actors&#039; using AI-enabled tools, but further details have yet to be released.",
-      "link": "https://www.aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks?traffic_source=rss",
-      "published": "2026-12-02T02:29:22.000Z",
-      "source": "Al Jazeera",
-      "category": "ai",
-      "xml_category": "news",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "bbc-19",
-      "title": "BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack",
-      "summary": "At least five people have died and more than 50 were injured in Ukraine after a major Russian attack on Tuesday, local authorities have said.",
-      "link": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02T01:54:24.000Z",
-      "source": "BBC",
-      "category": "general",
-      "xml_category": "",
-      "tags": [],
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f57a/live/a6d8d1b0-edef-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
-      "id": "al-jazeera-18",
-      "title": "Lebanese soldier killed during Hezbollah protests",
-      "summary": "A Lebanese soldier was killed amid protests against the government’s decision to prosecute 13 people.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/lebanese-soldier-killed-during-hezbollah-protests?traffic_source=rss",
-      "published": "2026-12-02T01:53:44.000Z",
-      "source": "Al Jazeera",
-      "category": "general",
-      "xml_category": "show types",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "al-jazeera-19",
-      "title": "Two explosions rock Mexico’s Zacatecas state amid cartel turf war",
-      "summary": "Authorities have yet to establish whether the explosions are connected as experts report a rise in bomb attacks.",
-      "link": "https://www.aljazeera.com/news/2026/12/2/two-explosions-rock-mexicos-zacatecas-state-amid-cartel-turf-war?traffic_source=rss",
-      "published": "2026-12-02T01:46:52.000Z",
-      "source": "Al Jazeera",
-      "category": "general",
-      "xml_category": "news",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "al-jazeera-14",
-      "title": "Violent arrest of US mother over apparent parking violation",
-      "summary": "A sheriff’s deputy has been filmed violently arresting a young mother in front of her terrified child in Colorado.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/violent-arrest-of-us-mother-over-apparent-parking-violation?traffic_source=rss",
-      "published": "2026-12-02T01:30:25.000Z",
-      "source": "Al Jazeera",
-      "category": "tech",
-      "xml_category": "show types",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "jutarnji-17",
-      "title": "Stigli rezultati velikog istraživanja u Srbiji. Pogledajte koliko građana zapravo želi ulazak u Europsku uniju",
-      "summary": "Kada bi se sutra održao referendum o ulasku Srbije u Europsku uniju (EU), za europske bi se integracije izjasnilo 48,3 posto sudionika istraživanja javnog mnijenja koje je predstavio Institut društvenih znanosti, dok bi protiv članstva bilo 35 posto ispitanika, piše Blic. Rezultati istraživanja ‘Izm",
-      "link": "https://www.jutarnji.hr/vijesti/svijet/stigli-rezultati-velikog-istrazivanja-u-srbiji-pogledajte-koliko-gradana-zapravo-zeli-ulazak-u-europsku-uniju-15770778",
-      "published": "2026-12-02T01:24:00.000Z",
-      "source": "Jutarnji",
-      "category": "general",
-      "xml_category": "svijet",
-      "tags": [],
-      "image": "https://media.jutarnji.hr/images/slike/2026/12/01/f_39852336_1280.jpg?1796211278"
-    },
-    {
-      "id": "al-jazeera-15",
-      "title": "Warren Buffett, legendary investor, dies at 96",
-      "summary": "Warren Buffett, the legendary investor who transformed Berkshire Hathaway into a global business empire, has died.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/1-12-reported-warren-buffett-oracle-of-omaha-dies-96?traffic_source=rss",
-      "published": "2026-12-02T01:21:28.000Z",
-      "source": "Al Jazeera",
-      "category": "general",
-      "xml_category": "show types",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "bbc-4",
-      "title": "India wants a bigger parliament – but who wins, who loses?",
-      "summary": "India's delimitation will redraw electoral boundaries and test the balance between population and federal fairness.",
-      "link": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02T01:15:13.000Z",
-      "source": "BBC",
-      "category": "general",
-      "xml_category": "",
-      "tags": [],
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f59b/live/7b1275d0-ed50-11f1-9331-5f10f19f68d9.jpg"
-    },
-    {
-      "id": "al-jazeera-16",
-      "title": "UN migration agency ends support for US deportees sent to Cameroon",
-      "summary": "IOM says Cameroon&#039;s government has failed to meet &#039;basic rights and conditions&#039; for people deported by the US.",
-      "link": "https://www.aljazeera.com/news/2026/12/2/un-migration-agency-ends-support-for-us-deportees-sent-to-cameroon?traffic_source=rss",
-      "published": "2026-12-02T01:04:56.000Z",
-      "source": "Al Jazeera",
-      "category": "general",
-      "xml_category": "news",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "al-jazeera-17",
-      "title": "Venezuela’s interim president announces pardons for jailed protesters",
-      "summary": "President Delcy Rodriguez hopes to promote &#039;democratic coexistence&#039; with pardons for an unspecified number of prisoners.",
-      "link": "https://www.aljazeera.com/news/2026/12/2/venezuelas-interim-president-announces-pardons-for-jailed-protesters?traffic_source=rss",
-      "published": "2026-12-02T00:42:53.000Z",
-      "source": "Al Jazeera",
-      "category": "ai",
-      "xml_category": "news",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "bbc-1",
-      "title": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
-      "summary": "The UN estimates that some 70% of Ukraine's roofs contain asbestos, a deadly carcinogenic material.",
-      "link": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02T00:23:36.000Z",
-      "source": "BBC",
-      "category": "ai",
-      "xml_category": "",
-      "tags": [],
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c4b/live/0c58a390-e8e0-11f1-a3b9-79c60ec9ab33.jpg"
-    },
-    {
-      "id": "al-jazeera-18",
-      "title": "UN General Assembly urges end to Israel’s ‘unlawful presence’ in Palestine",
-      "summary": "Countries back resolutions on Palestinian self-determination and opposing Israel’s occupation of the Golan Heights.",
-      "link": "https://www.aljazeera.com/news/2026/12/2/un-general-assembly-backs-end-to-israels-unlawful-presence-in-palestine?traffic_source=rss",
-      "published": "2026-12-02T00:18:17.000Z",
-      "source": "Al Jazeera",
-      "category": "general",
-      "xml_category": "news",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "al-jazeera-19",
-      "title": "Mass trial of El Salvador ‘gang members’",
-      "summary": "El Salvador held a mass trial for 564 suspected members of one of Central America’s most powerful gangs.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/mass-trial-of-el-salvador-gang?traffic_source=rss",
-      "published": "2026-12-02T00:07:40.000Z",
-      "source": "Al Jazeera",
-      "category": "general",
-      "xml_category": "show types",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "al-jazeera-19",
-      "title": "Can Germany’s skills programme offer Namibia’s young people a way forward?",
-      "summary": "A German training initiative offers Namibian youth jobs abroad but raises brain drain concerns.",
-      "link": "https://www.aljazeera.com/news/2026/12/2/can-germanys-skills-programme-offer-namibias-young-people-a-way-forward?traffic_source=rss",
-      "published": "2026-12-02T00:03:10.000Z",
-      "source": "Al Jazeera",
-      "category": "general",
-      "xml_category": "news",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "index-11",
-      "title": "Umro Warren Buffet",
-      "summary": "WARREN Buffett, američki milijarder i jedan od najuspješnijih investitora svih vremena, umro je u 96. godini. Njegovu smrt potvrdila je kompanija Berkshire Hathaway, koju je tijekom više od šest desetljeća pretvorio iz posrnule tekstilne tvrtke u jedno od najvećih poslovnih carstava na svijetu.",
-      "link": "https://www.index.hr/vijesti/clanak/umro-warren-buffet/2863389.aspx",
-      "published": "2026-12-01T23:39:00.000Z",
-      "source": "Index",
-      "category": "general",
-      "xml_category": "vijesti",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "jutarnji-18",
-      "title": "Umro je Warren Buffett",
-      "summary": "U 96. godini preminuo je Warren Buffett, američki milijarder, filantrop i jedan od najuspješnijih investitora u povijesti, objavila je u utorak njegova kompanija Berkshire Hathaway. Buffetta su desetljećima opisivali kao čovjeka koji bolje od bilo koga na svijetu zna kako zaraditi novac. Malo je oni",
-      "link": "https://www.jutarnji.hr/vijesti/svijet/umro-je-warren-buffet-15770777",
-      "published": "2026-12-01T23:20:00.000Z",
-      "source": "Jutarnji",
-      "category": "general",
-      "xml_category": "svijet",
-      "tags": [],
-      "image": "https://media.jutarnji.hr/images/slike/2026/12/02/f_40061134_1280.png?1796211278"
-    },
-    {
-      "id": "jutarnji-19",
-      "title": "Tisuće ljudi u mraku, krenule evakuacije, zatvorene brojne atrakcije, izvanredno stanje u Los Angelesu",
-      "summary": "Upozorenja na bujične poplave na snazi ​​su diljem južne Kalifornije dok obilne kiše natapaju to područje, u kojem žive milijuni ljudi, javlja BBC. Oluje koje zahvaćaju područje Los Angelesa obično traju nekoliko dana i donose mjestimičnu kišu, ali ova je oluja intenzivna i u kratkom vremenu donosi.",
-      "link": "https://www.jutarnji.hr/vijesti/svijet/tisuce-ljudi-u-mraku-krenule-evakuacije-zatvorene-brojne-atrakcije-izvanredno-stanje-u-los-angelesu-15770776",
-      "published": "2026-12-01T22:59:00.000Z",
-      "source": "Jutarnji",
-      "category": "general",
-      "xml_category": "svijet",
-      "tags": [],
-      "image": "https://media.jutarnji.hr/images/slike/2026/12/01/f_40059569_1280.jpg?1796211278"
-    },
-    {
-      "id": "al-jazeera-0",
-      "title": "Yemeni government forces attack Houthi-held territory as battles spread",
-      "summary": "Yemeni government calls for unity amid intensified conflict with Houthi forces across several key battlegrounds.",
-      "link": "https://www.aljazeera.com/news/2026/12/1/yemeni-government-forces-attack-houthi-held-territory-as-battles-spread?traffic_source=rss",
-      "published": "2026-12-01T22:58:14.000Z",
-      "source": "Al Jazeera",
-      "category": "general",
-      "xml_category": "news",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "index-19",
-      "title": "Hrvatski zatvori su prenatrpani. \"35 žena je u ćeliji s dva WC-a\"",
-      "summary": "HRVATSKI zatvori su pretrpaniji nego ikad s 5500 zatvorenika na 4000 mjesta. Sindikat upozorava na nehumane uvjete, manjak policajaca i neaktivnost ministarstva unatoč tjednom priljevu novih zatvorenika.",
-      "link": "https://www.index.hr/vijesti/clanak/hrvatski-zatvori-su-prenatrpani-35-zena-je-u-celiji-s-dva-wca/2863387.aspx",
-      "published": "2026-12-01T22:46:00.000Z",
-      "source": "Index",
-      "category": "general",
-      "xml_category": "vijesti",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "bbc-19",
-      "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
-      "summary": "Many of the defendants have been held for years in prison without charge and without evidence being presented against them.",
-      "link": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-01T22:32:29.000Z",
-      "source": "BBC",
-      "category": "general",
-      "xml_category": "",
-      "tags": [],
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d63c/live/9012aec0-edd0-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
-      "id": "index-13",
-      "title": "Trump razgovarao s Netanyahuovim suparnikom. \"Na istoj smo valnoj duljini\"",
-      "summary": "DONALD Trump podržao je izraelskog oporbenog čelnika Gadija Eisenkota nakon njihovog razgovora, dok Eisenkot dovršava koalicijski sporazum kojim bi trebao zamijeniti Benjamina Netanyahua na mjestu premijera.",
-      "link": "https://www.index.hr/vijesti/clanak/trump-razgovarao-s-netanyahuovim-suparnikom-na-istoj-smo-valnoj-duljini/2863383.aspx",
-      "published": "2026-12-01T22:24:00.000Z",
-      "source": "Index",
-      "category": "general",
-      "xml_category": "vijesti",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "index-14",
-      "title": "Vatikan osudio napade izraelskih doseljenika na crkve na Zapadnoj obali",
-      "summary": "VATIKAN je osudio podmetanje požara izraelskih doseljenika u crkve na okupiranoj Zapadnoj obali, upozorivši da rastuće nasilje prema kršćanima prijeti njihovom daljnjem opstanku u Svetoj zemlji.",
-      "link": "https://www.index.hr/vijesti/clanak/vatikan-osudio-napade-izraelskih-doseljenika-na-crkve-na-zapadnoj-obali/2863382.aspx",
-      "published": "2026-12-01T22:19:00.000Z",
-      "source": "Index",
-      "category": "general",
-      "xml_category": "vijesti",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "al-jazeera-1",
-      "title": "Newcastle vs Manchester United: Premier League – teams, prediction, lineups",
-      "summary": "Manchester United take their precarious Premier League position to Newcastle, with relegation threat becoming a reality.",
-      "link": "https://www.aljazeera.com/sports/2026/12/1/newcastle-vs-manchester-united-premier-league-teams?traffic_source=rss",
-      "published": "2026-12-01T22:11:33.000Z",
-      "source": "Al Jazeera",
-      "category": "general",
-      "xml_category": "sport",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "al-jazeera-2",
-      "title": "What would it take for Palestinians to vote before September 2027?",
-      "summary": "PA says it is ready to hold earlier elections, but Israeli restrictions and displacement in Gaza pose obstacles.",
-      "link": "https://www.aljazeera.com/news-analysis/2026/12/1/what-would-it-take-for-palestinians-to-vote-before-september-2027?traffic_source=rss",
-      "published": "2026-12-01T22:06:06.000Z",
-      "source": "Al Jazeera",
-      "category": "general",
-      "xml_category": "news analysis",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "jutarnji-16",
-      "title": "Trump slavodobitno objavio veliki posao: ‘Pristali su, riješit će se ruskih sustava!‘",
-      "summary": "Američki predsjednik Donald Trump rekao je u utorak da se Turska pristala \"riješiti\" ruskih obrambenih sustava, tako da Washington sada legalno može Ankari prodati borbene zrakoplove F-35 koje ona već dugo želi kupiti. Turska kupnja ruskih obrambenih sustava S-400 2019. godine potaknula je SAD da uv",
-      "link": "https://www.jutarnji.hr/vijesti/svijet/trump-slavodobitno-objavio-veliki-posao-s-turcima-pristali-su-rijesit-ce-se-ruskih-sustava-dobit-ce-f-35-15770765",
-      "published": "2026-12-01T22:00:00.000Z",
-      "source": "Jutarnji",
-      "category": "general",
-      "xml_category": "svijet",
-      "tags": [],
-      "image": "https://media.jutarnji.hr/images/slike/2026/12/01/f_39903064_1280.jpg?1796208868"
-    },
-    {
-      "id": "al-jazeera-3",
-      "title": "El Salvador holds second mass trial for hundreds of suspected gang members",
-      "summary": "Rights groups say mass trials under President Nayib Bukele&#039;s anti-gang crackdown deny defendants a fair hearing.",
-      "link": "https://www.aljazeera.com/news/2026/12/1/el-salvador-holds-second-mass-trial-for-hundreds-of-suspected-gang-members?traffic_source=rss",
-      "published": "2026-12-01T21:47:11.000Z",
-      "source": "Al Jazeera",
-      "category": "general",
-      "xml_category": "news",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "index-15",
-      "title": "Turska ispunila Trumpov zahtjev oko Rusije. Sada mogu kupiti američke avione",
-      "summary": "AMERIČKI predsjednik Donald Trump rekao je da se Turska složila \"riješiti\" ruskih obrambenih sustava, tako da Washington sada legalno može Ankari prodati borbene zrakoplove F-35 koje ona već dugo želi kupiti.",
-      "link": "https://www.index.hr/vijesti/clanak/turska-ispunila-trumpov-zahtjev-oko-rusije-sada-mogu-kupiti-americke-avione/2863373.aspx",
-      "published": "2026-12-01T21:36:00.000Z",
-      "source": "Index",
-      "category": "general",
-      "xml_category": "vijesti",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "jutarnji-17",
-      "title": "Dačić u utrci za predsjednika Srbije nakon debakla na parlamentarnim izborima",
-      "summary": "Socijalistička partija Srbije (SPS) odlučila je u utorak da na predsjedničkim izborima u Srbiji, raspisanim za 27. prosinca, kandidira šefa stranke Ivicu Dačića. Odluka o Dačićevoj kandidaturi dolazi nakon što SPS na parlamentarnim izborima 25. listopada nije uspio prijeći izborni prag od tri posto,",
-      "link": "https://www.jutarnji.hr/vijesti/svijet/dacic-u-utrci-za-predsjednika-srbije-nakon-debakla-na-parlamentarnim-izborima-15770758",
-      "published": "2026-12-01T21:28:07.000Z",
-      "source": "Jutarnji",
-      "category": "politika",
-      "xml_category": "svijet",
-      "tags": [],
-      "image": "https://media.jutarnji.hr/images/slike/2026/12/01/f_38528406_1280.jpg?1796208868"
-    },
-    {
-      "id": "n1-info-18",
-      "title": "Zahuktava se predsjednička utrka u Srbiji: Ivica Dačić kandidat",
-      "summary": "Socijalistička partija Srbije (SPS) odlučila je u utorak da na predsjedničkim izborima u Srbiji, raspisanim za 27. prosinca, kandidira šefa stranke Iv",
-      "link": "https://n1info.hr/regija/zahuktava-se-predsjednicka-utrka-u-srbiji-ivica-dacic-kandidat/",
-      "published": "2026-12-01T21:20:10.000Z",
-      "source": "N1 Info",
-      "category": "general",
-      "xml_category": "regija",
-      "tags": [],
-      "image": "https://n1info.hr/media/images/2026/12/1/1796160000_PXL_240826_157221583.width-1200.jpg"
-    },
-    {
-      "id": "index-8",
-      "title": "Dačić će se kandidirati za predsjednika Srbije",
-      "summary": "SOCIJALISTIČKA partija Srbije (SPS) odlučila je da na predsjedničkim izborima u Srbiji, raspisanim za 27. prosinca, kandidira šefa stranke Ivicu Dačića.",
-      "link": "https://www.index.hr/vijesti/clanak/dacic-ce-se-kandidirati-za-predsjednika-srbije/2863370.aspx",
-      "published": "2026-12-01T21:20:00.000Z",
-      "source": "Index",
-      "category": "politika",
-      "xml_category": "vijesti",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "al-jazeera-4",
-      "title": "US advocacy group refers Trump and Rubio to ICC over Gaza, sanctions",
-      "summary": "Washington, DC-based group submits evidence to ICC it says shows US aided war crimes, sought to subvert justice.",
-      "link": "https://www.aljazeera.com/news/2026/12/1/us-advocacy-group-refers-trump-and-rubio-to-icc-over-gaza-sanctions?traffic_source=rss",
-      "published": "2026-12-01T21:13:49.000Z",
-      "source": "Al Jazeera",
-      "category": "general",
-      "xml_category": "news",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "al-jazeera-5",
-      "title": "Nvidia CEO tells Congress he did nothing wrong",
-      "summary": "Reinstated Nvidia CEO Jensen Huang denies wrongdoing amid national security breach allegations.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/nvidia-ceo-tells-congress-he-did-nothing-wrong?traffic_source=rss",
-      "published": "2026-12-01T21:08:37.000Z",
-      "source": "Al Jazeera",
-      "category": "general",
-      "xml_category": "show types",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "al-jazeera-6",
-      "title": "Can a progressive born in Gaza unseat pro-Israel Senator John Fetterman?",
-      "summary": "Building on momentum from the 2026 midterm election, Ahmed Moor has launched an early bid for Senate in the 2028 race.",
-      "link": "https://www.aljazeera.com/news/2026/12/1/can-a-progressive-born-in-gaza-unseat-pro-israel-senator-john-fetterman?traffic_source=rss",
-      "published": "2026-12-01T21:06:24.000Z",
-      "source": "Al Jazeera",
-      "category": "general",
-      "xml_category": "news",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "al-jazeera-7",
-      "title": "Who is Chuck Schumer, US Senate majority leader?",
-      "summary": "Schumer, 76, secures another term as Democrat caucus leader, a role the New York senator has held for nearly a decade.",
-      "link": "https://www.aljazeera.com/news/2026/12/1/who-is-chuck-schumer-us-senate-majority-leader?traffic_source=rss",
-      "published": "2026-12-01T21:02:33.000Z",
-      "source": "Al Jazeera",
-      "category": "general",
-      "xml_category": "news",
       "tags": [],
       "image": null
     }

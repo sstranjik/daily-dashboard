@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-02T21:01:26.657Z",
+  "generated_at": "2026-12-03T04:32:00.136Z",
   "stats": {
-    "muzika.hr": {
+    "Mochvara": {
       "ok": true,
-      "count": 25
+      "count": 11
     },
     "Lisinski": {
       "ok": true,
       "count": 0
     },
-    "Mochvara": {
+    "Tvornica": {
       "ok": true,
-      "count": 11
+      "count": 1
     },
     "Gavella": {
       "ok": true,
       "count": 57
     },
-    "Tvornica": {
+    "muzika.hr": {
       "ok": true,
-      "count": 1
+      "count": 25
     },
     "ZeKaeM": {
       "ok": true,
@@ -29,21 +29,21 @@
       "ok": true,
       "count": 0
     },
-    "Kerempuh": {
+    "Pogon": {
       "ok": true,
       "count": 0
     },
-    "HNK Zagreb": {
-      "ok": true,
-      "count": 105
-    },
-    "Pogon": {
+    "Kerempuh": {
       "ok": true,
       "count": 0
     },
     "Trešnja": {
       "ok": true,
       "count": 0
+    },
+    "HNK Zagreb": {
+      "ok": true,
+      "count": 103
     }
   },
   "concerts": [
@@ -1608,6 +1608,36 @@
       "first_seen": "2026-11-21T06:01:18.378Z"
     },
     {
+      "id": "5f9e28673e",
+      "title": "Močvarni dnevni boravak: Meridin božićni sajam i buvljak",
+      "venue": "Mochvara",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "concert",
+      "date_iso": "2026-12-06T11:00:00",
+      "date_display": "ned, 06. 12. 2026.",
+      "time": "11:00",
+      "link": "https://mochvara.hr/event-detail/6aeb39ce127f60f1bc9f0f61/",
+      "source": "Mochvara",
+      "is_new": true,
+      "first_seen": "2026-12-03T04:32:00.136Z"
+    },
+    {
+      "id": "3868ac9376",
+      "title": "Human Rights Film Festival: Föllakzoid, Beau Wanzer",
+      "venue": "Mochvara",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "concert",
+      "date_iso": "2026-12-06T20:00:00",
+      "date_display": "ned, 06. 12. 2026.",
+      "time": "20:00",
+      "link": "https://mochvara.hr/event-detail/6ac38a598012ef50cfc2ddb7/",
+      "source": "Mochvara",
+      "is_new": true,
+      "first_seen": "2026-12-03T04:32:00.136Z"
+    },
+    {
       "id": "523b851c6a",
       "title": "Avant-garde electronics / experimental post-punk koncert: UREDDA Ponedjeljak 7.12.2026.",
       "venue": "Mochvara",
@@ -2491,6 +2521,21 @@
       "source": "muzika.hr",
       "is_new": false,
       "first_seen": "2026-11-30T06:01:21.368Z"
+    },
+    {
+      "id": "d9b7bae59f",
+      "title": "Iron Maiden Tribute by Made In Iron",
+      "venue": "Vintage Industrial Bar Savska ulica 160",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "concert",
+      "date_iso": "2027-01-08T21:00:00",
+      "date_display": "pet, 08. 01. 2027.",
+      "time": "21:00",
+      "link": "https://www.muzika.hr/event/iron-maiden-tribute-by-made-in-iron-zagreb/",
+      "source": "muzika.hr",
+      "is_new": true,
+      "first_seen": "2026-12-03T04:32:00.136Z"
     },
     {
       "id": "2807e99fd2",
@@ -4972,5 +5017,5 @@
       "first_seen": "2026-11-27T23:47:42.832Z"
     }
   ],
-  "new_count": 2
+  "new_count": 5
 }
