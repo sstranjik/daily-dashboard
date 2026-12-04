@@ -1,27 +1,19 @@
 {
-  "generated_at": "2026-12-03T21:01:26.511Z",
+  "generated_at": "2026-12-04T05:41:12.884Z",
   "stats": {
     "Lisinski": {
       "ok": true,
       "count": 0
     },
-    "Gavella": {
-      "ok": true,
-      "count": 56
-    },
     "Mochvara": {
       "ok": true,
-      "count": 11
+      "count": 10
+    },
+    "Gavella": {
+      "ok": true,
+      "count": 58
     },
     "Tvornica": {
-      "ok": true,
-      "count": 1
-    },
-    "Komedija": {
-      "ok": true,
-      "count": 0
-    },
-    "ZeKaeM": {
       "ok": true,
       "count": 1
     },
@@ -29,7 +21,11 @@
       "ok": true,
       "count": 25
     },
-    "Pogon": {
+    "ZeKaeM": {
+      "ok": true,
+      "count": 1
+    },
+    "Komedija": {
       "ok": true,
       "count": 0
     },
@@ -39,7 +35,11 @@
     },
     "HNK Zagreb": {
       "ok": true,
-      "count": 103
+      "count": 101
+    },
+    "Pogon": {
+      "ok": true,
+      "count": 0
     },
     "Trešnja": {
       "ok": true,
@@ -1668,6 +1668,21 @@
       "first_seen": "2026-11-14T22:46:55.589Z"
     },
     {
+      "id": "70ac54fe68",
+      "title": "Avant-garde / experimental post-punk koncert: UREDDA",
+      "venue": "Mochvara",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "concert",
+      "date_iso": "2026-12-07T20:00:00",
+      "date_display": "pon, 07. 12. 2026.",
+      "time": "20:00",
+      "link": "https://mochvara.hr/event-detail/6ae49c646c0eb3a51ad503d1/",
+      "source": "Mochvara",
+      "is_new": true,
+      "first_seen": "2026-12-04T05:41:12.884Z"
+    },
+    {
       "id": "f034d2f710",
       "title": "Desire, MOTHERMARY, Johnny Jewel Utorak 8.12.2026.",
       "venue": "Mochvara",
@@ -2566,6 +2581,21 @@
       "source": "HNK Zagreb",
       "is_new": false,
       "first_seen": "2026-10-22T09:01:28.413Z"
+    },
+    {
+      "id": "2c290a0988",
+      "title": "Mangroove",
+      "venue": "Vintage Industrial Bar Savska ulica 160",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "concert",
+      "date_iso": "2027-01-14T21:00:00",
+      "date_display": "čet, 14. 01. 2027.",
+      "time": "21:00",
+      "link": "https://www.muzika.hr/event/mangroove-zagreb/",
+      "source": "muzika.hr",
+      "is_new": true,
+      "first_seen": "2026-12-04T05:41:12.884Z"
     },
     {
       "id": "cd358b5c90",
@@ -3470,6 +3500,21 @@
       "first_seen": "2026-11-26T11:01:31.286Z"
     },
     {
+      "id": "118a9da075",
+      "title": "Čitanje u fokusu",
+      "venue": "Gavella",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "theater",
+      "date_iso": "2026-12-04T00:00:00",
+      "date_display": "pet, 04. 12. 2026.",
+      "time": null,
+      "link": "https://www.gavella.hr/predstave/citanje-u-fokusu",
+      "source": "Gavella",
+      "is_new": true,
+      "first_seen": "2026-12-04T05:41:12.884Z"
+    },
+    {
       "id": "5eca437ea6",
       "title": "Ronald Harwood Na čijoj strani",
       "venue": "HNK Zagreb",
@@ -3738,6 +3783,21 @@
       "source": "Gavella",
       "is_new": false,
       "first_seen": "2026-10-21T12:01:27.419Z"
+    },
+    {
+      "id": "47ec6e7bcc",
+      "title": "Roquette Market: Ljubav u glavnoj ulozi",
+      "venue": "Gavella",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "theater",
+      "date_iso": "2026-12-19T00:00:00",
+      "date_display": "sub, 19. 12. 2026.",
+      "time": null,
+      "link": "https://www.gavella.hr/predstave/roquette-market-ljubav-u-glavnoj-ulozi",
+      "source": "Gavella",
+      "is_new": true,
+      "first_seen": "2026-12-04T05:41:12.884Z"
     },
     {
       "id": "5e9ea03a92",
@@ -4912,21 +4972,6 @@
   ],
   "abroad": [
     {
-      "id": "94e514167e",
-      "title": "Korn + Architects",
-      "venue": "Platz 1",
-      "city": "Beč",
-      "country": "AT",
-      "category": "concert",
-      "date_iso": "2026-11-19T00:00:00",
-      "date_display": "čet, 19. 11. 2026.",
-      "time": null,
-      "link": "https://www.muzika.hr/event/korn-architects/",
-      "source": "muzika.hr",
-      "is_new": false,
-      "first_seen": "2026-10-11T05:01:21.358Z"
-    },
-    {
       "id": "f5aba13e48",
       "title": "Krushers of the World: Kreator i Overkill",
       "venue": "Hangar u Luci Beograd Žorža Klemansoa 39",
@@ -4987,5 +5032,5 @@
       "first_seen": "2026-11-27T23:47:42.832Z"
     }
   ],
-  "new_count": 2
+  "new_count": 6
 }

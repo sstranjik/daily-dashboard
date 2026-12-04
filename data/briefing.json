@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "date": "2026-12-03",
-  "generated_at": "2026-12-03T06:03:03.793Z",
-  "date_hr": "Četvrtak, 3. prosinca 2026.",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T05:42:23.915Z",
+  "date_hr": "Petak, 4. prosinca 2026.",
   "weather": {
-    "icon": "🌤️",
-    "summary": "-6–-1°C, pretežno vedro",
+    "icon": "❄️",
+    "summary": "-4–-1°C, snijeg",
     "alerts": []
   },
   "fuel": {
-    "current_date": "03.12.2026",
+    "current_date": "04.12.2026",
     "eurodiesel": [
       {
         "company": "Adria Oil",
@@ -63,46 +63,46 @@
     "upcoming_premium": null
   },
   "market": {
-    "updated_at": "2026-12-03T06:03:03.793Z",
-    "btc_usd": 56770,
-    "btc_eur": 52470,
-    "btc_change_24h": -5.12,
-    "usd_eur": 0.9219
+    "updated_at": "2026-12-04T05:42:23.915Z",
+    "btc_usd": 51612,
+    "btc_eur": 47757,
+    "btc_change_24h": -10.11,
+    "usd_eur": 0.9241
   },
   "ai_news": [
     {
-      "title": "OpenAI brings its dots agents to all ChatGPT Plus users, Europe included",
-      "link": "https://thenextweb.com/news/openai-dots-chatgpt-plus-worldwide-europe-wallet",
-      "source": "The Next Web"
-    },
-    {
-      "title": "OpenAI just dropped the cost of Dots by $80 a month",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+      "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
+      "link": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
       "source": "The Verge"
     },
     {
-      "title": "Sequoia, Index, and Bessemer back Ora&#8217;s $75M bet to make the web ready for AI agents",
-      "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-      "source": "TechCrunch AI"
-    },
-    {
-      "title": "Microsoft’s Suleyman calls Anthropic’s Claude welfare work ‘very dangerous’",
-      "link": "https://thenextweb.com/news/suleyman-anthropic-claude-welfare-very-dangerous",
+      "title": "Tech giants back US call for new encryption over AI threat",
+      "link": "https://thenextweb.com/news/tech-giants-post-quantum-encryption-ai",
       "source": "The Next Web"
     },
     {
-      "title": "Anthropic says how people use Claude tracks wellbeing more than how much",
-      "link": "https://thenextweb.com/news/anthropic-wellbeing-study-claude-users-intentional-use",
-      "source": "The Next Web"
+      "title": "Hitno upozorenje američkih vlasti i tech sektora: odmah prijeđite na postkvantnu enkripciju",
+      "link": "https://www.bug.hr/sigurnost/hitno-upozorenje-americkih-vlasti-i-tech-sektora-odmah-prijedjite-na-postkvantnu-64867",
+      "source": "Bug.hr"
+    },
+    {
+      "title": "Saboter zvan Claude",
+      "link": "https://www.bug.hr/komentar/saboter-zvan-claude-64879",
+      "source": "Bug.hr"
+    },
+    {
+      "title": "OpenAI proširio dostupnost Dotsa na korisnike ChatGPT Plusa diljem svijeta",
+      "link": "https://www.bug.hr/umjetna-inteligencija/openai-prosirio-dostupnost-dotsa-na-korisnike-chatgpt-plusa-diljem-svijeta-64861",
+      "source": "Bug.hr"
     }
   ],
   "micro_tips": {
     "vscode": {
-      "tip": "Format Document (auto-format cijelog fajla)",
-      "keys": "Shift+Alt+F"
+      "tip": "Go to Definition simbola",
+      "keys": "F12"
     },
-    "sql": "NOT EXISTS brži od NOT IN kad subquery može vratiti NULL vrijednost",
-    "oracle": "DBMS_STATS.GATHER_TABLE_STATS osvježava statistike za točniji execution plan",
-    "regex": "(?i) inline flag za case-insensitive bez mijenjanja ostatka patternahe"
+    "sql": "Parametrizirani upiti = plan cache reuse + SQL injection zaštita istovremeno",
+    "oracle": "NVL2(expr, kad_nije_null, kad_je_null) kompaktnija od dvostrukog NVL-a",
+    "regex": "\\s+ pokriva space, tab i newline; \\S je negacija (svaki ne-whitespace)"
   }
 }
