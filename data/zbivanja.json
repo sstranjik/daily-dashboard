@@ -1,17 +1,13 @@
 {
-  "generated_at": "2026-12-04T06:28:29.808Z",
+  "generated_at": "2026-12-04T07:01:19.452Z",
   "stats": {
-    "muzika.hr": {
+    "Mochvara": {
       "ok": true,
-      "count": 25
+      "count": 10
     },
     "Lisinski": {
       "ok": true,
       "count": 0
-    },
-    "Mochvara": {
-      "ok": true,
-      "count": 10
     },
     "Gavella": {
       "ok": true,
@@ -20,6 +16,10 @@
     "Tvornica": {
       "ok": true,
       "count": 1
+    },
+    "muzika.hr": {
+      "ok": true,
+      "count": 25
     },
     "ZeKaeM": {
       "ok": true,
@@ -42,8 +42,8 @@
       "count": 0
     },
     "Trešnja": {
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "error": "The operation was aborted due to timeout"
     }
   },
   "concerts": [
