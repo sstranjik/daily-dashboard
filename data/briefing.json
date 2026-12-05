@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "date": "2026-12-04",
-  "generated_at": "2026-12-04T06:02:36.592Z",
-  "date_hr": "Petak, 4. prosinca 2026.",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T06:02:36.811Z",
+  "date_hr": "Subota, 5. prosinca 2026.",
   "weather": {
     "icon": "❄️",
-    "summary": "-4–-1°C, snijeg",
+    "summary": "-2–1°C, promjenljivo",
     "alerts": []
   },
   "fuel": {
-    "current_date": "04.12.2026",
+    "current_date": "05.12.2026",
     "eurodiesel": [
       {
         "company": "Adria Oil",
@@ -63,46 +63,46 @@
     "upcoming_premium": null
   },
   "market": {
-    "updated_at": "2026-12-04T06:02:36.592Z",
-    "btc_usd": 51473,
-    "btc_eur": 47617,
-    "btc_change_24h": -9.3,
-    "usd_eur": 0.9241
+    "updated_at": "2026-12-05T06:02:36.811Z",
+    "btc_usd": 44258,
+    "btc_eur": 40864,
+    "btc_change_24h": -13.95,
+    "usd_eur": 0.9238
   },
   "ai_news": [
     {
-      "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
-      "link": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
-      "source": "The Verge"
-    },
-    {
-      "title": "Tech giants back US call for new encryption over AI threat",
-      "link": "https://thenextweb.com/news/tech-giants-post-quantum-encryption-ai",
+      "title": "OpenAI follows Anthropic with a discounted ChatGPT deal for California",
+      "link": "https://thenextweb.com/news/openai-california-chatgpt-enterprise-statewide-agreement",
       "source": "The Next Web"
     },
     {
-      "title": "Hitno upozorenje američkih vlasti i tech sektora: odmah prijeđite na postkvantnu enkripciju",
-      "link": "https://www.bug.hr/sigurnost/hitno-upozorenje-americkih-vlasti-i-tech-sektora-odmah-prijedjite-na-postkvantnu-64867",
-      "source": "Bug.hr"
+      "title": "After the lattice scare, crypto’s quantum problem is still governance",
+      "link": "https://thenextweb.com/news/bitcoin-quantum-upgrade-governance-lattice-scare",
+      "source": "The Next Web"
     },
     {
-      "title": "Saboter zvan Claude",
-      "link": "https://www.bug.hr/komentar/saboter-zvan-claude-64879",
-      "source": "Bug.hr"
+      "title": "OpenAI&#8217;s annualized revenue reportedly hovers at $50B",
+      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "source": "TechCrunch AI"
     },
     {
-      "title": "OpenAI proširio dostupnost Dotsa na korisnike ChatGPT Plusa diljem svijeta",
-      "link": "https://www.bug.hr/umjetna-inteligencija/openai-prosirio-dostupnost-dotsa-na-korisnike-chatgpt-plusa-diljem-svijeta-64861",
-      "source": "Bug.hr"
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "title": "OpenAI makes revenue its ‘north star’ ahead of its planned IPO",
+      "link": "https://thenextweb.com/news/openai-brockman-memo-revenue-north-star-ipo",
+      "source": "The Next Web"
     }
   ],
   "micro_tips": {
     "vscode": {
-      "tip": "Go to Definition simbola",
-      "keys": "F12"
+      "tip": "Peek Definition bez napuštanja fajla",
+      "keys": "Alt+F12"
     },
-    "sql": "Parametrizirani upiti = plan cache reuse + SQL injection zaštita istovremeno",
-    "oracle": "NVL2(expr, kad_nije_null, kad_je_null) kompaktnija od dvostrukog NVL-a",
-    "regex": "\\s+ pokriva space, tab i newline; \\S je negacija (svaki ne-whitespace)"
+    "sql": "Batch INSERT umjesto jednog-po-jednog: INSERT INTO t VALUES (...),(...),...",
+    "oracle": "FETCH FIRST n ROWS ONLY umjesto ROWNUM — kompatibilno s ORDER BY i čitljivije",
+    "regex": "^(?!.*pattern) negative lookahead: \"ova linija ne smije sadržavati X\""
   }
 }
