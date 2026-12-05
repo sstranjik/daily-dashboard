@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:50:05.184Z",
+  "generated_at": "2026-12-05T06:01:16.623Z",
   "stats": {
     "muzika.hr": {
       "ok": true,
@@ -29,6 +29,10 @@
       "ok": true,
       "count": 0
     },
+    "HNK Zagreb": {
+      "ok": true,
+      "count": 99
+    },
     "Pogon": {
       "ok": true,
       "count": 0
@@ -37,46 +41,12 @@
       "ok": true,
       "count": 0
     },
-    "HNK Zagreb": {
-      "ok": true,
-      "count": 101
-    },
     "Trešnja": {
       "ok": true,
       "count": 0
     }
   },
   "concerts": [
-    {
-      "id": "8d39561c69",
-      "title": "Andre Rieu Johann Strauss Orchestra",
-      "venue": "Strauss Orchestra Arena Zagreb Lanište bb",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "concert",
-      "date_iso": "2026-11-20T00:00:00",
-      "date_display": "pet, 20. 11. 2026.",
-      "time": null,
-      "link": "https://www.muzika.hr/event/andre-rieu-johann-strauss-orchestra-arena-zagreb/",
-      "source": "muzika.hr",
-      "is_new": false,
-      "first_seen": "2026-10-11T05:01:21.358Z"
-    },
-    {
-      "id": "ae54e2ef4b",
-      "title": "Psihomodo Pop u Tvornici kulture",
-      "venue": "Tvornica kulture Šubićeva 2",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "concert",
-      "date_iso": "2026-11-20T00:00:00",
-      "date_display": "pet, 20. 11. 2026.",
-      "time": null,
-      "link": "https://www.muzika.hr/event/psihomodo-pop-u-tvornici-kulture/",
-      "source": "muzika.hr",
-      "is_new": false,
-      "first_seen": "2026-10-11T05:01:21.358Z"
-    },
     {
       "id": "f0ccea3e52",
       "title": "Močvarni dnevni boravak: Radionica govorništva",
@@ -1668,6 +1638,21 @@
       "first_seen": "2026-11-21T06:01:18.378Z"
     },
     {
+      "id": "4e23961b6e",
+      "title": "Synth-pop senzacija: Desire, MOTHERMARY, Johnny Jewel",
+      "venue": "Mochvara",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "concert",
+      "date_iso": "2026-12-08T19:30:00",
+      "date_display": "uto, 08. 12. 2026.",
+      "time": "19:30",
+      "link": "https://mochvara.hr/event-detail/6a352d0cad796c9981d65fa6/",
+      "source": "Mochvara",
+      "is_new": true,
+      "first_seen": "2026-12-05T06:01:16.623Z"
+    },
+    {
       "id": "e284ae753e",
       "title": "Šo!Mazgoon",
       "venue": "Vintage Industrial Bar Savska ulica 160",
@@ -2564,7 +2549,7 @@
       "time": "21:00",
       "link": "https://www.muzika.hr/event/acid-arab-zagreb-2027/",
       "source": "muzika.hr",
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-04T22:50:05.184Z"
     },
     {
@@ -2699,7 +2684,7 @@
       "time": "21:00",
       "link": "https://www.muzika.hr/event/opca-opasnost-boogaloo-zagreb-2027/",
       "source": "muzika.hr",
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-04T22:50:05.184Z"
     },
     {
@@ -3079,21 +3064,6 @@
     }
   ],
   "theater": [
-    {
-      "id": "7479e3e8df",
-      "title": "Za život cijeli",
-      "venue": "Gavella",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "theater",
-      "date_iso": "2026-11-20T00:00:00",
-      "date_display": "pet, 20. 11. 2026.",
-      "time": null,
-      "link": "https://www.gavella.hr/predstave/za-zivot-cijeli",
-      "source": "Gavella",
-      "is_new": false,
-      "first_seen": "2026-11-04T12:43:37.866Z"
-    },
     {
       "id": "92a2d7bb50",
       "title": "William Shakespeare Richard III.",
@@ -5002,5 +4972,5 @@
       "first_seen": "2026-11-27T23:47:42.832Z"
     }
   ],
-  "new_count": 4
+  "new_count": 3
 }
