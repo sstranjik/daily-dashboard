@@ -1,11 +1,11 @@
 {
   "version": 2,
   "date": "2026-12-06",
-  "generated_at": "2026-12-06T06:02:43.032Z",
+  "generated_at": "2026-12-06T14:08:02.891Z",
   "date_hr": "Nedjelja, 6. prosinca 2026.",
   "weather": {
     "icon": "☁️",
-    "summary": "-1–1°C, oblačno",
+    "summary": "-3–-1°C, oblačno",
     "alerts": []
   },
   "fuel": {
@@ -63,13 +63,18 @@
     "upcoming_premium": null
   },
   "market": {
-    "updated_at": "2026-12-06T06:02:43.032Z",
-    "btc_usd": 43921,
-    "btc_eur": 40563,
-    "btc_change_24h": -0.86,
+    "updated_at": "2026-12-06T14:08:02.891Z",
+    "btc_usd": 45951,
+    "btc_eur": 42433,
+    "btc_change_24h": 8.21,
     "usd_eur": 0.9239
   },
   "ai_news": [
+    {
+      "title": "OpenAI and Anthropic confirm their AI found the flaws behind NSA warning",
+      "link": "https://thenextweb.com/news/openai-anthropic-cryptography-weaknesses-joint-statement",
+      "source": "The Next Web"
+    },
     {
       "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
       "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
@@ -79,11 +84,6 @@
       "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
       "source": "The Verge"
-    },
-    {
-      "title": "Claude riješio, ChatGPT sažeo: dokaz Riemannove hipoteze \"za ljude\"",
-      "link": "https://www.bug.hr/umjetna-inteligencija/claude-rijesio-chatgpt-sazeo-dokaz-riemannove-hipoteze-za-ljude-64931",
-      "source": "Bug.hr"
     },
     {
       "title": "Auspuh za dalekovod",
