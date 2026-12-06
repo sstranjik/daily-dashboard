@@ -1,13 +1,9 @@
 {
-  "generated_at": "2026-12-06T06:01:19.020Z",
+  "generated_at": "2026-12-06T07:01:19.430Z",
   "stats": {
     "Mochvara": {
       "ok": true,
       "count": 10
-    },
-    "muzika.hr": {
-      "ok": true,
-      "count": 25
     },
     "Lisinski": {
       "ok": true,
@@ -21,19 +17,15 @@
       "ok": true,
       "count": 54
     },
+    "muzika.hr": {
+      "ok": true,
+      "count": 25
+    },
     "ZeKaeM": {
       "ok": true,
       "count": 1
     },
     "Komedija": {
-      "ok": true,
-      "count": 0
-    },
-    "HNK Zagreb": {
-      "ok": true,
-      "count": 93
-    },
-    "Pogon": {
       "ok": true,
       "count": 0
     },
@@ -46,8 +38,12 @@
       "count": 93
     },
     "Trešnja": {
-      "ok": false,
-      "error": "The operation was aborted due to timeout"
+      "ok": true,
+      "count": 0
+    },
+    "Pogon": {
+      "ok": true,
+      "count": 0
     }
   },
   "concerts": [
@@ -1653,7 +1649,7 @@
       "time": "22:00",
       "link": "https://mochvara.hr/event-detail/6b12944bd67fccf808b2b033/",
       "source": "Mochvara",
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-06T06:01:19.020Z"
     },
     {
@@ -2643,7 +2639,7 @@
       "time": "20:00",
       "link": "https://www.muzika.hr/event/zabranjeno-pusenje-neustekani-lisinski-zagreb-2027/",
       "source": "muzika.hr",
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-06T06:01:19.020Z"
     },
     {
@@ -4841,5 +4837,5 @@
       "first_seen": "2026-11-27T23:47:42.832Z"
     }
   ],
-  "new_count": 4
+  "new_count": 2
 }
