@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "date": "2026-12-05",
-  "generated_at": "2026-12-05T13:58:19.992Z",
-  "date_hr": "Subota, 5. prosinca 2026.",
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T06:02:43.032Z",
+  "date_hr": "Nedjelja, 6. prosinca 2026.",
   "weather": {
-    "icon": "❄️",
-    "summary": "-2–0°C, promjenljivo",
+    "icon": "☁️",
+    "summary": "-1–1°C, oblačno",
     "alerts": []
   },
   "fuel": {
@@ -63,17 +63,22 @@
     "upcoming_premium": null
   },
   "market": {
-    "updated_at": "2026-12-05T13:58:19.992Z",
-    "btc_usd": 42347,
-    "btc_eur": 39109,
-    "btc_change_24h": -18.93,
-    "usd_eur": 0.9238
+    "updated_at": "2026-12-06T06:02:43.032Z",
+    "btc_usd": 43921,
+    "btc_eur": 40563,
+    "btc_change_24h": -0.86,
+    "usd_eur": 0.9239
   },
   "ai_news": [
     {
-      "title": "OpenAI follows Anthropic with a discounted ChatGPT deal for California",
-      "link": "https://thenextweb.com/news/openai-california-chatgpt-enterprise-statewide-agreement",
-      "source": "The Next Web"
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "source": "The Verge"
     },
     {
       "title": "Claude riješio, ChatGPT sažeo: dokaz Riemannove hipoteze \"za ljude\"",
@@ -81,28 +86,23 @@
       "source": "Bug.hr"
     },
     {
-      "title": "&#039;Nijedna vlada nije shvatila što dolazi&#039;: Milijarder upozorava na prijetnju koju nosi umjetna inteligencija",
-      "link": "https://www.tportal.hr/tehno/clanak/nijedna-vlada-nije-shvatila-sto-dolazi-milijarder-upozorava-na-prijetnju-koju-nosi-ai-20261205",
-      "source": "Tportal"
+      "title": "Auspuh za dalekovod",
+      "link": "https://www.bug.hr/komentar/auspuh-za-dalekovod-64944",
+      "source": "Bug.hr"
     },
     {
-      "title": "OpenAI&#8217;s annualized revenue reportedly hovers at $50B",
-      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "source": "TechCrunch AI"
-    },
-    {
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "source": "TechCrunch AI"
+      "title": "Godišnji prihod OpenAI-a stao na oko 50 milijardi dolara unatoč novim modelima",
+      "link": "https://www.bug.hr/biznis/godisnji-prihod-openai-a-stao-na-oko-50-milijardi-dolara-unatoc-novim-modelima-64939",
+      "source": "Bug.hr"
     }
   ],
   "micro_tips": {
     "vscode": {
-      "tip": "Peek Definition bez napuštanja fajla",
-      "keys": "Alt+F12"
+      "tip": "Dupliciraj trenutnu liniju ispod",
+      "keys": "Shift+Alt+↓"
     },
-    "sql": "Batch INSERT umjesto jednog-po-jednog: INSERT INTO t VALUES (...),(...),...",
-    "oracle": "FETCH FIRST n ROWS ONLY umjesto ROWNUM — kompatibilno s ORDER BY i čitljivije",
-    "regex": "^(?!.*pattern) negative lookahead: \"ova linija ne smije sadržavati X\""
+    "sql": "EXISTS umjesto IN za subqueries — brže jer stane na prvom podudaranju: WHERE EXISTS (SELECT 1 FROM ...)",
+    "oracle": "/*+ INDEX(t ime_indexa) */ forsira specifičan index kad optimizer bira full scan",
+    "regex": "\\b granica riječi: \\bword\\b podudara cijelu riječ, ne \"password\" ili \"swordfish\""
   }
 }

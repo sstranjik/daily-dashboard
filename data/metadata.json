@@ -1,56 +1,63 @@
 {
-  "last_updated": "2026-12-06T06:01:14.413Z",
+  "last_updated": "2026-12-06T06:01:14.654Z",
   "generator": "dashboard-bot/1.0",
   "sources": {
     "hr_news": {
-      "updated_at": "2026-12-06T06:01:14.413Z",
-      "item_count": 520,
+      "updated_at": "2026-12-06T06:01:14.654Z",
+      "item_count": 521,
       "ok": true
     },
     "world_news": {
-      "updated_at": "2026-12-06T06:01:14.413Z",
-      "item_count": 159,
+      "updated_at": "2026-12-06T06:01:14.654Z",
+      "item_count": 158,
       "ok": true
     },
     "finance_news": {
-      "updated_at": "2026-12-06T06:01:14.413Z",
+      "updated_at": "2026-12-06T06:01:14.654Z",
       "item_count": 34,
       "ok": true
     },
     "tech_news": {
-      "updated_at": "2026-12-06T06:01:14.413Z",
+      "updated_at": "2026-12-06T06:01:14.654Z",
       "item_count": 49,
       "ok": true
     },
     "science": {
-      "updated_at": "2026-12-06T06:01:14.413Z",
-      "item_count": 20,
+      "updated_at": "2026-12-06T06:01:14.654Z",
+      "item_count": 19,
       "ok": true
     },
     "sports": {
-      "updated_at": "2026-12-06T06:01:14.413Z",
+      "updated_at": "2026-12-06T06:01:14.654Z",
       "item_count": 456,
       "ok": true
     },
     "entertainment": {
-      "updated_at": "2026-12-06T06:01:14.413Z",
+      "updated_at": "2026-12-06T06:01:14.654Z",
       "item_count": 137,
       "ok": true
     },
     "health": {
-      "updated_at": "2026-12-06T06:01:14.413Z",
+      "updated_at": "2026-12-06T06:01:14.654Z",
       "item_count": 19,
       "ok": true
     },
     "food": {
-      "updated_at": "2026-12-06T06:01:14.413Z",
+      "updated_at": "2026-12-06T06:01:14.654Z",
       "item_count": 10,
       "ok": true
     },
     "briefing": {
-      "updated_at": "2026-12-06T06:01:14.413Z",
-      "ok": false,
-      "ai_used": false
+      "updated_at": "2026-12-06T06:02:43.032Z",
+      "ok": true,
+      "ai_used": true,
+      "sections": [
+        "weather",
+        "fuel",
+        "market",
+        "ai_news",
+        "micro_tips"
+      ]
     }
   }
 }
