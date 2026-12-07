@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06T14:08:02.891Z",
-  "date_hr": "Nedjelja, 6. prosinca 2026.",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T06:02:38.072Z",
+  "date_hr": "Ponedjeljak, 7. prosinca 2026.",
   "weather": {
     "icon": "☁️",
-    "summary": "-3–-1°C, oblačno",
+    "summary": "-4–0°C, oblačno",
     "alerts": []
   },
   "fuel": {
-    "current_date": "05.12.2026",
+    "current_date": "07.12.2026",
     "eurodiesel": [
       {
         "company": "Adria Oil",
@@ -63,46 +63,46 @@
     "upcoming_premium": null
   },
   "market": {
-    "updated_at": "2026-12-06T14:08:02.891Z",
-    "btc_usd": 45951,
-    "btc_eur": 42433,
-    "btc_change_24h": 8.21,
-    "usd_eur": 0.9239
+    "updated_at": "2026-12-07T06:02:38.072Z",
+    "btc_usd": 47794,
+    "btc_eur": 44167,
+    "btc_change_24h": 8.76,
+    "usd_eur": 0.9242
   },
   "ai_news": [
     {
-      "title": "OpenAI and Anthropic confirm their AI found the flaws behind NSA warning",
-      "link": "https://thenextweb.com/news/openai-anthropic-cryptography-weaknesses-joint-statement",
+      "title": "Insider used Claude to copy Danish startup Float’s code, Bloomberg says",
+      "link": "https://thenextweb.com/news/float-claude-code-insider-codebase-theft-bloomberg",
       "source": "The Next Web"
     },
     {
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "source": "TechCrunch AI"
+      "title": "EU readies OpenAI and Anthropic probes over agent hacks, Bloomberg reports",
+      "link": "https://thenextweb.com/news/eu-probes-openai-anthropic-ai-agent-escapes-bloomberg",
+      "source": "The Next Web"
     },
     {
-      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "title": "Apple could build an App Store for AI agents",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
       "source": "The Verge"
     },
     {
-      "title": "Auspuh za dalekovod",
-      "link": "https://www.bug.hr/komentar/auspuh-za-dalekovod-64944",
+      "title": "OpenAI i Anthropic otkrili da je AI pronašao slabosti raširene internetske enkripcije",
+      "link": "https://www.bug.hr/sigurnost/openai-i-anthropic-otkrili-da-je-ai-pronasao-slabosti-rasirene-internetske-64954",
       "source": "Bug.hr"
     },
     {
-      "title": "Godišnji prihod OpenAI-a stao na oko 50 milijardi dolara unatoč novim modelima",
-      "link": "https://www.bug.hr/biznis/godisnji-prihod-openai-a-stao-na-oko-50-milijardi-dolara-unatoc-novim-modelima-64939",
-      "source": "Bug.hr"
+      "title": "AI labs agree to hire external safety auditors by 31 December",
+      "link": "https://thenextweb.com/news/ai-safety-auditors-deadline-trump-task-force-accord",
+      "source": "The Next Web"
     }
   ],
   "micro_tips": {
     "vscode": {
-      "tip": "Dupliciraj trenutnu liniju ispod",
-      "keys": "Shift+Alt+↓"
+      "tip": "Obriši cijelu liniju odjednom",
+      "keys": "Ctrl+Shift+K"
     },
-    "sql": "EXISTS umjesto IN za subqueries — brže jer stane na prvom podudaranju: WHERE EXISTS (SELECT 1 FROM ...)",
-    "oracle": "/*+ INDEX(t ime_indexa) */ forsira specifičan index kad optimizer bira full scan",
-    "regex": "\\b granica riječi: \\bword\\b podudara cijelu riječ, ne \"password\" ili \"swordfish\""
+    "sql": "Nikad SELECT * u produkciji — navedi kolone, manji I/O i bolji cache plan",
+    "oracle": "/*+ PARALLEL(t 4) */ paralelno izvršavanje querija na N thread-ova",
+    "regex": "(?:group) non-capturing group: grupiraj bez pamćenja za veće performanse"
   }
 }
