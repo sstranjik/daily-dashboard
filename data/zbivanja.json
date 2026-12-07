@@ -1,9 +1,13 @@
 {
-  "generated_at": "2026-12-07T08:01:21.651Z",
+  "generated_at": "2026-12-07T09:01:22.723Z",
   "stats": {
     "muzika.hr": {
       "ok": true,
       "count": 25
+    },
+    "Trešnja": {
+      "ok": false,
+      "error": "fetch failed"
     },
     "Lisinski": {
       "ok": true,
@@ -13,13 +17,13 @@
       "ok": true,
       "count": 9
     },
-    "Tvornica": {
-      "ok": true,
-      "count": 1
-    },
     "Gavella": {
       "ok": true,
       "count": 54
+    },
+    "Tvornica": {
+      "ok": true,
+      "count": 1
     },
     "ZeKaeM": {
       "ok": true,
@@ -33,17 +37,13 @@
       "ok": true,
       "count": 0
     },
-    "Pogon": {
-      "ok": true,
-      "count": 0
-    },
     "HNK Zagreb": {
       "ok": true,
       "count": 92
     },
-    "Trešnja": {
-      "ok": false,
-      "error": "The operation was aborted due to timeout"
+    "Pogon": {
+      "ok": true,
+      "count": 0
     }
   },
   "concerts": [
