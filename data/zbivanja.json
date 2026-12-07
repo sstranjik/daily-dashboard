@@ -1,19 +1,27 @@
 {
-  "generated_at": "2026-12-07T11:01:24.412Z",
+  "generated_at": "2026-12-07T12:01:30.623Z",
   "stats": {
     "Mochvara": {
       "ok": true,
       "count": 9
     },
+    "Tvornica": {
+      "ok": true,
+      "count": 1
+    },
+    "Gavella": {
+      "ok": true,
+      "count": 55
+    },
     "Lisinski": {
       "ok": true,
       "count": 0
     },
-    "Gavella": {
+    "Komedija": {
       "ok": true,
-      "count": 54
+      "count": 0
     },
-    "Tvornica": {
+    "ZeKaeM": {
       "ok": true,
       "count": 1
     },
@@ -21,15 +29,7 @@
       "ok": true,
       "count": 25
     },
-    "ZeKaeM": {
-      "ok": true,
-      "count": 1
-    },
-    "Komedija": {
-      "ok": true,
-      "count": 0
-    },
-    "Kerempuh": {
+    "Pogon": {
       "ok": true,
       "count": 0
     },
@@ -37,11 +37,11 @@
       "ok": true,
       "count": 92
     },
-    "Trešnja": {
+    "Kerempuh": {
       "ok": true,
       "count": 0
     },
-    "Pogon": {
+    "Trešnja": {
       "ok": true,
       "count": 0
     }
@@ -3335,6 +3335,21 @@
       "first_seen": "2026-11-05T20:01:16.021Z"
     },
     {
+      "id": "214c5618a5",
+      "title": "Božićna priča",
+      "venue": "Gavella",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "theater",
+      "date_iso": "2026-12-09T00:00:00",
+      "date_display": "sri, 09. 12. 2026.",
+      "time": null,
+      "link": "https://www.gavella.hr/predstave/bozicna-prica",
+      "source": "Gavella",
+      "is_new": true,
+      "first_seen": "2026-12-07T12:01:30.623Z"
+    },
+    {
       "id": "8521a4ba0a",
       "title": "Vjekoslav Majer — Krešo Golik — Rene Medvešek Tko pjeva zlo ne misli",
       "venue": "HNK Zagreb",
@@ -3796,7 +3811,7 @@
       "time": "19:30",
       "link": "https://hnk.hr/hr/drama/predstave/raseljene/#15.01.19.30",
       "source": "HNK Zagreb",
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-07T11:01:24.412Z"
     },
     {
@@ -3856,7 +3871,7 @@
       "time": "18:00",
       "link": "https://hnk.hr/hr/drama/predstave/maria-stuart/#16.01.18.00",
       "source": "HNK Zagreb",
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-07T11:01:24.412Z"
     },
     {
@@ -4717,5 +4732,5 @@
       "first_seen": "2026-11-27T23:47:42.832Z"
     }
   ],
-  "new_count": 4
+  "new_count": 3
 }
