@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-07T13:01:26.175Z",
+  "generated_at": "2026-12-07T14:01:28.273Z",
   "stats": {
     "muzika.hr": {
       "ok": true,
       "count": 25
     },
-    "Lisinski": {
-      "ok": true,
-      "count": 0
-    },
     "Mochvara": {
       "ok": true,
       "count": 9
     },
-    "Tvornica": {
+    "Lisinski": {
       "ok": true,
-      "count": 1
+      "count": 0
     },
     "Gavella": {
       "ok": true,
       "count": 55
+    },
+    "Tvornica": {
+      "ok": true,
+      "count": 1
     },
     "ZeKaeM": {
       "ok": true,
@@ -1411,6 +1411,21 @@
       "source": "muzika.hr",
       "is_new": false,
       "first_seen": "2026-11-22T06:01:14.039Z"
+    },
+    {
+      "id": "d965a2c730",
+      "title": "Močvarni Laboratorij — Večer stvaralaštva srednjoškolaca: Primijenjena i Klasična u Močvari",
+      "venue": "Mochvara",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "concert",
+      "date_iso": "2026-12-10T19:00:00",
+      "date_display": "čet, 10. 12. 2026.",
+      "time": "19:00",
+      "link": "https://mochvara.hr/event-detail/6b16b6311a2f8a8306095edf/",
+      "source": "Mochvara",
+      "is_new": true,
+      "first_seen": "2026-12-07T14:01:28.273Z"
     },
     {
       "id": "f2110e9033",
@@ -4732,5 +4747,5 @@
       "first_seen": "2026-11-27T23:47:42.832Z"
     }
   ],
-  "new_count": 2
+  "new_count": 3
 }
