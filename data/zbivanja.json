@@ -1,17 +1,13 @@
 {
-  "generated_at": "2026-12-07T10:01:22.365Z",
+  "generated_at": "2026-12-07T11:01:24.412Z",
   "stats": {
-    "muzika.hr": {
+    "Mochvara": {
       "ok": true,
-      "count": 25
+      "count": 9
     },
     "Lisinski": {
       "ok": true,
       "count": 0
-    },
-    "Mochvara": {
-      "ok": true,
-      "count": 9
     },
     "Gavella": {
       "ok": true,
@@ -20,6 +16,10 @@
     "Tvornica": {
       "ok": true,
       "count": 1
+    },
+    "muzika.hr": {
+      "ok": true,
+      "count": 25
     },
     "ZeKaeM": {
       "ok": true,
@@ -42,41 +42,11 @@
       "count": 0
     },
     "Pogon": {
-      "ok": false,
-      "error": "The operation was aborted due to timeout"
+      "ok": true,
+      "count": 0
     }
   },
   "concerts": [
-    {
-      "id": "51c75280d8",
-      "title": "ZAGREBAČKI KVARTET SAKSOFONA",
-      "venue": "HNK Zagreb",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "concert",
-      "date_iso": "2026-11-22T11:00:00",
-      "date_display": "ned, 22. 11. 2026.",
-      "time": "11:00",
-      "link": "https://hnk.hr/hr/opera/predstave/zagreba%C4%8Dki-kvartet-saksofona/#22.11.11.00",
-      "source": "HNK Zagreb",
-      "is_new": false,
-      "first_seen": "2026-10-07T13:01:24.291Z"
-    },
-    {
-      "id": "43df5100b0",
-      "title": "Zagrebački kvartet saksofona Haydn, Mozart i Sax",
-      "venue": "HNK Zagreb",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "concert",
-      "date_iso": "2026-11-22T11:00:00",
-      "date_display": "ned, 22. 11. 2026.",
-      "time": "11:00",
-      "link": "https://hnk.hr/hr/koncert/predstave/haydn-mozart-i-sax/#22.11.11.00",
-      "source": "HNK Zagreb",
-      "is_new": false,
-      "first_seen": "2026-10-08T10:01:28.308Z"
-    },
     {
       "id": "52cfc2a35a",
       "title": "Sarah Brightman u Areni Zagreb",
@@ -3815,6 +3785,21 @@
       "first_seen": "2026-11-19T11:01:27.427Z"
     },
     {
+      "id": "db13c157d3",
+      "title": "Tena Štivičić Raseljene Showcase Drame, Vol. 2.— Izvedba s titlovima na engleskom jeziku održava se u sklopu projekta Beyond Drama uz podršku Turistič",
+      "venue": "HNK Zagreb",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "theater",
+      "date_iso": "2027-01-15T19:30:00",
+      "date_display": "pet, 15. 01. 2027.",
+      "time": "19:30",
+      "link": "https://hnk.hr/hr/drama/predstave/raseljene/#15.01.19.30",
+      "source": "HNK Zagreb",
+      "is_new": true,
+      "first_seen": "2026-12-07T11:01:24.412Z"
+    },
+    {
       "id": "5ef095b8aa",
       "title": "Sanja Milardović Marija Antoaneta za ovo nema vremena Izvedba u sklopu projekta Beyond Drama uz podršku Turističke zajednice grada Zagreba",
       "venue": "HNK Zagreb",
@@ -3858,6 +3843,21 @@
       "source": "HNK Zagreb",
       "is_new": false,
       "first_seen": "2026-11-17T19:01:28.910Z"
+    },
+    {
+      "id": "d3e3ceb60c",
+      "title": "Friedrich Schiller Maria Stuart Drama Showcase, Vol. 2. — Izvedba s titlovima na engleskom jeziku održava se u sklopu projekta Beyond Drama uz podršku",
+      "venue": "HNK Zagreb",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "theater",
+      "date_iso": "2027-01-16T18:00:00",
+      "date_display": "sub, 16. 01. 2027.",
+      "time": "18:00",
+      "link": "https://hnk.hr/hr/drama/predstave/maria-stuart/#16.01.18.00",
+      "source": "HNK Zagreb",
+      "is_new": true,
+      "first_seen": "2026-12-07T11:01:24.412Z"
     },
     {
       "id": "78a8c5e7fc",
@@ -4717,5 +4717,5 @@
       "first_seen": "2026-11-27T23:47:42.832Z"
     }
   ],
-  "new_count": 2
+  "new_count": 4
 }
