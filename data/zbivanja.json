@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-07T19:01:24.637Z",
+  "generated_at": "2026-12-07T20:01:16.127Z",
   "stats": {
-    "muzika.hr": {
-      "ok": true,
-      "count": 25
-    },
     "Mochvara": {
       "ok": true,
       "count": 9
+    },
+    "Gavella": {
+      "ok": true,
+      "count": 53
     },
     "Lisinski": {
       "ok": true,
@@ -17,9 +17,9 @@
       "ok": true,
       "count": 2
     },
-    "Gavella": {
+    "muzika.hr": {
       "ok": true,
-      "count": 54
+      "count": 25
     },
     "ZeKaeM": {
       "ok": true,
@@ -47,66 +47,6 @@
     }
   },
   "concerts": [
-    {
-      "id": "52cfc2a35a",
-      "title": "Sarah Brightman u Areni Zagreb",
-      "venue": "Areni Zagreb Arena Zagreb Lanište bb",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "concert",
-      "date_iso": "2026-11-22T19:30:00",
-      "date_display": "ned, 22. 11. 2026.",
-      "time": "19:30",
-      "link": "https://www.muzika.hr/event/sarah-brightman-u-areni-zagreb/",
-      "source": "muzika.hr",
-      "is_new": false,
-      "first_seen": "2026-10-24T22:03:42.393Z"
-    },
-    {
-      "id": "851d1cd44c",
-      "title": "Sajsi MC Akustika Sessions",
-      "venue": "Sessions Peti Kupe Trnjanska cesta 5",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "concert",
-      "date_iso": "2026-11-22T20:00:00",
-      "date_display": "ned, 22. 11. 2026.",
-      "time": "20:00",
-      "link": "https://www.muzika.hr/event/sajsi-mc-akustika-sessions-zagreb-2026/",
-      "source": "muzika.hr",
-      "is_new": false,
-      "first_seen": "2026-10-25T06:01:23.955Z"
-    },
-    {
-      "id": "8b880a7513",
-      "title": "Sajsi MC - Akustika Sessions",
-      "venue": "Sessions Peti Kupe Trnjanska cesta 5",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "concert",
-      "date_iso": "2026-11-22T20:00:00",
-      "date_display": "ned, 22. 11. 2026.",
-      "time": "20:00",
-      "link": "https://www.muzika.hr/event/sajsi-mc-akustika-sessions-zagreb-2026/",
-      "source": "muzika.hr",
-      "is_new": false,
-      "first_seen": "2026-11-01T20:01:16.170Z"
-    },
-    {
-      "id": "ddac10e81b",
-      "title": "Začarana Močvara: Picastro, GALLT1",
-      "venue": "Mochvara",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "concert",
-      "date_iso": "2026-11-22T20:00:00",
-      "date_display": "ned, 22. 11. 2026.",
-      "time": "20:00",
-      "link": "https://mochvara.hr/event-detail/6ad0bb06bd7ade09d875b314/",
-      "source": "Mochvara",
-      "is_new": false,
-      "first_seen": "2026-11-16T23:33:17.060Z"
-    },
     {
       "id": "abc47ef862",
       "title": "Munly & The Lupercalians Ponedjeljak 23.11.2026.",
@@ -2899,21 +2839,6 @@
     }
   ],
   "theater": [
-    {
-      "id": "b4dddc847c",
-      "title": "Sanja Milardović Marija Antoaneta za ovo nema vremena",
-      "venue": "HNK Zagreb",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "theater",
-      "date_iso": "2026-11-22T19:30:00",
-      "date_display": "ned, 22. 11. 2026.",
-      "time": "19:30",
-      "link": "https://hnk.hr/hr/drama/predstave/marija-antoaneta-za-ovo-nema-vremena/#22.11.19.30",
-      "source": "HNK Zagreb",
-      "is_new": false,
-      "first_seen": "2026-09-16T14:01:11.239Z"
-    },
     {
       "id": "0da19cd336",
       "title": "Una",
