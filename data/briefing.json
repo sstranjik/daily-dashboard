@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T16:36:00.473Z",
-  "date_hr": "Ponedjeljak, 7. prosinca 2026.",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T06:02:39.512Z",
+  "date_hr": "Utorak, 8. prosinca 2026.",
   "weather": {
-    "icon": "☁️",
-    "summary": "-4–2°C, oblačno",
+    "icon": "🌫️",
+    "summary": "-5–1°C, magla",
     "alerts": []
   },
   "fuel": {
-    "current_date": "07.12.2026",
+    "current_date": "08.12.2026",
     "eurodiesel": [
       {
         "company": "Adria Oil",
@@ -63,46 +63,46 @@
     "upcoming_premium": null
   },
   "market": {
-    "updated_at": "2026-12-07T16:36:00.473Z",
-    "btc_usd": 47500,
-    "btc_eur": 43706,
-    "btc_change_24h": 1.33,
-    "usd_eur": 0.9242
+    "updated_at": "2026-12-08T06:02:39.512Z",
+    "btc_usd": 47536,
+    "btc_eur": 43745,
+    "btc_change_24h": -0.54,
+    "usd_eur": 0.9203
   },
   "ai_news": [
+    {
+      "title": "Anthropic trial finds Claude Code sparked more projects, not more papers",
+      "link": "https://thenextweb.com/news/anthropic-claude-code-social-scientists-trial-projects-not-papers",
+      "source": "The Next Web"
+    },
+    {
+      "title": "OpenAI, Microsoft and Nvidia’s letter lets AI memories stay private",
+      "link": "https://thenextweb.com/news/interoperable-context-letter-ai-agent-memories-private",
+      "source": "The Next Web"
+    },
+    {
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "source": "The Verge"
+    },
+    {
+      "title": "Nvidia, OpenAI and Microsoft form an AI agent data group, Bloomberg reports",
+      "link": "https://thenextweb.com/news/ai-agent-data-consortium-nvidia-openai-microsoft-notion-bloomberg",
+      "source": "The Next Web"
+    },
     {
       "title": "ChatGPT ads hit a $3bn run rate on Cyber Monday, OpenAI’s CFO says",
       "link": "https://thenextweb.com/news/chatgpt-ads-3bn-run-rate-cyber-monday-friar",
       "source": "The Next Web"
-    },
-    {
-      "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
-      "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-      "source": "TechCrunch AI"
-    },
-    {
-      "title": "Sustavi koji štite naše podatke pod povećalom: OpenAI i Anthropic otkrili slabosti",
-      "link": "https://www.tportal.hr/tehno/clanak/sustavi-koji-stite-nase-podatke-pod-povecalom-openai-i-anthropic-otkrili-slabosti-20261207",
-      "source": "Tportal"
-    },
-    {
-      "title": "Apple could build an App Store for AI agents",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-      "source": "The Verge"
-    },
-    {
-      "title": "OpenAI i Anthropic otkrili da je AI pronašao slabosti raširene internetske enkripcije",
-      "link": "https://www.bug.hr/sigurnost/openai-i-anthropic-otkrili-da-je-ai-pronasao-slabosti-rasirene-internetske-64954",
-      "source": "Bug.hr"
     }
   ],
   "micro_tips": {
     "vscode": {
-      "tip": "Obriši cijelu liniju odjednom",
-      "keys": "Ctrl+Shift+K"
+      "tip": "Otvori datoteku brzim pretraživanjem",
+      "keys": "Ctrl+P"
     },
-    "sql": "Nikad SELECT * u produkciji — navedi kolone, manji I/O i bolji cache plan",
-    "oracle": "/*+ PARALLEL(t 4) */ paralelno izvršavanje querija na N thread-ova",
-    "regex": "(?:group) non-capturing group: grupiraj bez pamćenja za veće performanse"
+    "sql": "Covering index: uključi sve kolone iz WHERE + SELECT u index pa nema pristupa tablici",
+    "oracle": "/*+ NO_MERGE(v) */ sprječava merging inline viewa s parent queryjem",
+    "regex": "(?=pattern) lookahead: \"iza ovog mora slijediti X\" bez konzumiranja znakova"
   }
 }
