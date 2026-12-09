@@ -1,9 +1,13 @@
 {
-  "generated_at": "2026-12-08T21:01:22.555Z",
+  "generated_at": "2026-12-09T02:58:27.767Z",
   "stats": {
     "muzika.hr": {
       "ok": true,
       "count": 25
+    },
+    "Mochvara": {
+      "ok": true,
+      "count": 12
     },
     "Lisinski": {
       "ok": true,
@@ -12,10 +16,6 @@
     "Gavella": {
       "ok": true,
       "count": 50
-    },
-    "Mochvara": {
-      "ok": true,
-      "count": 13
     },
     "Tvornica": {
       "ok": true,
@@ -29,39 +29,24 @@
       "ok": true,
       "count": 0
     },
-    "Kerempuh": {
+    "Pogon": {
       "ok": true,
       "count": 0
     },
-    "Pogon": {
+    "HNK Zagreb": {
+      "ok": true,
+      "count": 89
+    },
+    "Kerempuh": {
       "ok": true,
       "count": 0
     },
     "Trešnja": {
       "ok": true,
       "count": 0
-    },
-    "HNK Zagreb": {
-      "ok": true,
-      "count": 90
     }
   },
   "concerts": [
-    {
-      "id": "0ec9d5a6e1",
-      "title": "Arab Strap",
-      "venue": "Vintage Industrial Bar Savska ulica 160",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "concert",
-      "date_iso": "2026-11-24T00:00:00",
-      "date_display": "uto, 24. 11. 2026.",
-      "time": null,
-      "link": "https://www.muzika.hr/event/arab-strap-2/",
-      "source": "muzika.hr",
-      "is_new": false,
-      "first_seen": "2026-10-29T06:01:27.957Z"
-    },
     {
       "id": "2acf6ac9e2",
       "title": "Čuvam ti leđa! – Debatna radionica: \"Žene između društvenih normi i odnosa moći\"",
@@ -1548,6 +1533,21 @@
       "first_seen": "2026-11-28T14:39:50.938Z"
     },
     {
+      "id": "9ad5067209",
+      "title": "KUM – Kazalište u Močvari: \"Slučaj Vidra: Dundo Maroje\"",
+      "venue": "Mochvara",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "concert",
+      "date_iso": "2026-12-13T19:00:00",
+      "date_display": "ned, 13. 12. 2026.",
+      "time": "19:00",
+      "link": "https://mochvara.hr/event-detail/6b183b1a96704d08030fe6ec/",
+      "source": "Mochvara",
+      "is_new": true,
+      "first_seen": "2026-12-09T02:58:27.767Z"
+    },
+    {
       "id": "d22ff0a9bf",
       "title": "Buzzcocks",
       "venue": "Buzzcocks Tvornica kulture Šubićeva 2",
@@ -2433,6 +2433,21 @@
       "first_seen": "2026-10-22T09:47:13.128Z"
     },
     {
+      "id": "59f25129ec",
+      "title": "PAPERCUT – THE REAL LINKIN PARK EXPERIENCE",
+      "venue": "N PARK EXPERIENCE Lazareti Frana Supila 8",
+      "city": "Dubrovnik",
+      "country": "HR",
+      "category": "concert",
+      "date_iso": "2027-01-30T21:00:00",
+      "date_display": "sub, 30. 01. 2027.",
+      "time": "21:00",
+      "link": "https://www.muzika.hr/event/papercut-the-real-linkin-park-experience-dubrovnik-2027/",
+      "source": "muzika.hr",
+      "is_new": true,
+      "first_seen": "2026-12-09T02:58:27.767Z"
+    },
+    {
       "id": "15eeb2a90e",
       "title": "Richard Strauss Saloma",
       "venue": "HNK Zagreb",
@@ -2809,21 +2824,6 @@
     }
   ],
   "theater": [
-    {
-      "id": "8b61d5633f",
-      "title": "Ovo bi mogao biti moj razred",
-      "venue": "Gavella",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "theater",
-      "date_iso": "2026-11-24T00:00:00",
-      "date_display": "uto, 24. 11. 2026.",
-      "time": null,
-      "link": "https://www.gavella.hr/predstave/ovo-bi-mogao-biti-moj-razred",
-      "source": "Gavella",
-      "is_new": false,
-      "first_seen": "2026-11-04T12:43:37.866Z"
-    },
     {
       "id": "570e1cf144",
       "title": "Sanja Milardović Marija Antoaneta za ovo nema vremena",
@@ -4642,5 +4642,5 @@
       "first_seen": "2026-11-27T23:47:42.832Z"
     }
   ],
-  "new_count": 2
+  "new_count": 4
 }
