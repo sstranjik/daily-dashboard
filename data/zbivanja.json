@@ -1,17 +1,21 @@
 {
-  "generated_at": "2026-12-09T09:01:22.904Z",
+  "generated_at": "2026-12-09T10:01:21.375Z",
   "stats": {
+    "muzika.hr": {
+      "ok": true,
+      "count": 25
+    },
     "Lisinski": {
       "ok": true,
       "count": 0
     },
-    "Gavella": {
-      "ok": true,
-      "count": 50
-    },
     "Mochvara": {
       "ok": true,
       "count": 12
+    },
+    "Gavella": {
+      "ok": true,
+      "count": 50
     },
     "Tvornica": {
       "ok": true,
@@ -20,14 +24,6 @@
     "ZeKaeM": {
       "ok": true,
       "count": 1
-    },
-    "muzika.hr": {
-      "ok": true,
-      "count": 25
-    },
-    "Komedija": {
-      "ok": true,
-      "count": 0
     },
     "Pogon": {
       "ok": true,
@@ -39,9 +35,13 @@
     },
     "HNK Zagreb": {
       "ok": true,
-      "count": 89
+      "count": 91
     },
     "Trešnja": {
+      "ok": true,
+      "count": 0
+    },
+    "Komedija": {
       "ok": true,
       "count": 0
     }
@@ -1638,6 +1638,21 @@
       "first_seen": "2026-12-07T06:01:19.282Z"
     },
     {
+      "id": "13fe9ec4f6",
+      "title": "Kries",
+      "venue": "Vintage Industrial Bar Savska ulica 160",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "concert",
+      "date_iso": "2026-12-16T21:00:00",
+      "date_display": "sri, 16. 12. 2026.",
+      "time": "21:00",
+      "link": "https://www.muzika.hr/event/kries-zagreb-2026/",
+      "source": "muzika.hr",
+      "is_new": true,
+      "first_seen": "2026-12-09T10:01:21.375Z"
+    },
+    {
       "id": "5d9e8be306",
       "title": "Avatar",
       "venue": "Grada Vukovara 68",
@@ -1696,6 +1711,21 @@
       "source": "HNK Zagreb",
       "is_new": false,
       "first_seen": "2026-08-28T14:01:13.149Z"
+    },
+    {
+      "id": "de6838c7e6",
+      "title": "KSET50: Mašinko + Žasu",
+      "venue": "Vintage Industrial Bar Savska ulica 160",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "concert",
+      "date_iso": "2026-12-19T00:00:00",
+      "date_display": "sub, 19. 12. 2026.",
+      "time": null,
+      "link": "https://www.muzika.hr/event/kset50-masinko-zasu/",
+      "source": "muzika.hr",
+      "is_new": true,
+      "first_seen": "2026-12-09T10:01:21.375Z"
     },
     {
       "id": "43828eeec7",
@@ -1904,7 +1934,7 @@
       "time": null,
       "link": "https://www.muzika.hr/event/singrlice-zagreb-2026/",
       "source": "muzika.hr",
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-09T09:01:22.904Z"
     },
     {
@@ -2221,6 +2251,21 @@
       "source": "muzika.hr",
       "is_new": false,
       "first_seen": "2026-12-04T05:41:12.884Z"
+    },
+    {
+      "id": "c9933bf555",
+      "title": "Pearl Jam Tribute by Jeremys Alive",
+      "venue": "Vintage Industrial Bar Savska ulica 160",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "concert",
+      "date_iso": "2027-01-15T00:00:00",
+      "date_display": "pet, 15. 01. 2027.",
+      "time": null,
+      "link": "https://www.muzika.hr/event/pearl-jam-tribute-by-jeremys-alive-zagreb-2027/",
+      "source": "muzika.hr",
+      "is_new": true,
+      "first_seen": "2026-12-09T10:01:21.375Z"
     },
     {
       "id": "cedd97a24e",
@@ -4460,6 +4505,36 @@
       "first_seen": "2026-11-30T13:01:34.265Z"
     },
     {
+      "id": "e130437f89",
+      "title": "Rainer Werner Fassbinder Osam sati ne čini dan",
+      "venue": "HNK Zagreb",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "theater",
+      "date_iso": "2027-02-19T19:30:00",
+      "date_display": "pet, 19. 02. 2027.",
+      "time": "19:30",
+      "link": "https://hnk.hr/hr/drama/predstave/osam-sati-ne-%C4%8Dini-dan/#19.02.19.30",
+      "source": "HNK Zagreb",
+      "is_new": true,
+      "first_seen": "2026-12-09T10:01:21.375Z"
+    },
+    {
+      "id": "625c3ae93d",
+      "title": "Rainer Werner Fassbinder Osam sati ne čini dan",
+      "venue": "HNK Zagreb",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "theater",
+      "date_iso": "2027-02-20T18:00:00",
+      "date_display": "sub, 20. 02. 2027.",
+      "time": "18:00",
+      "link": "https://hnk.hr/hr/drama/predstave/osam-sati-ne-%C4%8Dini-dan/#20.02.18.00",
+      "source": "HNK Zagreb",
+      "is_new": true,
+      "first_seen": "2026-12-09T10:01:21.375Z"
+    },
+    {
       "id": "560a69c482",
       "title": "Mediteranski brevijar, na valovima Radio Mediterana",
       "venue": "Gavella",
@@ -4657,5 +4732,5 @@
       "first_seen": "2026-11-27T23:47:42.832Z"
     }
   ],
-  "new_count": 3
+  "new_count": 7
 }
