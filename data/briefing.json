@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "date": "2026-12-08",
-  "generated_at": "2026-12-08T16:10:04.837Z",
-  "date_hr": "Utorak, 8. prosinca 2026.",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T06:02:36.086Z",
+  "date_hr": "Srijeda, 9. prosinca 2026.",
   "weather": {
-    "icon": "🌫️",
-    "summary": "-5–1°C, magla",
+    "icon": "🌧️",
+    "summary": "0–5°C, lagana kiša",
     "alerts": []
   },
   "fuel": {
-    "current_date": "08.12.2026",
+    "current_date": "09.12.2026",
     "eurodiesel": [
       {
         "company": "Adria Oil",
@@ -51,7 +51,7 @@
       },
       {
         "company": "Tifon",
-        "price": 2
+        "price": 1.98
       },
       {
         "company": "Coral Croatia",
@@ -63,46 +63,46 @@
     "upcoming_premium": null
   },
   "market": {
-    "updated_at": "2026-12-08T16:10:04.837Z",
-    "btc_usd": 46271,
-    "btc_eur": 42565,
-    "btc_change_24h": -3.19,
-    "usd_eur": 0.9203
+    "updated_at": "2026-12-09T06:02:36.086Z",
+    "btc_usd": 47535,
+    "btc_eur": 43765,
+    "btc_change_24h": 0.06,
+    "usd_eur": 0.9207
   },
   "ai_news": [
     {
-      "title": "Anthropic trial finds Claude Code sparked more projects, not more papers",
-      "link": "https://thenextweb.com/news/anthropic-claude-code-social-scientists-trial-projects-not-papers",
+      "title": "Anthropic bans Claude from developing new ways to break encryption",
+      "link": "https://thenextweb.com/news/anthropic-bans-claude-breaking-cryptography-usage-policy",
       "source": "The Next Web"
     },
     {
-      "title": "OpenAI, Microsoft and Nvidia’s letter lets AI memories stay private",
-      "link": "https://thenextweb.com/news/interoperable-context-letter-ai-agent-memories-private",
-      "source": "The Next Web"
-    },
-    {
-      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
       "source": "The Verge"
     },
     {
-      "title": "Nvidia, OpenAI and Microsoft form an AI agent data group, Bloomberg reports",
-      "link": "https://thenextweb.com/news/ai-agent-data-consortium-nvidia-openai-microsoft-notion-bloomberg",
-      "source": "The Next Web"
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "source": "TechCrunch AI"
     },
     {
-      "title": "ChatGPT ads hit a $3bn run rate on Cyber Monday, OpenAI’s CFO says",
-      "link": "https://thenextweb.com/news/chatgpt-ads-3bn-run-rate-cyber-monday-friar",
-      "source": "The Next Web"
+      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "source": "TechCrunch AI"
     }
   ],
   "micro_tips": {
     "vscode": {
-      "tip": "Otvori datoteku brzim pretraživanjem",
-      "keys": "Ctrl+P"
+      "tip": "Toggle Word Wrap za dugačke linije",
+      "keys": "Alt+Z"
     },
-    "sql": "Covering index: uključi sve kolone iz WHERE + SELECT u index pa nema pristupa tablici",
-    "oracle": "/*+ NO_MERGE(v) */ sprječava merging inline viewa s parent queryjem",
-    "regex": "(?=pattern) lookahead: \"iza ovog mora slijediti X\" bez konzumiranja znakova"
+    "sql": "Window funkcije (ROW_NUMBER, LAG, LEAD) umjesto self-join za redosljed i razlike",
+    "oracle": "/*+ RESULT_CACHE */ cache-ira rezultat funkcije u SGA za ponovljene pozive",
+    "regex": ".+? lazy quantifier: stane na prvom mogućem podudaranju, ne zadnjem"
   }
 }
