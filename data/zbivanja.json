@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-09T08:01:21.483Z",
+  "generated_at": "2026-12-09T09:01:22.904Z",
   "stats": {
-    "muzika.hr": {
+    "Lisinski": {
       "ok": true,
-      "count": 25
+      "count": 0
     },
     "Gavella": {
       "ok": true,
@@ -13,10 +13,6 @@
       "ok": true,
       "count": 12
     },
-    "Lisinski": {
-      "ok": true,
-      "count": 0
-    },
     "Tvornica": {
       "ok": true,
       "count": 2
@@ -24,6 +20,10 @@
     "ZeKaeM": {
       "ok": true,
       "count": 1
+    },
+    "muzika.hr": {
+      "ok": true,
+      "count": 25
     },
     "Komedija": {
       "ok": true,
@@ -1891,6 +1891,21 @@
       "source": "muzika.hr",
       "is_new": false,
       "first_seen": "2026-11-29T06:01:20.252Z"
+    },
+    {
+      "id": "a6c16c349e",
+      "title": "Singrlice",
+      "venue": "Vintage Industrial Bar Savska ulica 160",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "concert",
+      "date_iso": "2026-12-23T00:00:00",
+      "date_display": "sri, 23. 12. 2026.",
+      "time": null,
+      "link": "https://www.muzika.hr/event/singrlice-zagreb-2026/",
+      "source": "muzika.hr",
+      "is_new": true,
+      "first_seen": "2026-12-09T09:01:22.904Z"
     },
     {
       "id": "4e638c0950",
@@ -4642,5 +4657,5 @@
       "first_seen": "2026-11-27T23:47:42.832Z"
     }
   ],
-  "new_count": 2
+  "new_count": 3
 }
