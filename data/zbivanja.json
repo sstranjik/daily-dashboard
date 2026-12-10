@@ -1,10 +1,6 @@
 {
-  "generated_at": "2026-12-09T21:01:19.482Z",
+  "generated_at": "2026-12-10T06:01:22.489Z",
   "stats": {
-    "muzika.hr": {
-      "ok": true,
-      "count": 25
-    },
     "Mochvara": {
       "ok": true,
       "count": 12
@@ -21,6 +17,10 @@
       "ok": true,
       "count": 48
     },
+    "muzika.hr": {
+      "ok": true,
+      "count": 25
+    },
     "ZeKaeM": {
       "ok": true,
       "count": 1
@@ -33,13 +33,13 @@
       "ok": true,
       "count": 0
     },
-    "HNK Zagreb": {
-      "ok": true,
-      "count": 90
-    },
     "Kerempuh": {
       "ok": true,
       "count": 0
+    },
+    "HNK Zagreb": {
+      "ok": true,
+      "count": 90
     },
     "Trešnja": {
       "ok": true,
@@ -47,21 +47,6 @@
     }
   },
   "concerts": [
-    {
-      "id": "1525622c60",
-      "title": "Zabrahead",
-      "venue": "Grada Vukovara 68",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "concert",
-      "date_iso": "2026-11-25T00:00:00",
-      "date_display": "sri, 25. 11. 2026.",
-      "time": null,
-      "link": "https://www.muzika.hr/event/zabrahead-boogaloo-zagreb/",
-      "source": "muzika.hr",
-      "is_new": false,
-      "first_seen": "2026-10-30T21:44:34.653Z"
-    },
     {
       "id": "87887086dd",
       "title": "Galerija Močvara Andrea Bambini i Elena Francalanci: Passo Falso",
@@ -1501,6 +1486,21 @@
       "source": "muzika.hr",
       "is_new": false,
       "first_seen": "2026-11-23T21:01:23.279Z"
+    },
+    {
+      "id": "5db3b8f528",
+      "title": "Filmske večeri u Močvari: Za kraj – funk!",
+      "venue": "Mochvara",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "concert",
+      "date_iso": "2026-12-14T18:30:00",
+      "date_display": "pon, 14. 12. 2026.",
+      "time": "18:30",
+      "link": "https://mochvara.hr/event-detail/6b1810a9405b60a835bc2e11/",
+      "source": "Mochvara",
+      "is_new": true,
+      "first_seen": "2026-12-10T06:01:22.489Z"
     },
     {
       "id": "43c8fdb3d3",
@@ -4612,21 +4612,6 @@
   ],
   "abroad": [
     {
-      "id": "f5aba13e48",
-      "title": "Krushers of the World: Kreator i Overkill",
-      "venue": "Hangar u Luci Beograd Žorža Klemansoa 39",
-      "city": "Beograd",
-      "country": "RS",
-      "category": "concert",
-      "date_iso": "2026-11-25T00:00:00",
-      "date_display": "sri, 25. 11. 2026.",
-      "time": null,
-      "link": "https://www.muzika.hr/event/krushers-of-the-world-kreator-i-overkill/",
-      "source": "muzika.hr",
-      "is_new": false,
-      "first_seen": "2026-10-31T06:01:17.418Z"
-    },
-    {
       "id": "c137cc1e98",
       "title": "Kriva Istina + Jesus, Rashiid!?",
       "venue": "Jesus",
@@ -4672,5 +4657,5 @@
       "first_seen": "2026-11-27T23:47:42.832Z"
     }
   ],
-  "new_count": 2
+  "new_count": 3
 }
