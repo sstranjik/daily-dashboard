@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "date": "2026-12-09",
-  "generated_at": "2026-12-09T18:39:37.135Z",
-  "date_hr": "Srijeda, 9. prosinca 2026.",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T06:02:35.485Z",
+  "date_hr": "Četvrtak, 10. prosinca 2026.",
   "weather": {
-    "icon": "🌧️",
-    "summary": "0–5°C, lagana kiša",
+    "icon": "🌦️",
+    "summary": "2–9°C, pljuskovi · 0.8 mm",
     "alerts": []
   },
   "fuel": {
-    "current_date": "09.12.2026",
+    "current_date": "10.12.2026",
     "eurodiesel": [
       {
         "company": "Adria Oil",
@@ -63,11 +63,11 @@
     "upcoming_premium": null
   },
   "market": {
-    "updated_at": "2026-12-09T18:39:37.135Z",
-    "btc_usd": 50825,
-    "btc_eur": 46754,
-    "btc_change_24h": 6.99,
-    "usd_eur": 0.9207
+    "updated_at": "2026-12-10T06:02:35.485Z",
+    "btc_usd": 48720,
+    "btc_eur": 44777,
+    "btc_change_24h": 2.57,
+    "usd_eur": 0.9191
   },
   "ai_news": [
     {
@@ -76,33 +76,33 @@
       "source": "The Verge"
     },
     {
-      "title": "Anthropic bans Claude from developing new ways to break encryption",
-      "link": "https://thenextweb.com/news/anthropic-bans-claude-breaking-cryptography-usage-policy",
+      "title": "MonkeySSH - klijent SSH-a prilagođen radu s AI agentima za programiranje",
+      "link": "https://www.bug.hr/appdana/monkeyssh-klijent-ssh-a-prilagodjen-radu-s-ai-agentima-za-programiranje-64945",
+      "source": "Bug.hr"
+    },
+    {
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "source": "The Verge"
+    },
+    {
+      "title": "Chinese open-weight AI Kimi K3.1 Pro matches Claude Mythos 5 at hacking",
+      "link": "https://thenextweb.com/news/kimi-k3-1-pro-aisi-claude-mythos-5-cyber-ranges",
       "source": "The Next Web"
     },
     {
-      "title": "Google adds ‘minis’ to its Gemini agent to take on recurring work tasks",
-      "link": "https://thenextweb.com/news/google-gemini-agent-minis-workspace-ai-coworkers",
+      "title": "Claude can now send work email and Teams messages by default",
+      "link": "https://thenextweb.com/news/claude-microsoft-365-write-tools-on-by-default-email-teams",
       "source": "The Next Web"
-    },
-    {
-      "title": "How Claude’s new artifacts hub lets you explore coworkers’ tools",
-      "link": "https://www.zdnet.com/business/claude-artifacts-hub-share-coworkers/",
-      "source": "ZDNet"
-    },
-    {
-      "title": "ChatGPT is once again Apple&#8217;s most downloaded free iPhone app in the US",
-      "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-      "source": "TechCrunch AI"
     }
   ],
   "micro_tips": {
     "vscode": {
-      "tip": "Toggle Word Wrap za dugačke linije",
-      "keys": "Alt+Z"
+      "tip": "Nađi i selektiraj sljedeće pojavljivanje",
+      "keys": "Ctrl+D"
     },
-    "sql": "Window funkcije (ROW_NUMBER, LAG, LEAD) umjesto self-join za redosljed i razlike",
-    "oracle": "/*+ RESULT_CACHE */ cache-ira rezultat funkcije u SGA za ponovljene pozive",
-    "regex": ".+? lazy quantifier: stane na prvom mogućem podudaranju, ne zadnjem"
+    "sql": "EXPLAIN ANALYZE prikazuje stvarne vs procijenjene redove — ključno za tuning",
+    "oracle": "CONNECT BY LEVEL <= n generira broj redova bez pomoćne tablice",
+    "regex": "[^\\n]* svaki znak osim newline — dohvati cijelu liniju bez dotall flaga"
   }
 }
