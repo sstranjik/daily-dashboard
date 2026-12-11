@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-11T19:01:21.327Z",
+  "generated_at": "2026-12-11T20:01:22.761Z",
   "stats": {
-    "Lisinski": {
+    "muzika.hr": {
       "ok": true,
-      "count": 0
+      "count": 25
     },
     "Mochvara": {
       "ok": true,
@@ -11,15 +11,15 @@
     },
     "Gavella": {
       "ok": true,
-      "count": 48
+      "count": 47
     },
     "Tvornica": {
       "ok": true,
       "count": 2
     },
-    "muzika.hr": {
+    "Lisinski": {
       "ok": true,
-      "count": 25
+      "count": 0
     },
     "ZeKaeM": {
       "ok": true,
@@ -33,35 +33,20 @@
       "ok": true,
       "count": 0
     },
+    "Trešnja": {
+      "ok": true,
+      "count": 0
+    },
     "HNK Zagreb": {
       "ok": true,
       "count": 110
     },
     "Pogon": {
-      "ok": true,
-      "count": 0
-    },
-    "Trešnja": {
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "error": "The operation was aborted due to timeout"
     }
   },
   "concerts": [
-    {
-      "id": "d95b25fae3",
-      "title": "The Witcher in Concert u Areni Zagreb",
-      "venue": "Areni Zagreb Arena Zagreb Lanište bb",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "concert",
-      "date_iso": "2026-11-26T20:00:00",
-      "date_display": "čet, 26. 11. 2026.",
-      "time": "20:00",
-      "link": "https://www.muzika.hr/event/the-witcher-in-concert-arena-zagreb-2026/",
-      "source": "muzika.hr",
-      "is_new": false,
-      "first_seen": "2026-10-31T06:01:17.418Z"
-    },
     {
       "id": "7b32c8fba1",
       "title": "Skier and Yeti + Gliste",
