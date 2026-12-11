@@ -1,56 +1,63 @@
 {
-  "last_updated": "2026-12-11T21:01:18.555Z",
+  "last_updated": "2026-12-11T21:38:23.147Z",
   "generator": "dashboard-bot/1.0",
   "sources": {
     "hr_news": {
-      "updated_at": "2026-12-11T21:01:18.555Z",
-      "item_count": 752,
+      "updated_at": "2026-12-11T21:38:23.147Z",
+      "item_count": 756,
       "ok": true
     },
     "world_news": {
-      "updated_at": "2026-12-11T21:01:18.555Z",
-      "item_count": 240,
+      "updated_at": "2026-12-11T21:38:23.147Z",
+      "item_count": 237,
       "ok": true
     },
     "finance_news": {
-      "updated_at": "2026-12-11T21:01:18.555Z",
-      "item_count": 67,
+      "updated_at": "2026-12-11T21:38:23.147Z",
+      "item_count": 69,
       "ok": true
     },
     "tech_news": {
-      "updated_at": "2026-12-11T21:01:18.555Z",
-      "item_count": 124,
+      "updated_at": "2026-12-11T21:38:23.147Z",
+      "item_count": 118,
       "ok": true
     },
     "science": {
-      "updated_at": "2026-12-11T21:01:18.555Z",
-      "item_count": 165,
+      "updated_at": "2026-12-11T21:38:23.147Z",
+      "item_count": 167,
       "ok": true
     },
     "sports": {
-      "updated_at": "2026-12-11T21:01:18.555Z",
-      "item_count": 409,
+      "updated_at": "2026-12-11T21:38:23.147Z",
+      "item_count": 413,
       "ok": true
     },
     "entertainment": {
-      "updated_at": "2026-12-11T21:01:18.555Z",
+      "updated_at": "2026-12-11T21:38:23.147Z",
       "item_count": 235,
       "ok": true
     },
     "health": {
-      "updated_at": "2026-12-11T21:01:18.555Z",
+      "updated_at": "2026-12-11T21:38:23.147Z",
       "item_count": 33,
       "ok": true
     },
     "food": {
-      "updated_at": "2026-12-11T21:01:18.555Z",
+      "updated_at": "2026-12-11T21:38:23.147Z",
       "item_count": 27,
       "ok": true
     },
     "briefing": {
-      "updated_at": "2026-12-11T21:01:18.555Z",
-      "ok": false,
-      "ai_used": false
+      "updated_at": "2026-12-11T21:39:10.674Z",
+      "ok": true,
+      "ai_used": true,
+      "sections": [
+        "weather",
+        "fuel",
+        "market",
+        "ai_news",
+        "micro_tips"
+      ]
     }
   }
 }

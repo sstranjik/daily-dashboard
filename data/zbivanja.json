@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-11T21:01:23.232Z",
+  "generated_at": "2026-12-11T21:38:27.391Z",
   "stats": {
-    "muzika.hr": {
-      "ok": true,
-      "count": 25
-    },
-    "Mochvara": {
-      "ok": true,
-      "count": 12
-    },
     "Lisinski": {
       "ok": true,
       "count": 0
+    },
+    "Mochvara": {
+      "ok": true,
+      "count": 15
+    },
+    "Gavella": {
+      "ok": true,
+      "count": 47
     },
     "Tvornica": {
       "ok": true,
       "count": 2
     },
-    "Gavella": {
+    "muzika.hr": {
       "ok": true,
-      "count": 47
+      "count": 25
     },
     "ZeKaeM": {
       "ok": true,
@@ -29,6 +29,10 @@
       "ok": true,
       "count": 0
     },
+    "HNK Zagreb": {
+      "ok": true,
+      "count": 110
+    },
     "Kerempuh": {
       "ok": true,
       "count": 0
@@ -36,10 +40,6 @@
     "Pogon": {
       "ok": true,
       "count": 0
-    },
-    "HNK Zagreb": {
-      "ok": true,
-      "count": 110
     },
     "Trešnja": {
       "ok": true,
@@ -1968,6 +1968,21 @@
       "first_seen": "2026-11-30T06:01:21.368Z"
     },
     {
+      "id": "d766b0e8e6",
+      "title": "Močvarna Nova godina – Štala by Mario Kovač Četvrtak 31.12.2026.",
+      "venue": "Mochvara",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "concert",
+      "date_iso": "2026-12-31T00:00:00",
+      "date_display": "čet, 31. 12. 2026.",
+      "time": null,
+      "link": "https://mochvara.hr/event-detail/6b186565405b60a83557d1e3/",
+      "source": "Mochvara",
+      "is_new": true,
+      "first_seen": "2026-12-11T21:38:27.391Z"
+    },
+    {
       "id": "289850694e",
       "title": "Johann Strauss ml. Šišmiš",
       "venue": "HNK Zagreb",
@@ -2311,6 +2326,21 @@
       "source": "HNK Zagreb",
       "is_new": false,
       "first_seen": "2026-11-03T12:33:37.704Z"
+    },
+    {
+      "id": "b63da51b13",
+      "title": "Ajs Nigrutin Timbe",
+      "venue": "Vintage Industrial Bar Savska ulica 160",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "concert",
+      "date_iso": "2027-01-28T00:00:00",
+      "date_display": "čet, 28. 01. 2027.",
+      "time": null,
+      "link": "https://www.muzika.hr/event/ajs-nigrutin-timbe-zagreb-2027/",
+      "source": "muzika.hr",
+      "is_new": true,
+      "first_seen": "2026-12-11T21:38:27.391Z"
     },
     {
       "id": "c89f0201d7",
@@ -2898,6 +2928,21 @@
       "first_seen": "2026-11-20T11:01:22.307Z"
     },
     {
+      "id": "66020ce40e",
+      "title": "Live Skull Ponedjeljak 26.4.2027.",
+      "venue": "Mochvara",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "concert",
+      "date_iso": "2027-04-26T00:00:00",
+      "date_display": "pon, 26. 04. 2027.",
+      "time": null,
+      "link": "https://mochvara.hr/event-detail/6b10579daa37cb2e97f64f0a/",
+      "source": "Mochvara",
+      "is_new": true,
+      "first_seen": "2026-12-11T21:38:27.391Z"
+    },
+    {
       "id": "6546fe288f",
       "title": "Dmitrij Šostakovič / Gioachino Rossini — Mauro Bigonzetti Kazimir’s Colours / Rossini Cards",
       "venue": "HNK Zagreb",
@@ -2926,6 +2971,21 @@
       "source": "HNK Zagreb",
       "is_new": false,
       "first_seen": "2026-10-09T15:01:26.954Z"
+    },
+    {
+      "id": "b19c882c56",
+      "title": "Jungle Cakes 2: Benny Page i Doktor Petak 21.5.2027.",
+      "venue": "Mochvara",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "concert",
+      "date_iso": "2027-05-21T00:00:00",
+      "date_display": "pet, 21. 05. 2027.",
+      "time": null,
+      "link": "https://mochvara.hr/event-detail/6b196f3196704d0803f69e64/",
+      "source": "Mochvara",
+      "is_new": true,
+      "first_seen": "2026-12-11T21:38:27.391Z"
     },
     {
       "id": "7ab5779f34",
@@ -4822,5 +4882,5 @@
       "first_seen": "2026-11-27T23:47:42.832Z"
     }
   ],
-  "new_count": 2
+  "new_count": 6
 }
