@@ -1,56 +1,63 @@
 {
-  "last_updated": "2026-12-11T06:01:17.454Z",
+  "last_updated": "2026-12-11T06:01:15.307Z",
   "generator": "dashboard-bot/1.0",
   "sources": {
     "hr_news": {
-      "updated_at": "2026-12-11T06:01:17.454Z",
+      "updated_at": "2026-12-11T06:01:15.307Z",
       "item_count": 815,
       "ok": true
     },
     "world_news": {
-      "updated_at": "2026-12-11T06:01:17.454Z",
+      "updated_at": "2026-12-11T06:01:15.307Z",
       "item_count": 252,
       "ok": true
     },
     "finance_news": {
-      "updated_at": "2026-12-11T06:01:17.454Z",
+      "updated_at": "2026-12-11T06:01:15.307Z",
       "item_count": 88,
       "ok": true
     },
     "tech_news": {
-      "updated_at": "2026-12-11T06:01:17.454Z",
+      "updated_at": "2026-12-11T06:01:15.307Z",
       "item_count": 135,
       "ok": true
     },
     "science": {
-      "updated_at": "2026-12-11T06:01:17.454Z",
-      "item_count": 125,
+      "updated_at": "2026-12-11T06:01:15.307Z",
+      "item_count": 127,
       "ok": true
     },
     "sports": {
-      "updated_at": "2026-12-11T06:01:17.454Z",
+      "updated_at": "2026-12-11T06:01:15.307Z",
       "item_count": 475,
       "ok": true
     },
     "entertainment": {
-      "updated_at": "2026-12-11T06:01:17.454Z",
+      "updated_at": "2026-12-11T06:01:15.307Z",
       "item_count": 242,
       "ok": true
     },
     "health": {
-      "updated_at": "2026-12-11T06:01:17.454Z",
+      "updated_at": "2026-12-11T06:01:15.307Z",
       "item_count": 37,
       "ok": true
     },
     "food": {
-      "updated_at": "2026-12-11T06:01:17.454Z",
+      "updated_at": "2026-12-11T06:01:15.307Z",
       "item_count": 23,
       "ok": true
     },
     "briefing": {
-      "updated_at": "2026-12-11T06:01:17.454Z",
-      "ok": false,
-      "ai_used": false
+      "updated_at": "2026-12-11T06:02:03.234Z",
+      "ok": true,
+      "ai_used": true,
+      "sections": [
+        "weather",
+        "fuel",
+        "market",
+        "ai_news",
+        "micro_tips"
+      ]
     }
   }
 }

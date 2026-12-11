@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "date": "2026-12-10",
-  "generated_at": "2026-12-10T20:31:32.032Z",
-  "date_hr": "Četvrtak, 10. prosinca 2026.",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T06:02:03.234Z",
+  "date_hr": "Petak, 11. prosinca 2026.",
   "weather": {
     "icon": "🌦️",
-    "summary": "2–9°C, pljuskovi · 0.8 mm",
+    "summary": "3–11°C, pljuskovi · 2 mm",
     "alerts": []
   },
   "fuel": {
-    "current_date": "10.12.2026",
+    "current_date": "11.12.2026",
     "eurodiesel": [
       {
         "company": "Adria Oil",
@@ -63,11 +63,11 @@
     "upcoming_premium": null
   },
   "market": {
-    "updated_at": "2026-12-10T20:31:32.032Z",
-    "btc_usd": 47420,
-    "btc_eur": 44058,
-    "btc_change_24h": -4.63,
-    "usd_eur": 0.9191
+    "updated_at": "2026-12-11T06:02:03.234Z",
+    "btc_usd": 46595,
+    "btc_eur": 43242,
+    "btc_change_24h": -4.39,
+    "usd_eur": 0.9254
   },
   "ai_news": [
     {
@@ -76,33 +76,33 @@
       "source": "Tportal"
     },
     {
-      "title": "AWS lets AI agents search SageMaker models alongside company data",
-      "link": "https://thenextweb.com/news/aws-sagemaker-ai-glue-data-catalog-aws-context-agents",
-      "source": "The Next Web"
+      "title": "Claude Duet ukida listu čekanja i stiže u više od 150 zemalja",
+      "link": "https://www.bug.hr/umjetna-inteligencija/claude-duet-ukida-listu-cekanja-i-stize-u-vise-od-150-zemalja-65085",
+      "source": "Bug.hr"
     },
     {
-      "title": "OpenAI and Anthropic put $200M into a fund to build San Francisco homes",
-      "link": "https://thenextweb.com/news/openai-anthropic-san-francisco-housing-catalyst-fund",
-      "source": "The Next Web"
+      "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "source": "The Verge"
     },
     {
-      "title": "Persona’s Rick Song says sites need to know who is behind each AI agent",
-      "link": "https://thenextweb.com/news/rick-song-persona-ai-agents-identity-tnw-podcast",
-      "source": "The Next Web"
+      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+      "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+      "source": "Ars Technica"
     },
     {
-      "title": "Apple objavio što su korisnici najviše preuzimali u 2026.: Društvene mreže više nisu na vrhu",
-      "link": "https://www.tportal.hr/tehno/clanak/apple-objavio-sto-su-korisnici-najvise-preuzimali-u-2026-drustvene-mreze-vise-nisu-na-vrhu-20261210",
-      "source": "Tportal"
+      "title": "ChatGPT will pause accounts for 24 hours when users fixate on violence",
+      "link": "https://thenextweb.com/news/chatgpt-violence-safeguards-24-hour-account-pause-moonshot",
+      "source": "The Next Web"
     }
   ],
   "micro_tips": {
     "vscode": {
-      "tip": "Nađi i selektiraj sljedeće pojavljivanje",
-      "keys": "Ctrl+D"
+      "tip": "Multi-cursor: postavi cursor na više mjesta istovremeno",
+      "keys": "Alt+Click"
     },
-    "sql": "EXPLAIN ANALYZE prikazuje stvarne vs procijenjene redove — ključno za tuning",
-    "oracle": "CONNECT BY LEVEL <= n generira broj redova bez pomoćne tablice",
-    "regex": "[^\\n]* svaki znak osim newline — dohvati cijelu liniju bez dotall flaga"
+    "sql": "Partial index s WHERE klauzulom smanjuje veličinu i ubrzava specifična filtriranja",
+    "oracle": "LISTAGG(col, ',') WITHIN GROUP (ORDER BY col) konkatenira u jedan string",
+    "regex": "(?<ime>\\d{4}) named group — referenciraj s \\k<ime> ili $<ime> u replace"
   }
 }
