@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "date": "2026-12-11",
-  "generated_at": "2026-12-11T21:39:10.674Z",
-  "date_hr": "Petak, 11. prosinca 2026.",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T06:01:59.045Z",
+  "date_hr": "Subota, 12. prosinca 2026.",
   "weather": {
-    "icon": "🌦️",
-    "summary": "3–11°C, pljuskovi · 2.3 mm",
+    "icon": "☁️",
+    "summary": "0–6°C, oblačno",
     "alerts": []
   },
   "fuel": {
-    "current_date": "11.12.2026",
+    "current_date": "12.12.2026",
     "eurodiesel": [
       {
         "company": "Adria Oil",
@@ -63,27 +63,17 @@
     "upcoming_premium": null
   },
   "market": {
-    "updated_at": "2026-12-11T21:39:10.674Z",
-    "btc_usd": 46727,
-    "btc_eur": 43327,
-    "btc_change_24h": -1.48,
-    "usd_eur": 0.9254
+    "updated_at": "2026-12-12T06:01:59.045Z",
+    "btc_usd": 47446,
+    "btc_eur": 43992,
+    "btc_change_24h": 1.88,
+    "usd_eur": 0.9265
   },
   "ai_news": [
     {
       "title": "Apple’s HomeView 27.3 opens its screen to ChatGPT, Claude and Gemini",
       "link": "https://thenextweb.com/news/apple-homeview-27-3-chatgpt-claude-gemini-apps",
       "source": "The Next Web"
-    },
-    {
-      "title": "Claude Duet ukida listu čekanja i stiže u više od 150 zemalja",
-      "link": "https://www.bug.hr/umjetna-inteligencija/claude-duet-ukida-listu-cekanja-i-stize-u-vise-od-150-zemalja-65085",
-      "source": "Bug.hr"
-    },
-    {
-      "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "source": "The Verge"
     },
     {
       "title": "Microsoft issues emergency patch for exploited IIS web server flaw",
@@ -94,15 +84,25 @@
       "title": "Šef Anthropica upozorio tehnološkim moćnicima: &#039;Mislim da ne razumiju prirodu ovih sustava&#039;",
       "link": "https://www.tportal.hr/tehno/clanak/sef-anthropica-upozorio-tehnoloskim-mocnicima-mislim-da-ne-razumiju-prirodu-ovih-sustava-20261211",
       "source": "Tportal"
+    },
+    {
+      "title": "Metin Muse moći će slati poruke na WhatsAppu umjesto korisnika",
+      "link": "https://www.bug.hr/umjetna-inteligencija/metin-muse-moci-ce-slati-poruke-na-whatsappu-umjesto-korisnika-65102",
+      "source": "Bug.hr"
+    },
+    {
+      "title": "OpenAI’s GPT-6.3 Astra arrives with sharper hacking skills and fewer pauses",
+      "link": "https://thenextweb.com/news/openai-gpt-6-3-astra-system-card-chrome-exploits",
+      "source": "The Next Web"
     }
   ],
   "micro_tips": {
     "vscode": {
-      "tip": "Multi-cursor: postavi cursor na više mjesta istovremeno",
-      "keys": "Alt+Click"
+      "tip": "Command Palette: brzi pristup svim komandama",
+      "keys": "Ctrl+Shift+P"
     },
-    "sql": "Partial index s WHERE klauzulom smanjuje veličinu i ubrzava specifična filtriranja",
-    "oracle": "LISTAGG(col, ',') WITHIN GROUP (ORDER BY col) konkatenira u jedan string",
-    "regex": "(?<ime>\\d{4}) named group — referenciraj s \\k<ime> ili $<ime> u replace"
+    "sql": "GROUP BY s ROLLUP za subtotale u jednom prolasku: GROUP BY ROLLUP(god, mj)",
+    "oracle": "TRUNC(datum_kolona) = TRUNC(SYSDATE) koristi B-tree index na datumskoj koloni",
+    "regex": "\\d{4}-\\d{2}-\\d{2} ISO datum pattern; za validaciju zatvori s ^...$"
   }
 }
