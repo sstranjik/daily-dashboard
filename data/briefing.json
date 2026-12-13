@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "date": "2026-12-12",
-  "generated_at": "2026-12-12T20:21:06.559Z",
-  "date_hr": "Subota, 12. prosinca 2026.",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T06:02:09.294Z",
+  "date_hr": "Nedjelja, 13. prosinca 2026.",
   "weather": {
-    "icon": "☁️",
-    "summary": "0–9°C, oblačno",
+    "icon": "🌧️",
+    "summary": "-1–8°C, lagana kiša",
     "alerts": []
   },
   "fuel": {
-    "current_date": "12.12.2026",
+    "current_date": "13.12.2026",
     "eurodiesel": [
       {
         "company": "Adria Oil",
@@ -63,10 +63,10 @@
     "upcoming_premium": null
   },
   "market": {
-    "updated_at": "2026-12-12T20:21:06.559Z",
-    "btc_usd": 47787,
-    "btc_eur": 44321,
-    "btc_change_24h": 2.85,
+    "updated_at": "2026-12-13T06:02:09.294Z",
+    "btc_usd": 48426,
+    "btc_eur": 44914,
+    "btc_change_24h": 2.09,
     "usd_eur": 0.9265
   },
   "ai_news": [
@@ -98,11 +98,11 @@
   ],
   "micro_tips": {
     "vscode": {
-      "tip": "Command Palette: brzi pristup svim komandama",
-      "keys": "Ctrl+Shift+P"
+      "tip": "Rename Symbol svuda u projektu (refactoring)",
+      "keys": "F2"
     },
-    "sql": "GROUP BY s ROLLUP za subtotale u jednom prolasku: GROUP BY ROLLUP(god, mj)",
-    "oracle": "TRUNC(datum_kolona) = TRUNC(SYSDATE) koristi B-tree index na datumskoj koloni",
-    "regex": "\\d{4}-\\d{2}-\\d{2} ISO datum pattern; za validaciju zatvori s ^...$"
+    "sql": "NOT EXISTS brži od NOT IN kad subquery može vratiti NULL vrijednost",
+    "oracle": "DBMS_STATS.GATHER_TABLE_STATS osvježava statistike za točniji execution plan",
+    "regex": "(?i) inline flag za case-insensitive bez mijenjanja ostatka patternahe"
   }
 }
