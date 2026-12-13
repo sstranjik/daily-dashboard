@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-12T21:10:00.685Z",
+  "generated_at": "2026-12-13T06:01:18.490Z",
   "stats": {
-    "muzika.hr": {
+    "Mochvara": {
       "ok": true,
-      "count": 25
+      "count": 14
     },
     "Lisinski": {
       "ok": true,
       "count": 0
     },
-    "Mochvara": {
+    "Gavella": {
       "ok": true,
-      "count": 15
+      "count": 46
     },
     "Tvornica": {
       "ok": true,
       "count": 2
     },
-    "Komedija": {
+    "muzika.hr": {
       "ok": true,
-      "count": 0
-    },
-    "HNK Zagreb": {
-      "ok": true,
-      "count": 109
+      "count": 25
     },
     "ZeKaeM": {
       "ok": true,
       "count": 1
+    },
+    "Komedija": {
+      "ok": true,
+      "count": 0
     },
     "Pogon": {
       "ok": true,
@@ -37,61 +37,16 @@
       "ok": true,
       "count": 0
     },
+    "HNK Zagreb": {
+      "ok": true,
+      "count": 106
+    },
     "Trešnja": {
       "ok": true,
       "count": 0
-    },
-    "Gavella": {
-      "ok": false,
-      "error": "The operation was aborted due to timeout"
     }
   },
   "concerts": [
-    {
-      "id": "39f88a69c1",
-      "title": "SRCE Super sedmica, prvi dan",
-      "venue": "Mochvara",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "concert",
-      "date_iso": "2026-11-27T22:00:00",
-      "date_display": "pet, 27. 11. 2026.",
-      "time": "22:00",
-      "link": "https://mochvara.hr/event-detail/6aeb18ef63694136b1d58ad2/",
-      "source": "Mochvara",
-      "is_new": false,
-      "first_seen": "2026-11-23T06:01:28.078Z"
-    },
-    {
-      "id": "650c3d9038",
-      "title": "Spike And The Gimme Gimmes",
-      "venue": "Grada Vukovara 68",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "concert",
-      "date_iso": "2026-11-28T00:00:00",
-      "date_display": "sub, 28. 11. 2026.",
-      "time": null,
-      "link": "https://www.muzika.hr/event/spike-and-the-gimme-gimmes/",
-      "source": "muzika.hr",
-      "is_new": false,
-      "first_seen": "2026-11-07T06:01:18.891Z"
-    },
-    {
-      "id": "b5bbafe349",
-      "title": "Soul Legacy",
-      "venue": "Soul Legacy Pogon kulture Rijeka",
-      "city": "Croatia",
-      "country": "HR",
-      "category": "concert",
-      "date_iso": "2026-11-28T00:00:00",
-      "date_display": "sub, 28. 11. 2026.",
-      "time": null,
-      "link": "https://www.muzika.hr/event/soul-legacy-2/",
-      "source": "muzika.hr",
-      "is_new": false,
-      "first_seen": "2026-11-07T06:01:18.891Z"
-    },
     {
       "id": "0f02330b61",
       "title": "Razgled kazališta 166 sezona iza kulisa",
@@ -1518,6 +1473,21 @@
       "first_seen": "2026-11-26T00:45:00.371Z"
     },
     {
+      "id": "2e0e7112d8",
+      "title": "KSET50 x ZEZ: The Canyon Observer, Umiru",
+      "venue": "Mochvara",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "concert",
+      "date_iso": "2026-12-17T20:00:00",
+      "date_display": "čet, 17. 12. 2026.",
+      "time": "20:00",
+      "link": "https://mochvara.hr/event-detail/6b0ec100795ced87d381bb89/",
+      "source": "Mochvara",
+      "is_new": true,
+      "first_seen": "2026-12-13T06:01:18.490Z"
+    },
+    {
       "id": "32ad753c89",
       "title": "She Loves Pablo + Lazarvs + From Another Mother",
       "venue": "Vintage Industrial Bar Savska ulica 160",
@@ -2373,6 +2343,36 @@
       "first_seen": "2026-12-09T02:58:27.767Z"
     },
     {
+      "id": "d5906dde96",
+      "title": "Hollywood Undead",
+      "venue": "Undead Tvornica kulture Šubićeva 2",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "concert",
+      "date_iso": "2027-02-02T20:00:00",
+      "date_display": "uto, 02. 02. 2027.",
+      "time": "20:00",
+      "link": "https://www.muzika.hr/event/hollywood-undead-tvornica-kulture-zagreb-2027/",
+      "source": "muzika.hr",
+      "is_new": true,
+      "first_seen": "2026-12-13T06:01:18.490Z"
+    },
+    {
+      "id": "3b90a33124",
+      "title": "Editors",
+      "venue": "Boćarski dom Zrinjevac Prisavlje 2",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "concert",
+      "date_iso": "2027-02-04T00:00:00",
+      "date_display": "čet, 04. 02. 2027.",
+      "time": null,
+      "link": "https://www.muzika.hr/event/editors-3/",
+      "source": "muzika.hr",
+      "is_new": true,
+      "first_seen": "2026-12-13T06:01:18.490Z"
+    },
+    {
       "id": "15eeb2a90e",
       "title": "Richard Strauss Saloma",
       "venue": "HNK Zagreb",
@@ -2989,21 +2989,6 @@
     }
   ],
   "theater": [
-    {
-      "id": "2d3e06abb6",
-      "title": "Kolumne zaboravljene djece",
-      "venue": "Gavella",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "theater",
-      "date_iso": "2026-11-28T00:00:00",
-      "date_display": "sub, 28. 11. 2026.",
-      "time": null,
-      "link": "https://www.gavella.hr/predstave/kolumne-zaboravljene-djece",
-      "source": "Gavella",
-      "is_new": false,
-      "first_seen": "2026-11-04T12:43:37.866Z"
-    },
     {
       "id": "62f5ac0b70",
       "title": "Nina i Milan Ramšak Marković Überkrajina - SNG Maribor Gostovanje P6 u SNG Maribor. Polazak autobusa u 14 sati ispred HNK u Zagrebu",
@@ -4837,5 +4822,5 @@
       "first_seen": "2026-11-27T23:47:42.832Z"
     }
   ],
-  "new_count": 2
+  "new_count": 5
 }
