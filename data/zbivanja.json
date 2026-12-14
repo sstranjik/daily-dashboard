@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T21:01:23.440Z",
+  "generated_at": "2026-12-14T06:01:24.253Z",
   "stats": {
     "muzika.hr": {
       "ok": true,
@@ -13,13 +13,13 @@
       "ok": true,
       "count": 0
     },
-    "Tvornica": {
-      "ok": true,
-      "count": 2
-    },
     "Gavella": {
       "ok": true,
       "count": 46
+    },
+    "Tvornica": {
+      "ok": true,
+      "count": 2
     },
     "ZeKaeM": {
       "ok": true,
@@ -33,65 +33,20 @@
       "ok": true,
       "count": 0
     },
-    "HNK Zagreb": {
-      "ok": true,
-      "count": 106
-    },
-    "Trešnja": {
+    "Pogon": {
       "ok": true,
       "count": 0
     },
-    "Pogon": {
+    "HNK Zagreb": {
+      "ok": true,
+      "count": 105
+    },
+    "Trešnja": {
       "ok": true,
       "count": 0
     }
   },
   "concerts": [
-    {
-      "id": "546ed616d5",
-      "title": "SRCE Super sedmica, drugi dan",
-      "venue": "Mochvara",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "concert",
-      "date_iso": "2026-11-28T22:00:00",
-      "date_display": "sub, 28. 11. 2026.",
-      "time": "22:00",
-      "link": "https://mochvara.hr/event-detail/6aeb190663694136b1d5ad87/",
-      "source": "Mochvara",
-      "is_new": false,
-      "first_seen": "2026-11-24T03:05:14.109Z"
-    },
-    {
-      "id": "0969ac55f0",
-      "title": "Soul Legacy",
-      "venue": "Lora Poljudsko šetalište bb",
-      "city": "Split",
-      "country": "HR",
-      "category": "concert",
-      "date_iso": "2026-11-29T00:00:00",
-      "date_display": "ned, 29. 11. 2026.",
-      "time": null,
-      "link": "https://www.muzika.hr/event/soul-legacy-3/",
-      "source": "muzika.hr",
-      "is_new": false,
-      "first_seen": "2026-11-09T23:37:38.909Z"
-    },
-    {
-      "id": "5eb21db5f5",
-      "title": "KOVACS",
-      "venue": "KOVACS Tvornica kulture Šubićeva 2",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "concert",
-      "date_iso": "2026-11-29T00:00:00",
-      "date_display": "ned, 29. 11. 2026.",
-      "time": null,
-      "link": "https://www.muzika.hr/event/kovacs-2/",
-      "source": "muzika.hr",
-      "is_new": false,
-      "first_seen": "2026-11-14T06:01:17.416Z"
-    },
     {
       "id": "a94d68bd21",
       "title": "73. Močvarin sajam ploča i stripova",
@@ -1398,6 +1353,21 @@
       "first_seen": "2026-08-28T14:01:13.149Z"
     },
     {
+      "id": "ca5007719b",
+      "title": "Dirty Dancing – 80’s party",
+      "venue": "Mochvara",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "concert",
+      "date_iso": "2026-12-18T22:00:00",
+      "date_display": "pet, 18. 12. 2026.",
+      "time": "22:00",
+      "link": "https://mochvara.hr/event-detail/6b1294a1d67fccf808b39974/",
+      "source": "Mochvara",
+      "is_new": true,
+      "first_seen": "2026-12-14T06:01:24.253Z"
+    },
+    {
       "id": "de6838c7e6",
       "title": "KSET50: Mašinko + Žasu",
       "venue": "Vintage Industrial Bar Savska ulica 160",
@@ -2251,6 +2221,21 @@
       "source": "muzika.hr",
       "is_new": false,
       "first_seen": "2026-12-13T06:01:19.713Z"
+    },
+    {
+      "id": "0ac996f188",
+      "title": "Remi u Petom kupeu",
+      "venue": "Petom kupeu Peti Kupe Trnjanska cesta 5",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "concert",
+      "date_iso": "2027-02-04T21:00:00",
+      "date_display": "čet, 04. 02. 2027.",
+      "time": "21:00",
+      "link": "https://www.muzika.hr/event/remi-u-petom-kupeu-2027/",
+      "source": "muzika.hr",
+      "is_new": true,
+      "first_seen": "2026-12-14T06:01:24.253Z"
     },
     {
       "id": "15eeb2a90e",
@@ -4612,21 +4597,6 @@
   ],
   "abroad": [
     {
-      "id": "c137cc1e98",
-      "title": "Kriva Istina + Jesus, Rashiid!?",
-      "venue": "Jesus",
-      "city": "Rashiid",
-      "country": "EU",
-      "category": "concert",
-      "date_iso": "2026-11-28T21:30:00",
-      "date_display": "sub, 28. 11. 2026.",
-      "time": "21:30",
-      "link": "https://www.muzika.hr/event/kriva-istina-jesus-rashiid-sarajevo/",
-      "source": "muzika.hr",
-      "is_new": false,
-      "first_seen": "2026-11-19T09:01:32.137Z"
-    },
-    {
       "id": "622cba6120",
       "title": "Žarište Open Air: KOIKOI, pocket palma, TereT, Ika",
       "venue": "TereT",
@@ -4657,5 +4627,5 @@
       "first_seen": "2026-11-27T23:47:42.832Z"
     }
   ],
-  "new_count": 2
+  "new_count": 4
 }
