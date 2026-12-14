@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-14T14:01:28.793Z",
+  "generated_at": "2026-12-14T15:01:29.452Z",
   "stats": {
     "muzika.hr": {
       "ok": true,
       "count": 25
     },
-    "Mochvara": {
-      "ok": true,
-      "count": 14
-    },
     "Lisinski": {
       "ok": true,
       "count": 0
+    },
+    "Tvornica": {
+      "ok": true,
+      "count": 2
     },
     "Gavella": {
       "ok": true,
       "count": 46
     },
-    "Tvornica": {
+    "Mochvara": {
       "ok": true,
-      "count": 2
+      "count": 14
     },
     "ZeKaeM": {
       "ok": true,
@@ -29,11 +29,11 @@
       "ok": true,
       "count": 0
     },
-    "Pogon": {
+    "Kerempuh": {
       "ok": true,
       "count": 0
     },
-    "Kerempuh": {
+    "Pogon": {
       "ok": true,
       "count": 0
     },
@@ -43,7 +43,7 @@
     },
     "HNK Zagreb": {
       "ok": true,
-      "count": 105
+      "count": 107
     }
   },
   "concerts": [
@@ -4578,6 +4578,36 @@
       "source": "HNK Zagreb",
       "is_new": false,
       "first_seen": "2026-12-11T15:01:26.182Z"
+    },
+    {
+      "id": "e4260dee69",
+      "title": "Tena Štivičić Raseljene",
+      "venue": "HNK Zagreb",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "theater",
+      "date_iso": "2027-05-13T19:30:00",
+      "date_display": "čet, 13. 05. 2027.",
+      "time": "19:30",
+      "link": "https://hnk.hr/hr/drama/predstave/raseljene/#13.05.19.30",
+      "source": "HNK Zagreb",
+      "is_new": true,
+      "first_seen": "2026-12-14T15:01:29.452Z"
+    },
+    {
+      "id": "476402858c",
+      "title": "Tena Štivičić Raseljene",
+      "venue": "HNK Zagreb",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "theater",
+      "date_iso": "2027-05-15T18:00:00",
+      "date_display": "sub, 15. 05. 2027.",
+      "time": "18:00",
+      "link": "https://hnk.hr/hr/drama/predstave/raseljene/#15.05.18.00",
+      "source": "HNK Zagreb",
+      "is_new": true,
+      "first_seen": "2026-12-14T15:01:29.452Z"
     }
   ],
   "abroad": [
@@ -4612,5 +4642,5 @@
       "first_seen": "2026-11-27T23:47:42.832Z"
     }
   ],
-  "new_count": 2
+  "new_count": 4
 }
