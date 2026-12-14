@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T21:55:17.002Z",
+  "generated_at": "2026-12-14T23:43:38.488Z",
   "stats": {
     "muzika.hr": {
       "ok": true,
@@ -13,29 +13,29 @@
       "ok": true,
       "count": 14
     },
-    "Tvornica": {
-      "ok": true,
-      "count": 2
-    },
     "Gavella": {
       "ok": true,
       "count": 46
     },
-    "ZeKaeM": {
+    "Tvornica": {
       "ok": true,
-      "count": 1
+      "count": 2
     },
     "Komedija": {
       "ok": true,
       "count": 0
     },
-    "Kerempuh": {
+    "ZeKaeM": {
       "ok": true,
-      "count": 0
+      "count": 1
     },
     "HNK Zagreb": {
       "ok": true,
       "count": 107
+    },
+    "Kerempuh": {
+      "ok": true,
+      "count": 0
     },
     "Trešnja": {
       "ok": true,
@@ -1471,6 +1471,36 @@
       "source": "muzika.hr",
       "is_new": false,
       "first_seen": "2026-11-27T23:47:42.832Z"
+    },
+    {
+      "id": "36a56a1774",
+      "title": "Balkan rock",
+      "venue": "Mochvara",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "concert",
+      "date_iso": "2026-12-19T22:00:00",
+      "date_display": "sub, 19. 12. 2026.",
+      "time": "22:00",
+      "link": "https://mochvara.hr/event-detail/6afb100f322483ef6520289c/",
+      "source": "Mochvara",
+      "is_new": true,
+      "first_seen": "2026-12-14T23:43:38.488Z"
+    },
+    {
+      "id": "08c7f30106",
+      "title": "Istanbulska psihodelija: Lalalar",
+      "venue": "Mochvara",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "concert",
+      "date_iso": "2026-12-20T20:00:00",
+      "date_display": "ned, 20. 12. 2026.",
+      "time": "20:00",
+      "link": "https://mochvara.hr/event-detail/6ab13169da412c9e09905dd6/",
+      "source": "Mochvara",
+      "is_new": true,
+      "first_seen": "2026-12-14T23:43:38.488Z"
     },
     {
       "id": "77d0d4c6f4",
@@ -4597,5 +4627,5 @@
       "first_seen": "2026-11-27T23:47:42.832Z"
     }
   ],
-  "new_count": 2
+  "new_count": 4
 }
