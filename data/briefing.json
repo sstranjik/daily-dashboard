@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "date": "2026-12-13",
-  "generated_at": "2026-12-13T19:41:04.909Z",
-  "date_hr": "Nedjelja, 13. prosinca 2026.",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T06:02:39.468Z",
+  "date_hr": "Ponedjeljak, 14. prosinca 2026.",
   "weather": {
     "icon": "🌧️",
-    "summary": "-1–7°C, lagana kiša",
+    "summary": "4–10°C, lagana kiša · 1.4 mm",
     "alerts": []
   },
   "fuel": {
-    "current_date": "13.12.2026",
+    "current_date": "14.12.2026",
     "eurodiesel": [
       {
         "company": "Adria Oil",
@@ -63,17 +63,27 @@
     "upcoming_premium": null
   },
   "market": {
-    "updated_at": "2026-12-13T19:41:04.909Z",
-    "btc_usd": 47957,
-    "btc_eur": 44456,
-    "btc_change_24h": 0.5,
-    "usd_eur": 0.9265
+    "updated_at": "2026-12-14T06:02:39.468Z",
+    "btc_usd": 47466,
+    "btc_eur": 44026,
+    "btc_change_24h": -2.01,
+    "usd_eur": 0.9269
   },
   "ai_news": [
     {
       "title": "Claude users’ biggest request is AI safety",
       "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
       "source": "TechCrunch AI"
+    },
+    {
+      "title": "Muse - Metin osobni AI agent već je neko vrijeme dostupan i u Hrvatskoj",
+      "link": "https://www.bug.hr/appdana/muse-metin-osobni-ai-agent-vec-je-neko-vrijeme-dostupan-i-u-hrvatskoj-65142",
+      "source": "Bug.hr"
+    },
+    {
+      "title": "Nvidia, Microsoft i OpenAI pokreću konzorcij za interoperabilnost AI agenata",
+      "link": "https://mreza.bug.hr/umjetna-inteligencija/nvidia-microsoft-i-openai-pokrecu-konzorcij-za-interoperabilnost-ai-agenata-65007",
+      "source": "Bug.hr"
     },
     {
       "title": "Daniela Amodei says fear AI will kill us all is not common at Anthropic",
@@ -84,20 +94,15 @@
       "title": "Microsoft’s Suleyman answers Amodei’s Huang jab with a call for humility",
       "link": "https://thenextweb.com/news/suleyman-amodei-humility-huang-zuckerberg-60-minutes",
       "source": "The Next Web"
-    },
-    {
-      "title": "Xiaomi warns phone prices will keep rising as flagships pass $1,500",
-      "link": "https://thenextweb.com/news/phone-launches-gemini-glasses-huawei-pura-x-max-xiaomi-18",
-      "source": "The Next Web"
     }
   ],
   "micro_tips": {
     "vscode": {
-      "tip": "Rename Symbol svuda u projektu (refactoring)",
-      "keys": "F2"
+      "tip": "Quick Fix i Code Actions na trenutnoj poziciji",
+      "keys": "Ctrl+."
     },
-    "sql": "NOT EXISTS brži od NOT IN kad subquery može vratiti NULL vrijednost",
-    "oracle": "DBMS_STATS.GATHER_TABLE_STATS osvježava statistike za točniji execution plan",
-    "regex": "(?i) inline flag za case-insensitive bez mijenjanja ostatka patternahe"
+    "sql": "Parametrizirani upiti = plan cache reuse + SQL injection zaštita istovremeno",
+    "oracle": "NVL2(expr, kad_nije_null, kad_je_null) kompaktnija od dvostrukog NVL-a",
+    "regex": "\\s+ pokriva space, tab i newline; \\S je negacija (svaki ne-whitespace)"
   }
 }
