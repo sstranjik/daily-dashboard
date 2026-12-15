@@ -1,27 +1,7 @@
 {
-  "generated_at": "2026-12-15T13:01:31.818Z",
+  "generated_at": "2026-12-15T14:01:30.823Z",
   "stats": {
-    "muzika.hr": {
-      "ok": true,
-      "count": 25
-    },
     "Lisinski": {
-      "ok": true,
-      "count": 0
-    },
-    "Tvornica": {
-      "ok": true,
-      "count": 2
-    },
-    "Gavella": {
-      "ok": true,
-      "count": 46
-    },
-    "ZeKaeM": {
-      "ok": true,
-      "count": 1
-    },
-    "Komedija": {
       "ok": true,
       "count": 0
     },
@@ -29,17 +9,37 @@
       "ok": true,
       "count": 14
     },
-    "Pogon": {
+    "Gavella": {
+      "ok": true,
+      "count": 46
+    },
+    "Tvornica": {
+      "ok": true,
+      "count": 2
+    },
+    "muzika.hr": {
+      "ok": true,
+      "count": 25
+    },
+    "Komedija": {
       "ok": true,
       "count": 0
+    },
+    "ZeKaeM": {
+      "ok": true,
+      "count": 1
+    },
+    "HNK Zagreb": {
+      "ok": true,
+      "count": 116
     },
     "Kerempuh": {
       "ok": true,
       "count": 0
     },
-    "HNK Zagreb": {
+    "Pogon": {
       "ok": true,
-      "count": 116
+      "count": 0
     },
     "Trešnja": {
       "ok": true,
@@ -1844,7 +1844,7 @@
       "time": "20:00",
       "link": "https://www.muzika.hr/event/malady-lane-tight-grips/",
       "source": "muzika.hr",
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-15T13:01:31.818Z"
     },
     {
@@ -1934,7 +1934,7 @@
       "time": "20:00",
       "link": "https://www.muzika.hr/event/umor-volumehead/",
       "source": "muzika.hr",
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-15T13:01:31.818Z"
     },
     {
@@ -4822,5 +4822,5 @@
       "first_seen": "2026-11-27T23:47:42.832Z"
     }
   ],
-  "new_count": 4
+  "new_count": 2
 }
