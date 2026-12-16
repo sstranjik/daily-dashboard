@@ -1,49 +1,49 @@
 {
-  "generated_at": "2026-12-15T21:01:24.790Z",
+  "generated_at": "2026-12-16T00:52:47.351Z",
   "stats": {
-    "muzika.hr": {
-      "ok": true,
-      "count": 25
-    },
     "Mochvara": {
-      "ok": true,
-      "count": 14
-    },
-    "Lisinski": {
-      "ok": true,
-      "count": 0
-    },
-    "Gavella": {
-      "ok": true,
-      "count": 46
-    },
-    "Tvornica": {
-      "ok": true,
-      "count": 2
-    },
-    "Komedija": {
       "ok": true,
       "count": 0
     },
     "ZeKaeM": {
       "ok": true,
-      "count": 1
+      "count": 0
     },
     "Kerempuh": {
       "ok": true,
       "count": 0
     },
+    "Lisinski": {
+      "ok": true,
+      "count": 0
+    },
+    "Tvornica": {
+      "ok": true,
+      "count": 2
+    },
+    "Gavella": {
+      "ok": true,
+      "count": 46
+    },
+    "Komedija": {
+      "ok": true,
+      "count": 0
+    },
+    "muzika.hr": {
+      "ok": true,
+      "count": 25
+    },
     "HNK Zagreb": {
       "ok": true,
-      "count": 116
+      "count": 114
     },
     "Pogon": {
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "error": "fetch failed"
     },
     "Trešnja": {
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "error": "fetch failed"
     }
   },
   "concerts": [
@@ -2944,21 +2944,6 @@
     }
   ],
   "theater": [
-    {
-      "id": "fcd4f75be1",
-      "title": "Carmina Burana",
-      "venue": "Gavella",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "theater",
-      "date_iso": "2026-12-01T00:00:00",
-      "date_display": "uto, 01. 12. 2026.",
-      "time": null,
-      "link": "https://www.gavella.hr/predstave/aktualne-predstave/carmina-burana",
-      "source": "Gavella",
-      "is_new": false,
-      "first_seen": "2026-10-20T10:31:32.662Z"
-    },
     {
       "id": "6e95943a6b",
       "title": "Carmina Burana",

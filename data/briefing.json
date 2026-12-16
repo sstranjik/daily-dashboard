@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "date": "2026-12-15",
-  "generated_at": "2026-12-15T06:02:06.446Z",
-  "date_hr": "Utorak, 15. prosinca 2026.",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T00:54:04.750Z",
+  "date_hr": "Srijeda, 16. prosinca 2026.",
   "weather": {
-    "icon": "☁️",
-    "summary": "2–6°C, oblačno",
+    "icon": "🌫️",
+    "summary": "0–8°C, magla",
     "alerts": []
   },
   "fuel": {
@@ -63,46 +63,46 @@
     "upcoming_premium": null
   },
   "market": {
-    "updated_at": "2026-12-15T06:02:06.446Z",
-    "btc_usd": 44388,
-    "btc_eur": 41339,
-    "btc_change_24h": -6.62,
-    "usd_eur": 0.9299
+    "updated_at": "2026-12-16T00:54:04.750Z",
+    "btc_usd": 44390,
+    "btc_eur": 41252,
+    "btc_change_24h": -2.74,
+    "usd_eur": 0.9297
   },
   "ai_news": [
     {
-      "title": "Over 280 cryptographers ask Anthropic and OpenAI to lift AI research limits",
-      "link": "https://thenextweb.com/news/cryptographers-anthropic-openai-open-letter-research-limits",
-      "source": "The Next Web"
-    },
-    {
-      "title": "Gemini AI is getting a Muse-like agentic makeover",
-      "link": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+      "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
       "source": "The Verge"
     },
     {
-      "title": "OpenAI’s Skydive lets ChatGPT run your Mac by voice at human speed",
-      "link": "https://thenextweb.com/news/openai-skydive-chatgpt-mac-computer-use-voice",
+      "title": "Google’s answer to Meta Muse and OpenAI Dots is here – and it’s free",
+      "link": "https://www.zdnet.com/innovation/how-to-use-google-gemini-free-ai-agent-muse-dots-rival/",
+      "source": "ZDNet"
+    },
+    {
+      "title": "Ruska tvrtka koristila AI za podmuklo novačenje stranaca u rat u Ukrajini",
+      "link": "https://www.tportal.hr/tehno/clanak/ruska-tvrtka-koristila-ai-za-podmuklo-novacenje-stranaca-u-rat-u-ukrajini-20261215",
+      "source": "Tportal"
+    },
+    {
+      "title": "AI testing lab Irregular more than triples its valuation to $1.5bn",
+      "link": "https://thenextweb.com/news/irregular-ai-testing-lab-200m-series-b-1-5bn-valuation",
       "source": "The Next Web"
     },
     {
-      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-      "source": "The Verge"
-    },
-    {
-      "title": "Anthropic’s new Auto router picks the Claude model for each work chat",
-      "link": "https://thenextweb.com/news/anthropic-auto-model-router-claude-enterprise",
-      "source": "The Next Web"
+      "title": "Claude sada može izrađivati personalizirane widgete za iPhone i Android",
+      "link": "https://www.bug.hr/umjetna-inteligencija/claude-sada-moze-izradjivati-personalizirane-widgete-za-iphone-i-android-65188",
+      "source": "Bug.hr"
     }
   ],
   "micro_tips": {
     "vscode": {
-      "tip": "Toggle integrirani terminal",
-      "keys": "Ctrl+`"
+      "tip": "Selektiraj sva pojavljivanja trenutne riječi",
+      "keys": "Ctrl+Shift+L"
     },
-    "sql": "Batch INSERT umjesto jednog-po-jednog: INSERT INTO t VALUES (...),(...),...",
-    "oracle": "FETCH FIRST n ROWS ONLY umjesto ROWNUM — kompatibilno s ORDER BY i čitljivije",
-    "regex": "^(?!.*pattern) negative lookahead: \"ova linija ne smije sadržavati X\""
+    "sql": "EXISTS umjesto IN za subqueries — brže jer stane na prvom podudaranju: WHERE EXISTS (SELECT 1 FROM ...)",
+    "oracle": "/*+ INDEX(t ime_indexa) */ forsira specifičan index kad optimizer bira full scan",
+    "regex": "\\b granica riječi: \\bword\\b podudara cijelu riječ, ne \"password\" ili \"swordfish\""
   }
 }
