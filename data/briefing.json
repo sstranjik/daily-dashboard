@@ -1,18 +1,26 @@
 {
   "version": 2,
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T00:54:04.750Z",
+  "generated_at": "2026-12-16T06:02:23.267Z",
   "date_hr": "Srijeda, 16. prosinca 2026.",
   "weather": {
     "icon": "🌫️",
-    "summary": "0–8°C, magla",
+    "summary": "0–7°C, magla",
     "alerts": []
   },
   "fuel": {
-    "current_date": "15.12.2026",
+    "current_date": "16.12.2026",
     "eurodiesel": [
       {
+        "company": "Adria Oil",
+        "price": 1.7
+      },
+      {
         "company": "Coral Croatia",
+        "price": 1.7
+      },
+      {
+        "company": "INA",
         "price": 1.7
       },
       {
@@ -26,14 +34,6 @@
       {
         "company": "Tifon",
         "price": 1.7
-      },
-      {
-        "company": "Adria Oil",
-        "price": 1.76
-      },
-      {
-        "company": "INA",
-        "price": 1.76
       }
     ],
     "premium_eurodiesel": [
@@ -42,16 +42,16 @@
         "price": 1.86
       },
       {
-        "company": "Tifon",
-        "price": 1.92
+        "company": "INA",
+        "price": 1.95
       },
       {
         "company": "Petrol",
         "price": 1.95
       },
       {
-        "company": "INA",
-        "price": 1.98
+        "company": "Tifon",
+        "price": 1.95
       },
       {
         "company": "Coral Croatia",
@@ -63,10 +63,10 @@
     "upcoming_premium": null
   },
   "market": {
-    "updated_at": "2026-12-16T00:54:04.750Z",
-    "btc_usd": 44390,
-    "btc_eur": 41252,
-    "btc_change_24h": -2.74,
+    "updated_at": "2026-12-16T06:02:23.267Z",
+    "btc_usd": 44700,
+    "btc_eur": 41623,
+    "btc_change_24h": 0.81,
     "usd_eur": 0.9297
   },
   "ai_news": [
