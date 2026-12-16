@@ -1,31 +1,15 @@
 {
-  "generated_at": "2026-12-16T09:01:32.199Z",
+  "generated_at": "2026-12-16T10:01:33.119Z",
   "stats": {
     "muzika.hr": {
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true,
+      "count": 25
     },
     "Mochvara": {
       "ok": true,
-      "count": 0
-    },
-    "Pogon": {
-      "ok": true,
-      "count": 0
-    },
-    "ZeKaeM": {
-      "ok": true,
-      "count": 0
-    },
-    "Kerempuh": {
-      "ok": true,
-      "count": 0
+      "count": 14
     },
     "Lisinski": {
-      "ok": true,
-      "count": 0
-    },
-    "Trešnja": {
       "ok": true,
       "count": 0
     },
@@ -37,13 +21,29 @@
       "ok": true,
       "count": 46
     },
+    "ZeKaeM": {
+      "ok": true,
+      "count": 1
+    },
     "Komedija": {
+      "ok": true,
+      "count": 0
+    },
+    "Pogon": {
+      "ok": true,
+      "count": 0
+    },
+    "Kerempuh": {
       "ok": true,
       "count": 0
     },
     "HNK Zagreb": {
       "ok": true,
-      "count": 115
+      "count": 116
+    },
+    "Trešnja": {
+      "ok": true,
+      "count": 0
     }
   },
   "concerts": [
@@ -2159,7 +2159,7 @@
       "time": "18:00",
       "link": "https://hnk.hr/hr/opera/predstave/koncert-mire-vlahovi%C4%87/#24.01.18.00",
       "source": "HNK Zagreb",
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-16T09:01:32.199Z"
     },
     {
@@ -2446,6 +2446,21 @@
       "source": "HNK Zagreb",
       "is_new": false,
       "first_seen": "2026-11-19T11:01:27.427Z"
+    },
+    {
+      "id": "c4ce3cf0e5",
+      "title": "Cjelovečernji koncert povodom 130 obljetnice HKPD-a Bosiljak Evo mene, srce moje",
+      "venue": "HNK Zagreb",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "concert",
+      "date_iso": "2027-02-14T18:00:00",
+      "date_display": "ned, 14. 02. 2027.",
+      "time": "18:00",
+      "link": "https://hnk.hr/hr/koncert/predstave/evo-mene-srce-moje/#14.02.18.00",
+      "source": "HNK Zagreb",
+      "is_new": true,
+      "first_seen": "2026-12-16T10:01:33.119Z"
     },
     {
       "id": "ea71c76cf5",
