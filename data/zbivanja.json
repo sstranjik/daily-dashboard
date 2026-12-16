@@ -1,31 +1,11 @@
 {
-  "generated_at": "2026-12-16T08:01:30.401Z",
+  "generated_at": "2026-12-16T09:01:32.199Z",
   "stats": {
-    "Mochvara": {
-      "ok": true,
-      "count": 14
-    },
-    "Lisinski": {
-      "ok": true,
-      "count": 0
-    },
-    "Gavella": {
-      "ok": true,
-      "count": 46
-    },
-    "Tvornica": {
-      "ok": true,
-      "count": 2
-    },
     "muzika.hr": {
-      "ok": true,
-      "count": 25
+      "ok": false,
+      "error": "fetch failed"
     },
-    "ZeKaeM": {
-      "ok": true,
-      "count": 1
-    },
-    "Komedija": {
+    "Mochvara": {
       "ok": true,
       "count": 0
     },
@@ -33,17 +13,37 @@
       "ok": true,
       "count": 0
     },
+    "ZeKaeM": {
+      "ok": true,
+      "count": 0
+    },
     "Kerempuh": {
+      "ok": true,
+      "count": 0
+    },
+    "Lisinski": {
+      "ok": true,
+      "count": 0
+    },
+    "Trešnja": {
+      "ok": true,
+      "count": 0
+    },
+    "Tvornica": {
+      "ok": true,
+      "count": 2
+    },
+    "Gavella": {
+      "ok": true,
+      "count": 46
+    },
+    "Komedija": {
       "ok": true,
       "count": 0
     },
     "HNK Zagreb": {
       "ok": true,
-      "count": 114
-    },
-    "Trešnja": {
-      "ok": true,
-      "count": 0
+      "count": 115
     }
   },
   "concerts": [
@@ -2146,6 +2146,21 @@
       "source": "muzika.hr",
       "is_new": false,
       "first_seen": "2026-12-04T22:50:05.184Z"
+    },
+    {
+      "id": "9e3fffc735",
+      "title": "Ciklus doajena Opere HNK-a u Zagrebu Koncert Mire Vlahović",
+      "venue": "HNK Zagreb",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "concert",
+      "date_iso": "2027-01-24T18:00:00",
+      "date_display": "ned, 24. 01. 2027.",
+      "time": "18:00",
+      "link": "https://hnk.hr/hr/opera/predstave/koncert-mire-vlahovi%C4%87/#24.01.18.00",
+      "source": "HNK Zagreb",
+      "is_new": true,
+      "first_seen": "2026-12-16T09:01:32.199Z"
     },
     {
       "id": "da94b26f70",
@@ -4777,5 +4792,5 @@
       "first_seen": "2026-11-27T23:47:42.832Z"
     }
   ],
-  "new_count": 2
+  "new_count": 3
 }
