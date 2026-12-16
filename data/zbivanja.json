@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T11:01:36.835Z",
+  "generated_at": "2026-12-16T12:01:31.749Z",
   "stats": {
     "muzika.hr": {
       "ok": true,
@@ -9,10 +9,6 @@
       "ok": true,
       "count": 14
     },
-    "Tvornica": {
-      "ok": true,
-      "count": 2
-    },
     "Lisinski": {
       "ok": true,
       "count": 0
@@ -20,6 +16,10 @@
     "Gavella": {
       "ok": true,
       "count": 46
+    },
+    "Tvornica": {
+      "ok": true,
+      "count": 2
     },
     "ZeKaeM": {
       "ok": true,
@@ -29,19 +29,19 @@
       "ok": true,
       "count": 0
     },
-    "Pogon": {
+    "Kerempuh": {
       "ok": true,
       "count": 0
     },
     "HNK Zagreb": {
       "ok": true,
-      "count": 116
+      "count": 117
     },
-    "Kerempuh": {
+    "Trešnja": {
       "ok": true,
       "count": 0
     },
-    "Trešnja": {
+    "Pogon": {
       "ok": true,
       "count": 0
     }
@@ -1861,6 +1861,21 @@
       "source": "HNK Zagreb",
       "is_new": false,
       "first_seen": "2026-12-15T11:01:34.427Z"
+    },
+    {
+      "id": "bde89b5af9",
+      "title": "Glazbeni centar Dunja Vejzović Recital Tomislava Jukića: Ljubav i more – glazbeno putovanje od sjevera prema jugu",
+      "venue": "HNK Zagreb",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "concert",
+      "date_iso": "2027-01-10T18:00:00",
+      "date_display": "ned, 10. 01. 2027.",
+      "time": "18:00",
+      "link": "https://hnk.hr/hr/opera/predstave/tomislav-juki%C4%87-recital-ljubav-i-more-glazbeno-putovanje-od-sjevera-prema-jugu/#10.01.18.00",
+      "source": "HNK Zagreb",
+      "is_new": true,
+      "first_seen": "2026-12-16T12:01:31.749Z"
     },
     {
       "id": "2807e99fd2",
@@ -4807,5 +4822,5 @@
       "first_seen": "2026-11-27T23:47:42.832Z"
     }
   ],
-  "new_count": 2
+  "new_count": 3
 }
