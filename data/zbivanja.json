@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-17T09:01:28.130Z",
+  "generated_at": "2026-12-17T10:01:26.857Z",
   "stats": {
-    "muzika.hr": {
+    "Lisinski": {
       "ok": true,
-      "count": 25
+      "count": 0
     },
     "Mochvara": {
       "ok": true,
@@ -13,21 +13,21 @@
       "ok": true,
       "count": 53
     },
-    "Lisinski": {
-      "ok": true,
-      "count": 0
-    },
     "Tvornica": {
       "ok": true,
       "count": 2
     },
-    "ZeKaeM": {
+    "muzika.hr": {
       "ok": true,
-      "count": 1
+      "count": 25
     },
     "Komedija": {
       "ok": true,
       "count": 0
+    },
+    "ZeKaeM": {
+      "ok": true,
+      "count": 1
     },
     "HNK Zagreb": {
       "ok": true,
@@ -37,11 +37,11 @@
       "ok": true,
       "count": 0
     },
-    "Pogon": {
+    "Trešnja": {
       "ok": true,
       "count": 0
     },
-    "Trešnja": {
+    "Pogon": {
       "ok": true,
       "count": 0
     }
@@ -1921,6 +1921,21 @@
       "source": "muzika.hr",
       "is_new": false,
       "first_seen": "2026-12-09T10:01:21.375Z"
+    },
+    {
+      "id": "e6398a81e8",
+      "title": "Pearl Jam Tribute by Jeremy's Alive",
+      "venue": "Vintage Industrial Bar Savska ulica 160",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "concert",
+      "date_iso": "2027-01-15T00:00:00",
+      "date_display": "pet, 15. 01. 2027.",
+      "time": null,
+      "link": "https://www.muzika.hr/event/pearl-jam-tribute-by-jeremys-alive-zagreb-2027/",
+      "source": "muzika.hr",
+      "is_new": true,
+      "first_seen": "2026-12-17T10:01:26.857Z"
     },
     {
       "id": "cedd97a24e",
@@ -4882,5 +4897,5 @@
       "first_seen": "2026-11-27T23:47:42.832Z"
     }
   ],
-  "new_count": 2
+  "new_count": 3
 }
