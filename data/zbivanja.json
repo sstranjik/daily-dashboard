@@ -1,39 +1,15 @@
 {
-  "generated_at": "2026-12-18T12:01:42.535Z",
+  "generated_at": "2026-12-18T13:01:34.583Z",
   "stats": {
-    "Mochvara": {
-      "ok": true,
-      "count": 0
-    },
-    "Pogon": {
-      "ok": true,
-      "count": 0
-    },
     "muzika.hr": {
       "ok": true,
       "count": 25
     },
-    "ZeKaeM": {
+    "Mochvara": {
       "ok": true,
-      "count": 0
+      "count": 14
     },
     "Lisinski": {
-      "ok": true,
-      "count": 0
-    },
-    "Trešnja": {
-      "ok": true,
-      "count": 0
-    },
-    "Kerempuh": {
-      "ok": true,
-      "count": 0
-    },
-    "Gavella": {
-      "ok": true,
-      "count": 52
-    },
-    "Komedija": {
       "ok": true,
       "count": 0
     },
@@ -41,9 +17,33 @@
       "ok": true,
       "count": 2
     },
+    "Gavella": {
+      "ok": true,
+      "count": 52
+    },
+    "ZeKaeM": {
+      "ok": true,
+      "count": 1
+    },
+    "Komedija": {
+      "ok": true,
+      "count": 0
+    },
+    "Kerempuh": {
+      "ok": true,
+      "count": 0
+    },
     "HNK Zagreb": {
       "ok": true,
-      "count": 117
+      "count": 118
+    },
+    "Pogon": {
+      "ok": false,
+      "error": "The operation was aborted due to timeout"
+    },
+    "Trešnja": {
+      "ok": false,
+      "error": "The operation was aborted due to timeout"
     }
   },
   "concerts": [
@@ -4745,6 +4745,21 @@
       "first_seen": "2026-12-11T14:01:27.366Z"
     },
     {
+      "id": "f83a4e6306",
+      "title": "Miroslav Krleža Gospoda Glembajevi",
+      "venue": "HNK Zagreb",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "theater",
+      "date_iso": "2027-03-18T11:00:00",
+      "date_display": "čet, 18. 03. 2027.",
+      "time": "11:00",
+      "link": "https://hnk.hr/hr/drama/predstave/gospoda-glembajevi/#18.03.11.00",
+      "source": "HNK Zagreb",
+      "is_new": true,
+      "first_seen": "2026-12-18T13:01:34.583Z"
+    },
+    {
       "id": "4746127593",
       "title": "Miroslav Krleža Gospoda Glembajevi",
       "venue": "HNK Zagreb",
@@ -4867,5 +4882,5 @@
       "first_seen": "2026-12-18T06:01:29.995Z"
     }
   ],
-  "new_count": 3
+  "new_count": 4
 }
