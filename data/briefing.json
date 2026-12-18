@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "date": "2026-12-17",
-  "generated_at": "2026-12-17T11:25:29.053Z",
-  "date_hr": "Četvrtak, 17. prosinca 2026.",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T06:02:21.720Z",
+  "date_hr": "Petak, 18. prosinca 2026.",
   "weather": {
     "icon": "☁️",
-    "summary": "2–13°C, oblačno",
+    "summary": "9–14°C, oblačno",
     "alerts": []
   },
   "fuel": {
-    "current_date": "17.12.2026",
+    "current_date": "18.12.2026",
     "eurodiesel": [
       {
         "company": "Adria Oil",
@@ -63,46 +63,46 @@
     "upcoming_premium": null
   },
   "market": {
-    "updated_at": "2026-12-17T11:25:29.053Z",
-    "btc_usd": 45739,
-    "btc_eur": 42733,
-    "btc_change_24h": 4.25,
-    "usd_eur": 0.9353
+    "updated_at": "2026-12-18T06:02:21.720Z",
+    "btc_usd": 44770,
+    "btc_eur": 41701,
+    "btc_change_24h": -0.43,
+    "usd_eur": 0.9334
   },
   "ai_news": [
     {
-      "title": "Google limits its Gemini Titanium hacking model to vetted defenders",
-      "link": "https://thenextweb.com/news/google-gemini-titanium-cyber-model-fairwind-beacon",
+      "title": "Razotkrivena velika ruska prijevara: Ovako su uz pomoć ChatGPT-ja vrbovali strance za rat u Ukrajini",
+      "link": "https://www.tportal.hr/tehno/clanak/otkrivena-velika-ruska-prijevara-ovako-su-uz-pomoc-chatgpt-ja-vrbovali-strance-za-rat-u-ukrajini-20261217",
+      "source": "Tportal"
+    },
+    {
+      "title": "Anthropic lets Claude-based apps offer customers zero data retention",
+      "link": "https://thenextweb.com/news/anthropic-zero-data-retention-efs-customers-products",
       "source": "The Next Web"
     },
     {
-      "title": "Bot traffic grew 94% in 2026, says Cloudflare – but the internet isn’t dead yet",
-      "link": "https://www.zdnet.com/innovation/cloudflare-2026-report-bot-traffic-agents-chatgpt-claude/",
-      "source": "ZDNet"
-    },
-    {
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "source": "TechCrunch AI"
-    },
-    {
-      "title": "Anthropic launches Sign in with Claude, but it won’t share your plan",
-      "link": "https://thenextweb.com/news/anthropic-sign-in-with-claude-beta-plugins-apps",
+      "title": "Anthropic offers $100M to test hundreds of biology ideas found by Claude",
+      "link": "https://thenextweb.com/news/anthropic-claude-conjectures-biology-100m-grants",
       "source": "The Next Web"
     },
     {
-      "title": "OpenAI says big websites now block its ChatGPT agents half as often",
-      "link": "https://thenextweb.com/news/openai-chatgpt-agents-website-bot-blocking-halved",
+      "title": "FERC approves the gas pipeline for Oracle’s $165B New Mexico data centre",
+      "link": "https://thenextweb.com/news/ferc-approves-green-chile-pipeline-oracle-openai-project-jupiter",
+      "source": "The Next Web"
+    },
+    {
+      "title": "Newsweek files class action against OpenAI over training",
+      "link": "https://thenextweb.com/news/newsweek-openai-class-action-ai-training",
       "source": "The Next Web"
     }
   ],
   "micro_tips": {
     "vscode": {
-      "tip": "Pomakni liniju gore ili dolje bez cut/paste",
-      "keys": "Alt+↑ / Alt+↓"
+      "tip": "Format Document (auto-format cijelog fajla)",
+      "keys": "Shift+Alt+F"
     },
-    "sql": "Nikad SELECT * u produkciji — navedi kolone, manji I/O i bolji cache plan",
-    "oracle": "/*+ PARALLEL(t 4) */ paralelno izvršavanje querija na N thread-ova",
-    "regex": "(?:group) non-capturing group: grupiraj bez pamćenja za veće performanse"
+    "sql": "Covering index: uključi sve kolone iz WHERE + SELECT u index pa nema pristupa tablici",
+    "oracle": "/*+ NO_MERGE(v) */ sprječava merging inline viewa s parent queryjem",
+    "regex": "(?=pattern) lookahead: \"iza ovog mora slijediti X\" bez konzumiranja znakova"
   }
 }
