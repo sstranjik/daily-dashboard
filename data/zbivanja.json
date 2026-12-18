@@ -1,33 +1,37 @@
 {
-  "generated_at": "2026-12-18T10:01:35.353Z",
+  "generated_at": "2026-12-18T10:54:40.317Z",
   "stats": {
-    "Mochvara": {
+    "muzika.hr": {
       "ok": true,
-      "count": 14
+      "count": 25
     },
     "Lisinski": {
       "ok": true,
       "count": 0
     },
-    "Tvornica": {
-      "ok": true,
-      "count": 2
-    },
     "Gavella": {
       "ok": true,
       "count": 52
     },
-    "muzika.hr": {
-      "ok": true,
-      "count": 25
+    "Trešnja": {
+      "ok": false,
+      "error": "fetch failed"
     },
-    "Komedija": {
+    "Mochvara": {
       "ok": true,
-      "count": 0
+      "count": 14
+    },
+    "Tvornica": {
+      "ok": true,
+      "count": 2
     },
     "ZeKaeM": {
       "ok": true,
       "count": 1
+    },
+    "Komedija": {
+      "ok": true,
+      "count": 0
     },
     "HNK Zagreb": {
       "ok": true,
@@ -38,12 +42,8 @@
       "count": 0
     },
     "Pogon": {
-      "ok": true,
-      "count": 0
-    },
-    "Trešnja": {
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "error": "The operation was aborted due to timeout"
     }
   },
   "concerts": [
@@ -1754,7 +1754,7 @@
       "time": "14:00",
       "link": "https://hnk.hr/hr/ostalo/predstave/166-sezona-iza-kulisa-kombinirani-razgledi-hnk-i-hnk2/#09.01.14.00",
       "source": "HNK Zagreb",
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-18T10:01:35.353Z"
     },
     {
@@ -2054,7 +2054,7 @@
       "time": "14:00",
       "link": "https://hnk.hr/hr/ostalo/predstave/166-sezona-iza-kulisa-kombinirani-razgledi-hnk-i-hnk2/#23.01.14.00",
       "source": "HNK Zagreb",
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-18T10:01:35.353Z"
     },
     {
@@ -2624,7 +2624,7 @@
       "time": "14:00",
       "link": "https://hnk.hr/hr/ostalo/predstave/166-sezona-iza-kulisa-kombinirani-razgledi-hnk-i-hnk2/#27.02.14.00",
       "source": "HNK Zagreb",
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-18T10:01:35.353Z"
     },
     {
@@ -4867,5 +4867,5 @@
       "first_seen": "2026-12-18T06:01:29.995Z"
     }
   ],
-  "new_count": 6
+  "new_count": 3
 }
