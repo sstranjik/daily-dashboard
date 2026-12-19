@@ -1,6 +1,10 @@
 {
-  "generated_at": "2026-12-19T15:01:32.568Z",
+  "generated_at": "2026-12-19T16:01:19.955Z",
   "stats": {
+    "muzika.hr": {
+      "ok": true,
+      "count": 25
+    },
     "Mochvara": {
       "ok": true,
       "count": 14
@@ -16,10 +20,6 @@
     "Tvornica": {
       "ok": true,
       "count": 2
-    },
-    "muzika.hr": {
-      "ok": true,
-      "count": 25
     },
     "Komedija": {
       "ok": true,
@@ -37,11 +37,11 @@
       "ok": true,
       "count": 0
     },
-    "Pogon": {
+    "Trešnja": {
       "ok": true,
       "count": 0
     },
-    "Trešnja": {
+    "Pogon": {
       "ok": true,
       "count": 0
     }
@@ -1664,7 +1664,7 @@
       "time": "20:00",
       "link": "https://www.muzika.hr/event/timater-promocija-albuma-bez-gubitaka-sax/",
       "source": "muzika.hr",
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-19T15:01:32.568Z"
     },
     {
@@ -4807,5 +4807,5 @@
       "first_seen": "2026-12-19T06:01:18.407Z"
     }
   ],
-  "new_count": 4
+  "new_count": 3
 }
