@@ -1,21 +1,13 @@
 {
-  "generated_at": "2026-12-19T19:59:18.465Z",
+  "generated_at": "2026-12-19T20:01:21.503Z",
   "stats": {
-    "Mochvara": {
-      "ok": true,
-      "count": 0
-    },
-    "muzika.hr": {
-      "ok": true,
-      "count": 25
-    },
     "Lisinski": {
       "ok": true,
       "count": 0
     },
-    "Komedija": {
+    "Mochvara": {
       "ok": true,
-      "count": 0
+      "count": 14
     },
     "Gavella": {
       "ok": true,
@@ -23,45 +15,38 @@
     },
     "Tvornica": {
       "ok": true,
-      "count": 2
+      "count": 1
+    },
+    "muzika.hr": {
+      "ok": true,
+      "count": 25
+    },
+    "ZeKaeM": {
+      "ok": true,
+      "count": 1
+    },
+    "Komedija": {
+      "ok": true,
+      "count": 0
     },
     "HNK Zagreb": {
       "ok": true,
       "count": 117
     },
+    "Pogon": {
+      "ok": true,
+      "count": 0
+    },
     "Kerempuh": {
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true,
+      "count": 0
     },
     "Trešnja": {
-      "ok": false,
-      "error": "fetch failed"
-    },
-    "Pogon": {
-      "ok": false,
-      "error": "fetch failed"
-    },
-    "ZeKaeM": {
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true,
+      "count": 0
     }
   },
   "concerts": [
-    {
-      "id": "3b993ac4c6",
-      "title": "Punk domjenak vol. 2: Kriva Istina, FNC Diverzant, Suplexx, Kiselly",
-      "venue": "Mochvara",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "concert",
-      "date_iso": "2026-12-04T20:00:00",
-      "date_display": "pet, 04. 12. 2026.",
-      "time": "20:00",
-      "link": "https://mochvara.hr/event-detail/6ab812ba2b7bc72ad760d106/",
-      "source": "Mochvara",
-      "is_new": false,
-      "first_seen": "2026-11-30T06:01:21.368Z"
-    },
     {
       "id": "4c6f31c053",
       "title": "Daft Funk Live (muzika.hr fanclub)",
@@ -4701,21 +4686,6 @@
     }
   ],
   "abroad": [
-    {
-      "id": "622cba6120",
-      "title": "Žarište Open Air: KOIKOI, pocket palma, TereT, Ika",
-      "venue": "TereT",
-      "city": "Ika",
-      "country": "EU",
-      "category": "concert",
-      "date_iso": "2026-12-04T20:00:00",
-      "date_display": "pet, 04. 12. 2026.",
-      "time": "20:00",
-      "link": "https://www.muzika.hr/event/zariste-open-air-zagreb-2026/",
-      "source": "muzika.hr",
-      "is_new": false,
-      "first_seen": "2026-11-25T16:19:45.545Z"
-    },
     {
       "id": "5175c6a94e",
       "title": "Bob Vylan",
