@@ -1,31 +1,7 @@
 {
-  "generated_at": "2026-12-19T19:01:20.057Z",
+  "generated_at": "2026-12-19T19:59:18.465Z",
   "stats": {
     "Mochvara": {
-      "ok": true,
-      "count": 0
-    },
-    "Pogon": {
-      "ok": true,
-      "count": 0
-    },
-    "Lisinski": {
-      "ok": true,
-      "count": 0
-    },
-    "Tvornica": {
-      "ok": true,
-      "count": 2
-    },
-    "Gavella": {
-      "ok": true,
-      "count": 50
-    },
-    "Kerempuh": {
-      "ok": true,
-      "count": 0
-    },
-    "ZeKaeM": {
       "ok": true,
       "count": 0
     },
@@ -33,7 +9,7 @@
       "ok": true,
       "count": 25
     },
-    "Trešnja": {
+    "Lisinski": {
       "ok": true,
       "count": 0
     },
@@ -41,42 +17,36 @@
       "ok": true,
       "count": 0
     },
+    "Gavella": {
+      "ok": true,
+      "count": 50
+    },
+    "Tvornica": {
+      "ok": true,
+      "count": 2
+    },
     "HNK Zagreb": {
       "ok": true,
       "count": 117
+    },
+    "Kerempuh": {
+      "ok": false,
+      "error": "fetch failed"
+    },
+    "Trešnja": {
+      "ok": false,
+      "error": "fetch failed"
+    },
+    "Pogon": {
+      "ok": false,
+      "error": "fetch failed"
+    },
+    "ZeKaeM": {
+      "ok": false,
+      "error": "fetch failed"
     }
   },
   "concerts": [
-    {
-      "id": "85a8e110cb",
-      "title": "Petar Iljič Čajkovski — Rudolf Nurejev Orašar U prodaji na blagajni od 27.listopada 2026. od 10 sati",
-      "venue": "HNK Zagreb",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "concert",
-      "date_iso": "2026-12-04T19:30:00",
-      "date_display": "pet, 04. 12. 2026.",
-      "time": "19:30",
-      "link": "https://hnk.hr/hr/balet/predstave/ora%C5%A1arr2025/#04.12.19.30",
-      "source": "HNK Zagreb",
-      "is_new": false,
-      "first_seen": "2026-08-28T10:01:17.450Z"
-    },
-    {
-      "id": "ea00a4336d",
-      "title": "Petar Iljič Čajkovski — Rudolf Nurejev Orašar",
-      "venue": "HNK Zagreb",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "concert",
-      "date_iso": "2026-12-04T19:30:00",
-      "date_display": "pet, 04. 12. 2026.",
-      "time": "19:30",
-      "link": "https://hnk.hr/hr/balet/predstave/ora%C5%A1arr2025/#04.12.19.30",
-      "source": "HNK Zagreb",
-      "is_new": false,
-      "first_seen": "2026-11-14T21:01:16.145Z"
-    },
     {
       "id": "3b993ac4c6",
       "title": "Punk domjenak vol. 2: Kriva Istina, FNC Diverzant, Suplexx, Kiselly",
@@ -2944,21 +2914,6 @@
     }
   ],
   "theater": [
-    {
-      "id": "5eca437ea6",
-      "title": "Ronald Harwood Na čijoj strani",
-      "venue": "HNK Zagreb",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "theater",
-      "date_iso": "2026-12-04T19:30:00",
-      "date_display": "pet, 04. 12. 2026.",
-      "time": "19:30",
-      "link": "https://hnk.hr/hr/drama/predstave/na-%C4%8Dijoj-strani/#04.12.19.30",
-      "source": "HNK Zagreb",
-      "is_new": false,
-      "first_seen": "2026-11-09T12:01:23.790Z"
-    },
     {
       "id": "c1c49c4ac6",
       "title": "Sigurna kuća",
