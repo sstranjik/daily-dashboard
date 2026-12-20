@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-19T22:46:21.619Z",
+  "generated_at": "2026-12-20T06:01:20.370Z",
   "stats": {
     "muzika.hr": {
       "ok": true,
       "count": 25
     },
-    "Lisinski": {
-      "ok": true,
-      "count": 0
-    },
     "Mochvara": {
       "ok": true,
       "count": 14
+    },
+    "Lisinski": {
+      "ok": true,
+      "count": 0
     },
     "Tvornica": {
       "ok": true,
@@ -25,17 +25,17 @@
       "ok": true,
       "count": 1
     },
-    "Komedija": {
+    "Pogon": {
       "ok": true,
       "count": 0
     },
-    "Pogon": {
+    "Komedija": {
       "ok": true,
       "count": 0
     },
     "HNK Zagreb": {
       "ok": true,
-      "count": 117
+      "count": 112
     },
     "Kerempuh": {
       "ok": true,
@@ -47,21 +47,6 @@
     }
   },
   "concerts": [
-    {
-      "id": "4c6f31c053",
-      "title": "Daft Funk Live (muzika.hr fanclub)",
-      "venue": "Grada Vukovara 68",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "concert",
-      "date_iso": "2026-12-05T00:00:00",
-      "date_display": "sub, 05. 12. 2026.",
-      "time": null,
-      "link": "https://www.muzika.hr/event/daft-funk-live-muzika-hr-fanclub/",
-      "source": "muzika.hr",
-      "is_new": false,
-      "first_seen": "2026-11-20T06:01:19.735Z"
-    },
     {
       "id": "59e8c51b58",
       "title": "Razgled kazališta U sklopu programa Advent u Zagrebu 2026.",
@@ -1458,6 +1443,21 @@
       "first_seen": "2026-11-23T06:01:28.078Z"
     },
     {
+      "id": "5da4e9e3b9",
+      "title": "Vrelo zvuka: Cinkuši",
+      "venue": "Mochvara",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "concert",
+      "date_iso": "2026-12-30T20:00:00",
+      "date_display": "sri, 30. 12. 2026.",
+      "time": "20:00",
+      "link": "https://mochvara.hr/event-detail/6b17deec7c647bf90bf64a4a/",
+      "source": "Mochvara",
+      "is_new": true,
+      "first_seen": "2026-12-20T06:01:20.370Z"
+    },
+    {
       "id": "f8250541bb",
       "title": "Plavi orkestar",
       "venue": "Plavi orkestar Stradun Dubrovnik",
@@ -1501,6 +1501,21 @@
       "source": "HNK Zagreb",
       "is_new": false,
       "first_seen": "2026-08-28T14:01:13.149Z"
+    },
+    {
+      "id": "fe33868ef0",
+      "title": "Močvarna Nova godina – Štala by Mario Kovač",
+      "venue": "Mochvara",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "concert",
+      "date_iso": "2026-12-31T22:00:00",
+      "date_display": "čet, 31. 12. 2026.",
+      "time": "22:00",
+      "link": "https://mochvara.hr/event-detail/6b186565405b60a83557d1e3/",
+      "source": "Mochvara",
+      "is_new": true,
+      "first_seen": "2026-12-20T06:01:20.370Z"
     },
     {
       "id": "2ac3e13575",
@@ -2899,21 +2914,6 @@
     }
   ],
   "theater": [
-    {
-      "id": "c1c49c4ac6",
-      "title": "Sigurna kuća",
-      "venue": "Gavella",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "theater",
-      "date_iso": "2026-12-05T00:00:00",
-      "date_display": "sub, 05. 12. 2026.",
-      "time": null,
-      "link": "https://www.gavella.hr/predstave/aktualne-predstave/sigurna-kuca",
-      "source": "Gavella",
-      "is_new": false,
-      "first_seen": "2026-10-20T10:31:32.662Z"
-    },
     {
       "id": "00ec302721",
       "title": "Ronald Harwood Na čijoj strani",
@@ -4743,9 +4743,9 @@
       "time": "19:00",
       "link": "https://www.muzika.hr/event/eternal-flame-fest-2027/",
       "source": "muzika.hr",
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-19T22:46:21.619Z"
     }
   ],
-  "new_count": 4
+  "new_count": 5
 }
