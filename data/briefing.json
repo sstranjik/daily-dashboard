@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "date": "2026-12-19",
-  "generated_at": "2026-12-19T10:27:12.384Z",
-  "date_hr": "Subota, 19. prosinca 2026.",
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T06:02:12.252Z",
+  "date_hr": "Nedjelja, 20. prosinca 2026.",
   "weather": {
-    "icon": "🌦️",
-    "summary": "8–15°C, pljuskovi · 1 mm",
+    "icon": "🌧️",
+    "summary": "9–17°C, lagana kiša · 1.2 mm",
     "alerts": []
   },
   "fuel": {
-    "current_date": "19.12.2026",
+    "current_date": "20.12.2026",
     "eurodiesel": [
       {
         "company": "Adria Oil",
@@ -63,22 +63,27 @@
     "upcoming_premium": null
   },
   "market": {
-    "updated_at": "2026-12-19T10:27:12.384Z",
-    "btc_usd": 46899,
-    "btc_eur": 43939,
-    "btc_change_24h": 5.99,
-    "usd_eur": 0.9353
+    "updated_at": "2026-12-20T06:02:12.252Z",
+    "btc_usd": 46453,
+    "btc_eur": 43542,
+    "btc_change_24h": -1.25,
+    "usd_eur": 0.9356
   },
   "ai_news": [
+    {
+      "title": "Anthropic ima četiri puta manje korisnika od OpenAI-a, ali ostvaruje znatno veće prihode",
+      "link": "https://www.bug.hr/biznis/anthropic-ima-cetiri-puta-manje-korisnika-od-openai-a-ali-ostvaruje-znatno-vece-65313",
+      "source": "Bug.hr"
+    },
     {
       "title": "Anthropic zabrinut zbog onoga za što je Claude sve sposobniji, uvodi nova ograničenja",
       "link": "https://www.tportal.hr/tehno/clanak/anthropic-zabrinut-zbog-onoga-za-sto-je-claude-sve-sposobniji-uvodi-nova-ogranicenja-20261219",
       "source": "Tportal"
     },
     {
-      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-      "source": "The Verge"
+      "title": "Google predstavio Gemini Helium",
+      "link": "https://www.bug.hr/umjetna-inteligencija/google-predstavio-gemini-helium-65312",
+      "source": "Bug.hr"
     },
     {
       "title": "ChatGPT progovorio glasom Djeda Božićnjaka",
@@ -86,23 +91,18 @@
       "source": "Bug.hr"
     },
     {
-      "title": "ChatGPT’s Skydive voice control is now on Windows",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "source": "The Verge"
-    },
-    {
-      "title": "OpenAI’s GPT-Live-1.2 lets ChatGPT see through your camera as it talks",
-      "link": "https://thenextweb.com/news/gpt-live-1-2-chatgpt-live-video-screen-sharing",
-      "source": "The Next Web"
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source": "TechCrunch AI"
     }
   ],
   "micro_tips": {
     "vscode": {
-      "tip": "Go to Definition simbola",
-      "keys": "F12"
+      "tip": "Peek Definition bez napuštanja fajla",
+      "keys": "Alt+F12"
     },
-    "sql": "Window funkcije (ROW_NUMBER, LAG, LEAD) umjesto self-join za redosljed i razlike",
-    "oracle": "/*+ RESULT_CACHE */ cache-ira rezultat funkcije u SGA za ponovljene pozive",
-    "regex": ".+? lazy quantifier: stane na prvom mogućem podudaranju, ne zadnjem"
+    "sql": "EXPLAIN ANALYZE prikazuje stvarne vs procijenjene redove — ključno za tuning",
+    "oracle": "CONNECT BY LEVEL <= n generira broj redova bez pomoćne tablice",
+    "regex": "[^\\n]* svaki znak osim newline — dohvati cijelu liniju bez dotall flaga"
   }
 }
