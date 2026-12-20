@@ -1,11 +1,15 @@
 {
-  "generated_at": "2026-12-20T13:01:40.631Z",
+  "generated_at": "2026-12-20T14:01:19.003Z",
   "stats": {
-    "muzika.hr": {
-      "ok": false,
-      "error": "fetch failed"
-    },
     "Mochvara": {
+      "ok": true,
+      "count": 0
+    },
+    "Pogon": {
+      "ok": true,
+      "count": 0
+    },
+    "ZeKaeM": {
       "ok": true,
       "count": 0
     },
@@ -13,13 +17,25 @@
       "ok": true,
       "count": 0
     },
+    "Tvornica": {
+      "ok": true,
+      "count": 1
+    },
     "Gavella": {
       "ok": true,
       "count": 49
     },
-    "Tvornica": {
+    "Trešnja": {
       "ok": true,
-      "count": 1
+      "count": 0
+    },
+    "Kerempuh": {
+      "ok": true,
+      "count": 0
+    },
+    "muzika.hr": {
+      "ok": true,
+      "count": 25
     },
     "Komedija": {
       "ok": true,
@@ -28,22 +44,6 @@
     "HNK Zagreb": {
       "ok": true,
       "count": 112
-    },
-    "Trešnja": {
-      "ok": false,
-      "error": "fetch failed"
-    },
-    "ZeKaeM": {
-      "ok": false,
-      "error": "fetch failed"
-    },
-    "Pogon": {
-      "ok": false,
-      "error": "fetch failed"
-    },
-    "Kerempuh": {
-      "ok": false,
-      "error": "fetch failed"
     }
   },
   "concerts": [
