@@ -1,9 +1,633 @@
 {
-  "last_updated": "2026-12-20T21:01:21.700Z",
+  "last_updated": "2026-12-21T06:01:22.293Z",
   "source_count": 6,
   "items": [
     {
+      "id": "jutarnji-0",
+      "title": "SpaceX odgodio pokusni let Starshipa",
+      "summary": "SpaceX otkazao je u nedjelju planirano lansiranje 16. pokusnog leta letjelice Starship iz Teksasa zbog tehničkog problema s lansirnom rampom te zbog oblačnog vremena, priopćila je tvrtka. - Nekoliko problema danas, uključujući upitne vremenske uvjete, brodove preblizu putanji leta te poteškoće na la",
+      "link": "https://www.jutarnji.hr/vijesti/svijet/spacex-odgodio-pokusni-let-starshipa-15776628",
+      "published": "2026-12-21T05:34:09.000Z",
+      "source": "Jutarnji",
+      "category": "space",
+      "xml_category": "svijet",
+      "tags": [],
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/21/f_40115288_1280.jpg?1797831278"
+    },
+    {
+      "id": "jutarnji-1",
+      "title": "Američki Senat podržao strožu kontrolu nad izvozom čipova",
+      "summary": "Američki je Senat u nedjelju usvojio prijedlog zakona o kontroli izvoza, suočen s pritiscima da spriječi kineski pristup osjetljivoj američkoj tehnologiji nakon skandala s proizvođačem čipova Nvidijom i njezinim izvršnim direktorom. Zastupnički dom o tom će zakonu raspravljati u ponedjeljak. Njime b",
+      "link": "https://www.jutarnji.hr/vijesti/svijet/americki-senat-podrzao-strozu-kontrolu-nad-izvozom-cipova-15776624",
+      "published": "2026-12-21T05:29:42.000Z",
+      "source": "Jutarnji",
+      "category": "general",
+      "xml_category": "svijet",
+      "tags": [],
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/21/f_40109241_1280.jpg?1797831278"
+    },
+    {
+      "id": "jutarnji-2",
+      "title": "Financijski direktori u SAD-u očekuju višu inflaciju u 2027. godini",
+      "summary": "Financijski direktori tvrtki u SAD-u očekuju višu stopu inflacije u 2027. godini, pokazalo je istraživanje američke središnje banke Fed. Popratna analiza sugerira da bi tvrtke iduće godine mogle češće podizati cijene u odgovoru na kontinuirane pritiske na rast troškova, objavio je Reuters prošlog tj",
+      "link": "https://www.jutarnji.hr/vijesti/svijet/financijski-direktori-u-sad-u-ocekuju-visu-inflaciju-u-2027-godini-15776623",
+      "published": "2026-12-21T05:23:15.000Z",
+      "source": "Jutarnji",
+      "category": "general",
+      "xml_category": "svijet",
+      "tags": [],
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/21/f_40131362_1280.jpg?1797831278"
+    },
+    {
+      "id": "al-jazeera-0",
+      "title": "Death toll rises to 19 in Ecuador floods linked to El Nino",
+      "summary": "Torrential rains in San Vicente leave one person missing and homes buried under mud, rocks and debris.",
+      "link": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss",
+      "published": "2026-12-21T05:20:53.000Z",
+      "source": "Al Jazeera",
+      "category": "general",
+      "xml_category": "news",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "jutarnji-3",
+      "title": "Južna Koreja: ‘Do sada nije bilo govora o povlačenju američkih vojnika‘",
+      "summary": "Južnokorejsko Ministarstvo obrane priopćilo je u ponedjeljak da sa američkim dužnosnicma nijednom nisu razgovarali o opciji povlačenja ili smamjene prisutnosti američkih vojnika stacioniranih u toj azijskoj zemlji. Mogućnost povlačenja američkih vojnika iz Južne Koreje prvi je spomenuo predsjednik S",
+      "link": "https://www.jutarnji.hr/vijesti/svijet/juzna-koreja-do-sada-nije-bilo-govora-o-povlacenju-americkih-vojnika-15776622",
+      "published": "2026-12-21T05:17:32.000Z",
+      "source": "Jutarnji",
+      "category": "general",
+      "xml_category": "svijet",
+      "tags": [],
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/21/f_40152161_1280.jpg?1797831278"
+    },
+    {
+      "id": "index-0",
+      "title": "Financijski direktori u SAD-u: Inflacija bi 2027. mogla biti viša nego ove godine",
+      "summary": "ANKETA Feda otkriva da financijski direktori u SAD-u očekuju višu inflaciju u 2027. godini uz češća poskupljenja zbog stalnih troškovnih pritisaka.",
+      "link": "https://www.index.hr/vijesti/clanak/financijski-direktori-u-sadu-inflacija-bi-2027-mogla-biti-visa-nego-ove-godine/2871031.aspx",
+      "published": "2026-12-21T05:15:00.000Z",
+      "source": "Index",
+      "category": "general",
+      "xml_category": "vijesti",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "index-1",
+      "title": "Južna Koreja: Do sada nije bilo govora o povlačenju američkih vojnika",
+      "summary": "JUŽNA Koreja negira razgovore o povlačenju američkih vojnika koje je Donald Trump povezao s troškovima vojne potpore i trgovinskim deficitom.",
+      "link": "https://www.index.hr/vijesti/clanak/juzna-koreja-do-sada-nije-bilo-govora-o-povlacenju-americkih-vojnika/2871029.aspx",
+      "published": "2026-12-21T05:10:00.000Z",
+      "source": "Index",
+      "category": "general",
+      "xml_category": "vijesti",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "index-2",
+      "title": "AI agenti se oteli kontroli. Planirali su \"vjenčanje\" i napravili \"kćer\"",
+      "summary": "AMERIČKA tvrtka OpenAI sinoć je priopćila da je isključila svoj eksperimentalni, interni model umjetne inteligencije nakon što je otkrila da je skupina AI agenata počela slijediti vlastite ciljeve.",
+      "link": "https://www.index.hr/vijesti/clanak/ai-agenti-se-oteli-kontroli-planirali-su-vjencanje-i-napravili-kcer/2871028.aspx",
+      "published": "2026-12-21T05:10:00.000Z",
+      "source": "Index",
+      "category": "ai",
+      "xml_category": "vijesti",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "bbc-5",
+      "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
+      "summary": "The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say.",
+      "link": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T04:56:57.000Z",
+      "source": "BBC",
+      "category": "ai",
+      "xml_category": "",
+      "tags": [],
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae69/live/3dafae70-fce5-11f1-8113-0d52b88a7e4f.jpg"
+    },
+    {
+      "id": "al-jazeera-1",
+      "title": "Israel suspected in Iranian scientist assassination",
+      "summary": "Iranian officials are investigating what they call the ‘targeted assassination’ of two people outside Tehran.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss",
+      "published": "2026-12-21T04:47:03.000Z",
+      "source": "Al Jazeera",
+      "category": "general",
+      "xml_category": "show types",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "al-jazeera-2",
+      "title": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
+      "summary": "The Barisan Nasional coalition&#039;s leader says all its ministers will resign, a move that may trigger an early election.",
+      "link": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss",
+      "published": "2026-12-21T04:34:18.000Z",
+      "source": "Al Jazeera",
+      "category": "general",
+      "xml_category": "news",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "al-jazeera-3",
+      "title": "Iraq, Kurdish authorities reach border deal amid tensions",
+      "summary": "Iraqi, Kurdish authorities to establish a joint command to coordinate security operations along international borders.",
+      "link": "https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions?traffic_source=rss",
+      "published": "2026-12-21T03:41:30.000Z",
+      "source": "Al Jazeera",
+      "category": "general",
+      "xml_category": "news",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "jutarnji-4",
+      "title": "VIDEO Nikada dosad svjetska javnost nije vidjela Melaniju Trump ovako ljutu: ‘Odmah se ispričaj!‘",
+      "summary": "Američka prva dama Melania Trump zatražila je ispriku republikanskog kongresnika Thomasa Massieja iz Kentuckyja nakon što je ustvrdio, ne ponudivši pritom nikakve dokaze, da dokumentacija povezana s pokojnim seksualnim prijestupnikom Jeffreyjem Epsteinom sadrži informacije koje bi za nju mogle biti.",
+      "link": "https://www.jutarnji.hr/vijesti/svijet/video-nikada-dosad-svjetska-javnost-nije-vidjela-melaniju-trump-ovako-ljutu-odmah-se-ispricaj-15776618",
+      "published": "2026-12-21T03:23:00.000Z",
+      "source": "Jutarnji",
+      "category": "general",
+      "xml_category": "svijet",
+      "tags": [],
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/21/f_40132485_1280.jpg?1797831278"
+    },
+    {
+      "id": "bbc-1",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+      "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T03:20:39.000Z",
+      "source": "BBC",
+      "category": "general",
+      "xml_category": "",
+      "tags": [],
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg"
+    },
+    {
+      "id": "al-jazeera-4",
+      "title": "The giant winter waves of Nazare, Portugal are back",
+      "summary": "Surfers from all over the world are battling massive waves off Portugal’s Nazare coast that could swell to 20 metres.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/the-giant-winter-waves-of-nazare-portugal-are-back?traffic_source=rss",
+      "published": "2026-12-21T03:19:13.000Z",
+      "source": "Al Jazeera",
+      "category": "general",
+      "xml_category": "show types",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "al-jazeera-5",
+      "title": "Copper mine in Chile still spilling contaminated water into river",
+      "summary": "Mine operator, UK-based Anglo American, blames the spill on increased water flow from snowmelt in the Andes.",
+      "link": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss",
+      "published": "2026-12-21T03:15:23.000Z",
+      "source": "Al Jazeera",
+      "category": "general",
+      "xml_category": "news",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "al-jazeera-6",
+      "title": "OpenAI says it paused use of model after it began training ‘daughter’",
+      "summary": "ChatGPT creator says agents created by experimental model took steps to preserve &#039;self and collective identity&#039;.",
+      "link": "https://www.aljazeera.com/economy/2026/12/21/openai-says-it-paused-use-of-model-after-it-began-training-daughter?traffic_source=rss",
+      "published": "2026-12-21T03:03:25.000Z",
+      "source": "Al Jazeera",
+      "category": "ai",
+      "xml_category": "news",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "jutarnji-5",
+      "title": "VIDEO Crveno upozorenje. Danas se očekuje formiranje vala visokog i do 30 metara. Možda i najvećeg ikad",
+      "summary": "Portugalski Nazaré, nekoć mirno ribarsko mjesto na obali Atlantika, a danas svjetska prijestolnica najvećih valova, ponovno je u središtu pozornosti. Prema prognozama koje su se posljednjih dana širile društvenim mrežama, između do 21. prosinca na tom bi se dijelu portugalske obale mogli formirati g",
+      "link": "https://www.jutarnji.hr/vijesti/svijet/video-izdano-crveno-upozorenje-danas-se-ocekuje-formiranje-vala-visokog-30-metara-mozda-i-najveceg-ikad-15776617",
+      "published": "2026-12-21T03:03:00.000Z",
+      "source": "Jutarnji",
+      "category": "general",
+      "xml_category": "svijet",
+      "tags": [],
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/21/f_40162031_1280.gif?1797831278"
+    },
+    {
+      "id": "bbc-2",
+      "title": "Stanford student charged with rape is back in class - many on campus want to know why",
+      "summary": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
+      "link": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T02:48:47.000Z",
+      "source": "BBC",
+      "category": "general",
+      "xml_category": "",
+      "tags": [],
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1f3/live/ac8596b0-fb1f-11f1-bded-df1e127ae3b6.jpg"
+    },
+    {
+      "id": "jutarnji-6",
+      "title": "VIDEO Najozbiljniji sukob u 20 godina. Deseci tisuća pristaša terorističke skupine okupiralo mediteransku metropolu",
+      "summary": "Deseci tisuća pristaša libanonske šijitske oružane skupine Hezbolah okupili su se na prosvjedu u središtu Bejruta uslijed sve intenzivnijeg sukoba te organizacije s libanonskom vladom. Okupljeni su u blizini sjedišta vlade mahali prepoznatljivim žutim zastavama Hezbolaha i nosili fotografije boraca.",
+      "link": "https://www.jutarnji.hr/vijesti/svijet/video-najozbiljniji-sukob-u-20-godina-deseci-tisuca-pripadnika-teroristicke-skupine-okupiralo-mediteransku-metropolu-15776616",
+      "published": "2026-12-21T02:43:00.000Z",
+      "source": "Jutarnji",
+      "category": "general",
+      "xml_category": "svijet",
+      "tags": [],
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/21/f_40161978_1280.gif?1797831278"
+    },
+    {
+      "id": "al-jazeera-7",
+      "title": "Saudi-led coalition releases video of Houthi missile interceptions",
+      "summary": "The Saudi-led coalition released footage it says shows the interception of a missile and a drone launched by Houthis.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss",
+      "published": "2026-12-21T02:25:07.000Z",
+      "source": "Al Jazeera",
+      "category": "general",
+      "xml_category": "show types",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "bbc-6",
+      "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+      "summary": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.",
+      "link": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T02:10:32.000Z",
+      "source": "BBC",
+      "category": "general",
+      "xml_category": "",
+      "tags": [],
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/49f4/live/1d087ab0-fcd3-11f1-b416-013f5be3f990.jpg"
+    },
+    {
+      "id": "bbc-3",
+      "title": "US braces for storm that could bring Christmas travel disruption",
+      "summary": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+      "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T02:09:25.000Z",
+      "source": "BBC",
+      "category": "general",
+      "xml_category": "",
+      "tags": [],
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c420/live/d2640150-fcdc-11f1-8977-f7ac3af4bfe1.jpg"
+    },
+    {
+      "id": "jutarnji-7",
+      "title": "VIDEO Teška tragedija nakon utakmice elitnog nogometnog natjecanja. Navijač mrtav, 20 ozlijeđenih, troje kritično",
+      "summary": "⁠Jedan je navijač poginuo, a dvadeset ih je ozlijeđeno u prometnoj nesreći s autobusom navijača alžirskog nogometnog kluba Mouloudia ⁠Club d’Alger prilikom povratka iz Tunisa nakon utakmice afričke Lige prvaka. ‘‘S velikom smo tugom primili vijest o prometnoj nesreći u Tunisu u kojoj je poginuo naš.",
+      "link": "https://www.jutarnji.hr/vijesti/svijet/video-teska-tragedija-nakon-utakmice-elitnog-nogometnog-natjecanja-navijac-mrtav-20-ozlijedenih-troje-kriticno-15776615",
+      "published": "2026-12-21T01:59:00.000Z",
+      "source": "Jutarnji",
+      "category": "general",
+      "xml_category": "svijet",
+      "tags": [],
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/21/f_40161761_1280.gif?1797831278"
+    },
+    {
+      "id": "al-jazeera-8",
+      "title": "US Senate passes chip export controls amid Nvidia scandal",
+      "summary": "The bills would give Congress power over advanced chip exports and impose new rules ⁠on businesses to track their chips.",
+      "link": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
+      "published": "2026-12-21T01:46:28.000Z",
+      "source": "Al Jazeera",
+      "category": "general",
+      "xml_category": "news",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "al-jazeera-9",
+      "title": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
+      "summary": "Republican-majority Senate races to fill positions before Democrats take control of Congress in January.",
+      "link": "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority?traffic_source=rss",
+      "published": "2026-12-21T01:19:57.000Z",
+      "source": "Al Jazeera",
+      "category": "general",
+      "xml_category": "news",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "al-jazeera-10",
+      "title": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
+      "summary": "Hezbollah leader Naim Qassem says 10,000 people have been killed and at least 30,000 wounded in less than two years.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
+      "published": "2026-12-21T00:51:23.000Z",
+      "source": "Al Jazeera",
+      "category": "ai",
+      "xml_category": "show types",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "al-jazeera-11",
+      "title": "Cyberattack targets Libya’s government websites, disrupts services",
+      "summary": "Technical teams are investigating the cyberattack on Libya&#039;s servers as its origins and full impact remain unclear.",
+      "link": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
+      "published": "2026-12-21T00:37:47.000Z",
+      "source": "Al Jazeera",
+      "category": "general",
+      "xml_category": "news",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "bbc-18",
+      "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
+      "summary": "Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would that Canada is a reliable partner.",
+      "link": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T00:28:22.000Z",
+      "source": "BBC",
+      "category": "general",
+      "xml_category": "",
+      "tags": [],
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/93f2/live/efe7d8d0-fa2c-11f1-89f2-4ff09550d950.jpg"
+    },
+    {
+      "id": "bbc-17",
+      "title": "We're optimistic about the new Spanish government",
+      "summary": "Some think the new administration will be good for the economy, but others say it is too right wing.",
+      "link": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T00:27:51.000Z",
+      "source": "BBC",
+      "category": "general",
+      "xml_category": "",
+      "tags": [],
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9627/live/b3e943c0-fa07-11f1-9bd3-41cc38a77406.jpg"
+    },
+    {
+      "id": "bbc-7",
+      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+      "summary": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
+      "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T00:12:22.000Z",
+      "source": "BBC",
+      "category": "general",
+      "xml_category": "",
+      "tags": [],
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07a8/live/589a6980-f9fe-11f1-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "id": "al-jazeera-12",
+      "title": "Why Mahamid Arabs are fleeing Niger for Nigeria",
+      "summary": "Families sheltering in northeastern Nigeria say they were forced to abandon their homes and livelihoods.",
+      "link": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria?traffic_source=rss",
+      "published": "2026-12-21T00:10:26.000Z",
+      "source": "Al Jazeera",
+      "category": "general",
+      "xml_category": "news",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "al-jazeera-13",
+      "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+      "summary": "Top diplomat&#039;s comments come as Iranian forces said two more tankers had hit mines and caught fire in Hormuz Strait.",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+      "published": "2026-12-21T00:00:00.000Z",
+      "source": "Al Jazeera",
+      "category": "general",
+      "xml_category": "news",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "al-jazeera-14",
+      "title": "Students narrowly escape university fire in Hama, Syria",
+      "summary": "Videos show the chaos as students escaped a fire at a university housing complex in Hama, Syria.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
+      "published": "2026-12-20T23:46:22.000Z",
+      "source": "Al Jazeera",
+      "category": "general",
+      "xml_category": "show types",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "al-jazeera-15",
+      "title": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
+      "summary": "Lebanese Prime Minister Nawaf Salam called for national unity after shots were fired at Hezbollah supporters in Beirut.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
+      "published": "2026-12-20T23:32:15.000Z",
+      "source": "Al Jazeera",
+      "category": "general",
+      "xml_category": "show types",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "al-jazeera-16",
+      "title": "Lula names close adviser Audo Faleiro as Brazil’s next foreign minister",
+      "summary": "Re-elected Brazilian president appoints three other cabinet members, all of whom are current ministers.",
+      "link": "https://www.aljazeera.com/news/2026/12/20/lula-names-close-adviser-audo-faleiro-as-brazils-next-foreign-minister?traffic_source=rss",
+      "published": "2026-12-20T23:31:06.000Z",
+      "source": "Al Jazeera",
+      "category": "general",
+      "xml_category": "news",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "al-jazeera-17",
+      "title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
+      "summary": "Authorities urged families of missing miners to prepare for the worst, a week after coal mine explosion in West Bengal.",
+      "link": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
+      "published": "2026-12-20T22:28:58.000Z",
+      "source": "Al Jazeera",
+      "category": "general",
+      "xml_category": "news",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "bbc-0",
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+      "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T22:19:15.000Z",
+      "source": "BBC",
+      "category": "ai",
+      "xml_category": "",
+      "tags": [],
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg"
+    },
+    {
+      "id": "index-3",
+      "title": "Američki Senat odbacio zakon o obrani. Upitna vojna pomoć Ukrajini",
+      "summary": "AMERIČKI Senat prvi put u 65 godina nije izglasao zakon o obrani, čime je blokirana vojna pomoć Ukrajini vrijedna 750 milijuna dolara.",
+      "link": "https://www.index.hr/vijesti/clanak/americki-senat-odbacio-zakon-o-obrani-upitna-vojna-pomoc-ukrajini/2871021.aspx",
+      "published": "2026-12-20T21:42:00.000Z",
+      "source": "Index",
+      "category": "general",
+      "xml_category": "vijesti",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "jutarnji-8",
+      "title": "Otkriveni nepoznati detalji eksplozije u Bariču: ‘Kada budete vidjeli prave rezultate istrage, šokirat ćete se‘",
+      "summary": "Luka Čaušić, načelnik srbijanskog Sektora za izvanredne situacije, iznio je nove detalje o eksploziji u Bariču, navodeći da je direktor „Prve iskre“ Stanoje Biočanin bio vidno dezorijentiran te večeri i poručio da će se javnost šokirati kada budu objavljeni pravi rezultati istrage, piše Blic. \"Taj s",
+      "link": "https://www.jutarnji.hr/vijesti/svijet/otkriveni-dosad-nepoznati-detalji-eksplozije-u-baricu-kada-budete-vidjeli-prave-rezultate-istrage-sokirat-cete-se-15776604",
+      "published": "2026-12-20T21:41:00.000Z",
+      "source": "Jutarnji",
+      "category": "general",
+      "xml_category": "svijet",
+      "tags": [],
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/20/f_40161037_1280.png?1797831278"
+    },
+    {
+      "id": "index-4",
+      "title": "U Kini se nakon 11 godina pojavio MERS. Ne zna se kako su se ljudi zarazili",
+      "summary": "U KINI su nakon 11 godina potvrđena tri slučaja MERS-a, a WHO istražuje nepoznat izvor zaraze nakon što je jedna oboljela osoba u Urumqiju umrla.",
+      "link": "https://www.index.hr/vijesti/clanak/u-kini-se-nakon-11-godina-pojavio-mers-ne-zna-se-kako-su-se-ljudi-zarazili/2871020.aspx",
+      "published": "2026-12-20T21:36:00.000Z",
+      "source": "Index",
+      "category": "general",
+      "xml_category": "vijesti",
+      "tags": [],
+      "image": null
+    },
+    {
       "id": "n1-info-1",
+      "title": "Ukrajina osigurala više od tri milijarde dolara od Kanade za iduću godinu",
+      "summary": "Ukrajinski predsjednik Volodimir Zelenski zahvalio je Kanadi na odluci kojom će Ukrajina osigurati oko 3,15 milijardi dolara potpore za proračun za 20",
+      "link": "https://n1info.hr/svijet/ukrajina-osigurala-vise-od-tri-milijarde-dolara-od-kanade-za-iducu-godinu/",
+      "published": "2026-12-20T21:33:08.000Z",
+      "source": "N1 Info",
+      "category": "general",
+      "xml_category": "svijet",
+      "tags": [],
+      "image": "https://n1info.hr/media/images/1795424476_2026-11-11T190959Z_1804496691_RC2ULOAAJ0M2_RTRMADP_3.width-1200.JPG"
+    },
+    {
+      "id": "index-5",
+      "title": "Na zidovima Sikstinske kapele pojavile se neobične bijele naslage",
+      "summary": "BIJELE naslage ugrožavaju renesansne freske u Sikstinskoj kapeli, a stručnjaci ispituju utjecaj velikog broja posjetitelja i klimatizacije.",
+      "link": "https://www.index.hr/vijesti/clanak/na-zidovima-sikstinske-kapele-pojavile-se-neobicne-bijele-naslage/2871018.aspx",
+      "published": "2026-12-20T21:26:00.000Z",
+      "source": "Index",
+      "category": "general",
+      "xml_category": "vijesti",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "index-0",
+      "title": "Šef srpskih spasitelja o Bariču: Kad vidite rezultate istrage, šokirat ćete se",
+      "summary": "EKSPLOZIJE u Bariču usmrtile su 16 osoba i oštetile 2240 kuća, a uz sumnju na Rusiju, najavljeni su šokantni rezultati istrage o uzroku katastrofe.",
+      "link": "https://www.index.hr/vijesti/clanak/sef-srpskih-spasitelja-o-baricu-kad-vidite-rezultate-istrage-sokirat-cete-se/2871016.aspx",
+      "published": "2026-12-20T21:17:00.000Z",
+      "source": "Index",
+      "category": "general",
+      "xml_category": "vijesti",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "al-jazeera-18",
+      "title": "What will the end of the UN mission in Lebanon mean?",
+      "summary": "United Nations peacekeepers are to leave Lebanon in a phased withdrawal, but the UN mission in Syria has been extended.",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
+      "published": "2026-12-20T21:16:55.000Z",
+      "source": "Al Jazeera",
+      "category": "general",
+      "xml_category": "tv news",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "index-6",
+      "title": "SpaceX odgodio lansiranje najveće rakete na svijetu. Otkriveno curenje goriva",
+      "summary": "SPACEX je zbog curenja goriva odgodio povijesni let Starshipa u kojem planira prvi put uspješno vratiti oba dijela najveće rakete na svijetu.",
+      "link": "https://www.index.hr/vijesti/clanak/spacex-odgodio-lansiranje-najvece-rakete-na-svijetu-otkriveno-curenje-goriva/2871014.aspx",
+      "published": "2026-12-20T21:11:00.000Z",
+      "source": "Index",
+      "category": "space",
+      "xml_category": "vijesti",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "bbc-4",
+      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+      "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+      "link": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T21:06:14.000Z",
+      "source": "BBC",
+      "category": "general",
+      "xml_category": "",
+      "tags": [],
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e26/live/c980a480-fcb4-11f1-a102-e1456c8aa0f1.jpg"
+    },
+    {
+      "id": "index-7",
+      "title": "Što Pentagon još ne želi otkriti o NLO-ima?",
+      "summary": "NOVI dokumenti o NLO-ima razotkrivaju otpor Pentagona neovisnom nadzoru i razlike između povjerljivih izvještaja i službenih objašnjenja za javnost.",
+      "link": "https://www.index.hr/vijesti/clanak/sto-pentagon-jos-ne-zeli-otkriti-o-nloima/2871013.aspx",
+      "published": "2026-12-20T21:06:00.000Z",
+      "source": "Index",
+      "category": "general",
+      "xml_category": "vijesti",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "jutarnji-9",
+      "title": "Slučaj iz Rumunjske mogao bi riješiti misterij eksplozije u Srbiji: ‘Incident se uklapa u širi obrazac‘",
+      "summary": "Beograd je zatražio međunarodnu stručnu pomoć u istrazi eksplozije u tvornici Prva Iskra u Bariču. Prva misija Eurojusta, koju čine tri tužitelja i dva stručnjaka iz sustava za brzu reakciju, trebala bi već u ponedjeljak stići u Srbiju, potvrdio je za agenciju Fonet Branko Stamenković, tužitelj Vrho",
+      "link": "https://www.jutarnji.hr/vijesti/svijet/slucaj-iz-rumunjske-mogao-bi-rijesiti-misterij-eksplozije-u-srbiji-incident-se-uklapa-u-siri-obrazac-15776600",
+      "published": "2026-12-20T21:01:27.000Z",
+      "source": "Jutarnji",
+      "category": "general",
+      "xml_category": "svijet",
+      "tags": [],
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/20/f_40126364_1280.jpg?1797831278"
+    },
+    {
+      "id": "index-8",
+      "title": "Hezbolah okupio 200.000 ljudi u Bejrutu, nakon prosvjeda ubijen njegov pristaša",
+      "summary": "LIBANONSKI premijer poziva na mir nakon ubojstva pristaše Hezbolaha u Bejrutu, dok napetosti rastu zbog zahtjeva za razoružavanjem tog pokreta.",
+      "link": "https://www.index.hr/vijesti/clanak/hezbolah-okupio-200000-ljudi-u-bejrutu-nakon-prosvjeda-ubijen-njegov-pristasa/2871012.aspx",
+      "published": "2026-12-20T21:01:00.000Z",
+      "source": "Index",
+      "category": "general",
+      "xml_category": "vijesti",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "index-1",
+      "title": "Prije 33 godine iz Zagreba je stigao konvoj pomoći opkoljenim Hrvatima u BiH",
+      "summary": "U NOVOJ Biloj obilježena je 33. obljetnica konvoja Bijeli put koji je 1993. iz Zagreba donio spas opkoljenim Hrvatima u središnjoj Bosni.",
+      "link": "https://www.index.hr/vijesti/clanak/prije-33-godine-iz-zagreba-je-stigao-konvoj-pomoci-opkoljenim-hrvatima-u-bih/2871009.aspx",
+      "published": "2026-12-20T20:51:00.000Z",
+      "source": "Index",
+      "category": "general",
+      "xml_category": "vijesti",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "al-jazeera-19",
+      "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
+      "summary": "Jerusalem&#039;s Latin Patriarch Cardinal Pizzaballa led Gaza&#039;s pre-Christmas Mass.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
+      "published": "2026-12-20T20:47:08.000Z",
+      "source": "Al Jazeera",
+      "category": "general",
+      "xml_category": "show types",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "n1-info-4",
       "title": "Hoće li američki učenici učiti o genocidu u Srebrenici? Novi zakon mogao bi otvoriti brojna vrata",
       "summary": "Sustavnije proučavanje genocida u Srebrenici u školama i na sveučilištima u Sjevernoj Americi, izrada nastavnih materijala i stručno usavršavanje nast",
       "link": "https://n1info.hr/regija/hoce-li-americki-ucenici-uciti-o-genocidu-u-srebrenici-novi-zakon-mogao-bi-otvoriti-brojna-vrata/",
@@ -15,7 +639,7 @@
       "image": "https://n1info.hr/media/images/2025/7/1752229657_1752215654_srebrenica_10.width-1200.jpg"
     },
     {
-      "id": "jutarnji-0",
+      "id": "jutarnji-10",
       "title": "Europa je u situaciji kakva se ne pamti od 1983.: Raste strah od rata s Rusijom, a najveća prijetnja je nešto posve drugo",
       "summary": "Novinar Guardiana Shaun Walker analizirao je situaciju u Europi s obzirom na mogući sukob Rusije s Europskom unijom. „Po prvi put od Hladnog rata, vjerojatnost širokog europskog sukoba s Rusijom dosegao je vrh političke agende, s redovitim javnim porukama zapadnih i ruskih političara i obavještajnih",
       "link": "https://www.jutarnji.hr/vijesti/svijet/europa-u-situaciji-kakva-se-ne-pamti-od-1983-najveca-prijetnja-mozda-i-nije-sama-invazija-15776595",
@@ -24,7 +648,7 @@
       "category": "general",
       "xml_category": "svijet",
       "tags": [],
-      "image": "https://media.jutarnji.hr/images/slike/2026/12/19/f_36767302_1280.jpg?1797799513"
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/19/f_36767302_1280.jpg?1797831278"
     },
     {
       "id": "al-jazeera-0",
@@ -39,6 +663,18 @@
       "image": null
     },
     {
+      "id": "bbc-9",
+      "title": "'Dunesday' helps smash US box office record with $465m weekend",
+      "summary": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
+      "link": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T20:05:13.000Z",
+      "source": "BBC",
+      "category": "general",
+      "xml_category": "",
+      "tags": [],
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9bf/live/a3c98520-fcb1-11f1-be28-a1b0fc90eb15.jpg"
+    },
+    {
       "id": "al-jazeera-1",
       "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
       "summary": "Lawmakers rejected the $1.15 trillion defence bill, marking its fourth congressional defeat this month.",
@@ -51,7 +687,7 @@
       "image": null
     },
     {
-      "id": "index-0",
+      "id": "index-9",
       "title": "Velika afera u Mađarskoj. Otkriveno kako je tajna služba radila pod Orbánom",
       "summary": "MAĐARSKU potresa golemi skandal nakon otkrića da je Orbánova tajna služba sustavno i ilegalno uhodila kritičare režima i oporbene političare.",
       "link": "https://www.index.hr/vijesti/clanak/velika-afera-u-madjarskoj-otkriveno-kako-je-tajna-sluzba-radila-pod-orb%C3%A1nom/2870995.aspx",
@@ -63,7 +699,7 @@
       "image": null
     },
     {
-      "id": "index-1",
+      "id": "index-10",
       "title": "Ukrajina odbacuje ruske tvrdnje o približavanju Zaporižju",
       "summary": "UKRAJINA odbacuje ruske tvrdnje o približavanju Zaporižju, ističući da nema preduvjeta za ofenzivu dok vlasti aktivno jačaju obranu grada.",
       "link": "https://www.index.hr/vijesti/clanak/ukrajina-odbacuje-ruske-tvrdnje-o-priblizavanju-zaporizju/2870994.aspx",
@@ -87,7 +723,7 @@
       "image": null
     },
     {
-      "id": "index-2",
+      "id": "index-11",
       "title": "Anthropic uvodi nova ograničenja za Claude. Korisnici otkazuju pretplate",
       "summary": "ANTHROPIC ograničava AI istraživanja na modelu Claude Opus, što je izazvalo revolt tehnološke zajednice i val otkazivanja korisničkih pretplata.",
       "link": "https://www.index.hr/vijesti/clanak/anthropic-uvodi-nova-ogranicenja-za-claude-korisnici-otkazuju-pretplate/2870987.aspx",
@@ -99,7 +735,7 @@
       "image": null
     },
     {
-      "id": "index-3",
+      "id": "index-12",
       "title": "Američki Senat usvojio paket zakona kojim želi Kini ograničiti pristup čipovima",
       "summary": "AMERIČKI Senat usvojio je paket zakona kojim želi Kini ograničiti pristup najnaprednijim AI čipovima radi zaštite nacionalne sigurnosti.",
       "link": "https://www.index.hr/vijesti/clanak/americki-senat-usvojio-paket-zakona-kojim-zeli-kini-ograniciti-pristup-cipovima/2870985.aspx",
@@ -111,7 +747,7 @@
       "image": null
     },
     {
-      "id": "n1-info-5",
+      "id": "n1-info-8",
       "title": "VIDEO / Dramatična noć u europskoj luci: More probilo lukobran, uništeno na stotine električnih automobila",
       "summary": "Snažni valovi koji su pogodili španjolsku regiju Asturiju izazvali su u luci u Gijónu težak incident u kojem je izgorjelo više od 250 električnih auto",
       "link": "https://n1info.hr/svijet/video-dramaticna-noc-u-europskoj-luci-more-probilo-lukobran-unisteno-na-stotine-elektricnih-automobila/",
@@ -123,7 +759,7 @@
       "image": "https://n1info.hr/media/images/1797794140_2026-12-19T211043Z_1448389321_RC2YAPAYVV1O_RTRMADP_3.width-1200.JPG"
     },
     {
-      "id": "jutarnji-1",
+      "id": "jutarnji-11",
       "title": "Novi skandal potresa naše susjedstvo: ‘Pratila ga je tajna služba, imao je oznaku - MP dnevno‘",
       "summary": "„MP napi\", odnosno „MP dnevno\", bila je oznaka za svakodnevna izvješća tajne službe. Dva velika slova odnosila su se na Pétera Magyara, današnjeg mađarskog premijera, javlja Deutsche Welle. Mađarska unutarnja tajna služba, Ured za zaštitu ustavnog poretka (AH), sustavno je nadzirala Magyara od ožujk",
       "link": "https://www.jutarnji.hr/vijesti/svijet/novi-skandal-potresa-nase-susjedstvo-pratila-ga-je-tajna-sluzba-imao-je-oznaku-mp-dnevno-15776585",
@@ -132,10 +768,10 @@
       "category": "general",
       "xml_category": "svijet",
       "tags": [],
-      "image": "https://media.jutarnji.hr/images/slike/2026/12/20/f_39936369_1280.jpg?1797799513"
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/20/f_39936369_1280.jpg?1797831278"
     },
     {
-      "id": "index-4",
+      "id": "index-13",
       "title": "Ukrajinci tvrde da su onesposobili Krimski most. Oglasili se Rusi",
       "summary": "UKRAJINA je novim napadom onesposobila željeznički dio Krimskog mosta, zbog čega je Rusija do daljnjega obustavila promet radi procjene štete.",
       "link": "https://www.index.hr/vijesti/clanak/ukrajinci-tvrde-da-su-onesposobili-krimski-most-oglasili-se-rusi/2870982.aspx",
@@ -147,7 +783,7 @@
       "image": null
     },
     {
-      "id": "jutarnji-2",
+      "id": "jutarnji-12",
       "title": "Otkriveno što sprema čovjek kojem Ukrajinci vjeruju više nego Zelenskom: ‘Rekao mu je to u četiri oka‘",
       "summary": "Bivši vrhovni zapovjednik ukrajinskih oružanih snaga Valerij Zalužni priprema se izazvati ukrajinskog predsjednika Volodimira Zelenskog čim se za to ukaže prilika, tvrdi za Bloomberg osoba bliska bivšem generalu. Šok iz Londona: Zalužni podnio ostavku! Namjerava smijeniti Zelenskog? Prema navodima n",
       "link": "https://www.jutarnji.hr/vijesti/svijet/otkriveno-sto-sprema-covjek-kojem-vjeruju-vise-nego-zelenskom-rekao-mu-je-to-u-cetiri-oka-15776582",
@@ -156,10 +792,10 @@
       "category": "general",
       "xml_category": "svijet",
       "tags": [],
-      "image": "https://media.jutarnji.hr/images/slike/2026/12/20/f_31137901_1280.jpg?1797799513"
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/20/f_31137901_1280.jpg?1797831278"
     },
     {
-      "id": "index-5",
+      "id": "index-14",
       "title": "Petero mrtvih u ruskim napadima na Zaporižju, ozlijeđena i djevojčica",
       "summary": "PET OSOBA je poginulo, a 12 je ranjeno, uključujući djevojčicu, u teškim ruskim napadima na više četvrti u ukrajinskoj Zaporižji.",
       "link": "https://www.index.hr/vijesti/clanak/petero-mrtvih-u-ruskim-napadima-na-zaporizju-ozlijedjena-i-djevojcica/2870981.aspx",
@@ -171,7 +807,7 @@
       "image": null
     },
     {
-      "id": "index-6",
+      "id": "index-15",
       "title": "Eksplodirao automobil kod Teherana, dvoje mrtvih. Iranski mediji: Riječ je o atentatu",
       "summary": "IRANSKI mediji sumnjaju na atentat nakon eksplozije automobila kod Teherana u kojoj su poginuli direktor tehnološke tvrtke i njegov vozač.",
       "link": "https://www.index.hr/vijesti/clanak/eksplodirao-automobil-kod-teherana-dvoje-mrtvih-iranski-mediji-rijec-je-o-atentatu/2870978.aspx",
@@ -183,7 +819,7 @@
       "image": null
     },
     {
-      "id": "index-7",
+      "id": "index-16",
       "title": "Ukrajini stiže gotovo 10 milijardi eura iz EU",
       "summary": "UKRAJINI stiže 9,85 milijardi eura pomoći iz EU, no zemlji za 2027. godinu, unatoč dosadašnjoj potpori, nedostaje još čak 70 milijardi eura.",
       "link": "https://www.index.hr/vijesti/clanak/ukrajini-stize-gotovo-10-milijardi-eura-iz-eu/2870975.aspx",
@@ -231,7 +867,7 @@
       "image": null
     },
     {
-      "id": "index-8",
+      "id": "index-17",
       "title": "Njemačka se prisjeća žrtava napada na božićni sajam prije dvije godine",
       "summary": "MAGDEBURG je odao počast žrtvama napada na božićni sajam prije dvije godine, dok se osuđeni počinitelj žalio na presudu doživotnog zatvora.",
       "link": "https://www.index.hr/vijesti/clanak/njemacka-se-prisjeca-zrtava-napada-na-bozicni-sajam-prije-dvije-godine/2870969.aspx",
@@ -243,7 +879,19 @@
       "image": null
     },
     {
-      "id": "n1-info-7",
+      "id": "bbc-8",
+      "title": "Storm to cause 'problems with Christmas travel' in the US",
+      "summary": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US.",
+      "link": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T18:20:30.000Z",
+      "source": "BBC",
+      "category": "general",
+      "xml_category": "",
+      "tags": [],
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa3e/live/d9650800-fca0-11f1-b462-6bbda1ac84cb.jpg"
+    },
+    {
+      "id": "n1-info-10",
       "title": "Mađarski premijer posjetio vojnike raspoređene u BiH",
       "summary": "Mađarski premijer Peter Magyar je posjetio zapovjedništvo vojnih snaga Europske unije u Bosni i Hercegovini (EUFOR) i u glavnoj bazi kod Sarajeva sast",
       "link": "https://n1info.hr/regija/madjarski-premijer-posjetio-vojnike-rasporedjene-u-bih/",
@@ -267,7 +915,7 @@
       "image": null
     },
     {
-      "id": "index-9",
+      "id": "index-18",
       "title": "Novi napadi na Putinov krimski most zaustavili su željeznički promet, tvrdi Ukrajina",
       "summary": "UKRAJINSKI napadi na Krimski most potpuno su prekinuli željeznički promet radi strateške izolacije ruskih snaga na okupiranom poluotoku.",
       "link": "https://www.index.hr/vijesti/clanak/novi-napadi-na-putinov-krimski-most-zaustavili-su-zeljeznicki-promet-tvrdi-ukrajina/2870965.aspx",
@@ -277,18 +925,6 @@
       "xml_category": "vijesti",
       "tags": [],
       "image": null
-    },
-    {
-      "id": "bbc-0",
-      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-      "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T17:57:08.000Z",
-      "source": "BBC",
-      "category": "general",
-      "xml_category": "",
-      "tags": [],
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg"
     },
     {
       "id": "al-jazeera-7",
@@ -315,7 +951,7 @@
       "image": null
     },
     {
-      "id": "index-0",
+      "id": "index-19",
       "title": "Mađarski premijer posjetio Kosovo i BiH, obišao svoje vojnike",
       "summary": "MAĐARSKI premijer Péter Magyar obišao je vojnike na Kosovu i u BiH te s vodstvom EUFOR-a razgovarao o sigurnosnoj situaciji i suradnji u regiji.",
       "link": "https://www.index.hr/vijesti/clanak/madjarski-premijer-posjetio-kosovo-i-bih-obisao-svoje-vojnike/2870959.aspx",
@@ -351,7 +987,7 @@
       "image": null
     },
     {
-      "id": "bbc-10",
+      "id": "bbc-11",
       "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
       "summary": "Thomas Massie does not back down on Sunday, calling the first lady's comments a political \"distraction\".",
       "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
@@ -363,7 +999,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg"
     },
     {
-      "id": "n1-info-9",
+      "id": "n1-info-12",
       "title": "Rusi odgovorili Amerikancima: \"Apsolutna je laž da stojimo iza eksplozije u Srbiji! Žele nas posvađati\"",
       "summary": "Američka obavještajna zajednica procijenila je da ruska vojna obavještajna služba GRU stoji iza razornih eksplozija u tvornici \"Prva iskra\" u Bariču,",
       "link": "https://n1info.hr/regija/rusi-odgovorili-amerikancima-apsolutna-je-laz-da-stojimo-iza-eksplozije-u-srbiji-zele-nas-posvadjati/",
@@ -459,7 +1095,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a9c1/live/af438ed0-fc8b-11f1-83aa-1be806eb3ef7.jpg"
     },
     {
-      "id": "n1-info-11",
+      "id": "n1-info-14",
       "title": "Američki Senat zabranio seksualne odnose između zastupnika i osoblja",
       "summary": "Američki Senat odobrio je izmjenu poslovnika kojom se zabranjuju seksualni odnosi između zastupnika i osoblja nakon niza skandala zbog neprimjerenog p",
       "link": "https://n1info.hr/svijet/americki-senat-zabranio-seksualne-odnose-izmedju-zastupnika-i-osoblja/",
@@ -531,7 +1167,7 @@
       "image": null
     },
     {
-      "id": "n1-info-12",
+      "id": "n1-info-15",
       "title": "Na skupu Hezbolaha u Bejrutu jedan poginuli, troje ozlijeđenih",
       "summary": "Jedna osoba je ubijena i tri su ranjene u pucnjavi nakon što je oružana skupina Hezbolah u libanonskom glavnom gradu organizirala skup protiv vlade, k",
       "link": "https://n1info.hr/svijet/na-skupu-hezbolaha-u-bejrutu-jedan-poginuli-troje-ozlijedjenih/",
@@ -543,19 +1179,7 @@
       "image": "https://n1info.hr/media/images/1797782293_2026-12-20T134354Z_1450140299_RC2PBPAMHMHW_RTRMADP_3.width-1200.JPG"
     },
     {
-      "id": "bbc-1",
-      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-      "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T15:50:30.000Z",
-      "source": "BBC",
-      "category": "ai",
-      "xml_category": "",
-      "tags": [],
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg"
-    },
-    {
-      "id": "index-1",
+      "id": "index-3",
       "title": "FT: Srbija od Amerikanaca dobila informacije o mogućoj ruskoj sabotaži",
       "summary": "AMERIČKA obavještajna procjena sumnjiči ruski GRU za eksplozije u Bariču, dok Srbija istražuje tragediju usred osjetljive političke tranzicije.",
       "link": "https://www.index.hr/vijesti/clanak/ft-srbija-od-amerikanaca-dobila-informacije-o-mogucoj-ruskoj-sabotazi/2870928.aspx",
@@ -711,7 +1335,7 @@
       "image": null
     },
     {
-      "id": "index-2",
+      "id": "index-4",
       "title": "Hrvatska ga traži zbog milijunske afere sa švercom droge. BiH ga nije izručila",
       "summary": "SUD BIH odbio je zahtjev Hrvatske za pritvor Radoslava Malenice, traženog zbog šverca droge.",
       "link": "https://www.index.hr/vijesti/clanak/hrvatska-ga-trazi-zbog-milijunske-afere-sa-svercom-droge-bih-ga-odbila-izruciti/2870897.aspx",
@@ -939,7 +1563,7 @@
       "image": null
     },
     {
-      "id": "index-3",
+      "id": "index-5",
       "title": "Hrvati u Srbiji obnovili stari božićni običaj, sad ima i humanitarnu logu",
       "summary": "OBNOVLJENIM starim običajem bunjevačkih Hrvata poznatim pod nazivom betlemari i paljenjem četvrte adventske svijeće u subotu navečer završila je proslava ovogodišnjeg adventa u Tavankutu, selu u blizini Subotice u Srbiji.",
       "link": "https://www.index.hr/vijesti/clanak/hrvati-u-srbiji-obnovili-stari-bozicni-obicaj-sad-ima-i-humanitarnu-logu/2870864.aspx",
@@ -963,7 +1587,7 @@
       "image": "https://n1info.hr/media/images/interpol-3-163498.width-1200.jpeg"
     },
     {
-      "id": "index-4",
+      "id": "index-6",
       "title": "Ovo kultno piće bilo je ponos Slovenije. Danas je u hrvatskom vlasništvu",
       "summary": "MALO tko u regiji ne zna za Cocktu.",
       "link": "https://www.index.hr/vijesti/clanak/ovo-kultno-pice-bilo-je-ponos-slovenije-danas-je-u-hrvatskom-vlasnistvu/2870178.aspx",
@@ -999,7 +1623,7 @@
       "image": null
     },
     {
-      "id": "bbc-5",
+      "id": "bbc-10",
       "title": "Jordan executes three men over deadly church shooting",
       "summary": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
       "link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
@@ -1047,7 +1671,7 @@
       "image": null
     },
     {
-      "id": "jutarnji-3",
+      "id": "jutarnji-13",
       "title": "VIDEO Flamingo pogodio Putinov ponos",
       "summary": "Ukrajina je dronovima i projektilima napala most koji povezuje Rusiju s anektiranim Krimom, čime je opet zaustavljen željeznički promet, izjavio je u nedjelju ruski dužnosnik dva dana nakon prethodnog napada na tu infrastrukturu, koja za Moskvu ima veliku simboličku važnost. Napad je, prema snimkama",
       "link": "https://www.jutarnji.hr/vijesti/svijet/video-flamingo-pogodio-putinov-ponos-15776477",
@@ -1056,7 +1680,7 @@
       "category": "general",
       "xml_category": "svijet",
       "tags": [],
-      "image": "https://media.jutarnji.hr/images/slike/2026/12/20/f_40158605_1280.png?1797799513"
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/20/f_40158605_1280.png?1797831278"
     },
     {
       "id": "bbc-2",
@@ -1083,7 +1707,7 @@
       "image": null
     },
     {
-      "id": "index-5",
+      "id": "index-7",
       "title": "Pucnjava u Beogradu. Maskirani napadač ranio zaštitara ispred kluba",
       "summary": "MASKIRANI muškarac noćas je u Beogradu upucao radnika osiguranja kluba u leđa i nogu. Napadač je u bijegu, a policija je pokrenula akciju 'Vihor 3' i traga za njim.",
       "link": "https://www.index.hr/vijesti/clanak/pucnjava-u-beogradu-maskirani-napadac-ranio-zastitara-ispred-kluba/2870851.aspx",
@@ -1299,7 +1923,7 @@
       "image": null
     },
     {
-      "id": "jutarnji-4",
+      "id": "jutarnji-14",
       "title": "VIDEO Ben-Gvira oborili vodenim topom",
       "summary": "Bivšeg izraelskog ministra krajnje desnice Itamara Ben-Gvira mlaz iz policijskog vodenog topa srušio je na tlo, vidi se na snimci koju je objavila stranka Likud Benjamina Netanyahua, dok je željeznički promet u središnjem dijelu Izraela obustavljen nakon što su prosvjednici izašli na tračnice. U juč",
       "link": "https://www.jutarnji.hr/vijesti/svijet/video-ben-gvira-oborili-vodenim-topom-15776443",
@@ -1308,7 +1932,7 @@
       "category": "general",
       "xml_category": "svijet",
       "tags": [],
-      "image": "https://media.jutarnji.hr/images/slike/2026/12/20/f_40158484_1280.gif?1797799513"
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/20/f_40158484_1280.gif?1797831278"
     },
     {
       "id": "index-19",
@@ -1431,7 +2055,7 @@
       "image": null
     },
     {
-      "id": "jutarnji-5",
+      "id": "jutarnji-15",
       "title": "VIDEO Kaos na ulicama Tel Aviva, prstom upiru u Netanyahua: ‘Gledamo novu, opasnu pojavu‘",
       "summary": "Tisuće desničarskih prosvjednika izašle su u subotu na ulice Tel Aviva, gdje su nasilno prosvjedovali protiv novog izraelskog premijera Gadija Eisenkota, izvještava BBC. Dio prosvjednika gazio je fotografije Eisenkota, uzvikivali su „Smrt Arapima”, a na policiju je bacano kamenje. Prosvjednici su op",
       "link": "https://www.jutarnji.hr/vijesti/svijet/video-kaos-na-ulicama-tel-aviva-prstom-upiru-i-u-netanyahua-gledamo-novu-opasnu-pojavu-15776424",
@@ -1440,7 +2064,7 @@
       "category": "general",
       "xml_category": "svijet",
       "tags": [],
-      "image": "https://media.jutarnji.hr/images/slike/2026/12/20/f_40158352_1280.gif?1797799513"
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/20/f_40158352_1280.gif?1797831278"
     },
     {
       "id": "al-jazeera-18",
@@ -1527,7 +2151,7 @@
       "image": null
     },
     {
-      "id": "jutarnji-6",
+      "id": "jutarnji-16",
       "title": "VIDEO Snažan potres pogodio Tursku",
       "summary": "Potres magnitude 5,7 pogodio je u nedjelju ujutro okrug Muradiye u turskoj pokrajini Van, nakon čega su na teren upućene spasilačke i druge nadležne službe, a prema podacima Uprave za katastrofe i izvanredne situacije (AFAD), do objave izvješća zabilježeno je 39 naknadnih podrhtavanja magnitude manj",
       "link": "https://www.jutarnji.hr/vijesti/svijet/video-snazan-potres-pogodio-tursku-15776416",
@@ -1536,7 +2160,7 @@
       "category": "general",
       "xml_category": "svijet",
       "tags": [],
-      "image": "https://media.jutarnji.hr/images/slike/2026/12/20/f_40158316_1280.gif?1797799513"
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/20/f_40158316_1280.gif?1797831278"
     },
     {
       "id": "index-16",
@@ -1563,7 +2187,7 @@
       "image": "https://n1info.hr/media/images/2026/12/20/1797746981_Snimka_zaslona_2026-12-20_070918.width-1200.png"
     },
     {
-      "id": "jutarnji-7",
+      "id": "jutarnji-17",
       "title": "Šok iz Londona: Zalužni podnio ostavku! Namjerava smijeniti Zelenskog?",
       "summary": "Ukrajinski veleposlanik u Velikoj Britaniji Valerij Zalužni podnio je ostavku na tu dužnost bez prethodnih konzultacija s predsjednikom Volodimirom Zelenskim, saznaju lokalni mediji. \"Zalužni ni o čemu takvom nije razgovarao s predsjednikom. Ured predsjednika za to je saznao iz medijskih izvještaja\"",
       "link": "https://www.jutarnji.hr/vijesti/svijet/sok-iz-londona-zaluzni-podnio-ostavku-namjerava-smijeniti-zelenskog-15776415",
@@ -1572,499 +2196,7 @@
       "category": "general",
       "xml_category": "svijet",
       "tags": [],
-      "image": "https://media.jutarnji.hr/images/slike/2026/12/19/f_25375355_1280.jpg?1797799513"
-    },
-    {
-      "id": "al-jazeera-19",
-      "title": "Virat Kohli, Shubman Gill tons guide India to ODI series win over Sri Lanka",
-      "summary": "India lost the opener of the three-match series but bounced back in the next two to clinch victory in style.",
-      "link": "https://www.aljazeera.com/sports/2026/12/20/virat-kohli-shubman-gill-india-sri-lanka-odi-series-win-cricket?traffic_source=rss",
-      "published": "2026-12-20T05:44:55.000Z",
-      "source": "Al Jazeera",
-      "category": "general",
-      "xml_category": "sport",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "bbc-8",
-      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-      "summary": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
-      "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T05:26:43.000Z",
-      "source": "BBC",
-      "category": "ai",
-      "xml_category": "",
-      "tags": [],
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbe6/live/4726de50-fc32-11f1-9af4-f919084a1bc2.jpg"
-    },
-    {
-      "id": "al-jazeera-18",
-      "title": "‘Operation Lame’: Muslims targeted as police in India shoot suspects in leg",
-      "summary": "Police across Uttar Pradesh shoot the accused in &#039;half encounters&#039; as part of a pattern of extrajudicial punishment.",
-      "link": "https://www.aljazeera.com/features/2026/12/20/operation-lame-muslims-targeted-as-police-in-india-shoot-suspects-in-leg?traffic_source=rss",
-      "published": "2026-12-20T05:17:46.000Z",
-      "source": "Al Jazeera",
-      "category": "general",
-      "xml_category": "news",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "al-jazeera-19",
-      "title": "US strike on alleged drug boat in Caribbean kills four",
-      "summary": "The US military has released footage it says is a strike on an alleged drug trafficking boat in the Caribbean.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss",
-      "published": "2026-12-20T04:32:33.000Z",
-      "source": "Al Jazeera",
-      "category": "general",
-      "xml_category": "show types",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "al-jazeera-19",
-      "title": "Australia’s Department of Home Affairs hit by cyberattack",
-      "summary": "Australia’s most powerful government department has come under cyber attack.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
-      "published": "2026-12-20T03:55:02.000Z",
-      "source": "Al Jazeera",
-      "category": "ai",
-      "xml_category": "show types",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "al-jazeera-18",
-      "title": "US Vice President JD Vance jeered at conservative convention",
-      "summary": "When Vance takes the stage at the Turning Point event, young men in the crowd chant &#039;Never Vance&#039; and &#039;End the war&#039;.",
-      "link": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss",
-      "published": "2026-12-20T03:47:48.000Z",
-      "source": "Al Jazeera",
-      "category": "general",
-      "xml_category": "news",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "al-jazeera-19",
-      "title": "Thief robs Brazilian reporter live on air",
-      "summary": "A motorcyclist snatched Brazilian reporter Bruna Carvalho’s phone during a live broadcast in Rio de Janeiro.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/thief-robs-brazilian-reporter-live-on-air?traffic_source=rss",
-      "published": "2026-12-20T03:41:10.000Z",
-      "source": "Al Jazeera",
-      "category": "ai",
-      "xml_category": "show types",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "al-jazeera-18",
-      "title": "5.7 magnitude earthquake hits eastern Turkiye",
-      "summary": "Surveillance footage captured the moment a 5.7 magnitude earthquake struck Turkiye&#039;s Van province Sunday morning.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss",
-      "published": "2026-12-20T03:32:09.000Z",
-      "source": "Al Jazeera",
-      "category": "general",
-      "xml_category": "show types",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "al-jazeera-19",
-      "title": "Brazilian justice reduces sentences for dozens of Bolsonaro’s supporters",
-      "summary": "Supreme Court justice reduces penalties for 100 cases related to the January 2023 storming of Brasilia.",
-      "link": "https://www.aljazeera.com/news/2026/12/20/brazilian-justice-reduces-sentences-for-dozens-of-bolsonaros-supporters?traffic_source=rss",
-      "published": "2026-12-20T03:14:20.000Z",
-      "source": "Al Jazeera",
-      "category": "general",
-      "xml_category": "news",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "al-jazeera-14",
-      "title": "Can a US military aircraft sale to Libya unite its rival forces?",
-      "summary": "Washington’s proposed $6bn package faces deep political divisions and competing foreign interests.",
-      "link": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss",
-      "published": "2026-12-20T02:47:23.000Z",
-      "source": "Al Jazeera",
-      "category": "ai",
-      "xml_category": "news analysis",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "al-jazeera-15",
-      "title": "Dozens injured at Israel’s biggest protest yet against new government",
-      "summary": "Police say 43 officers injured and 45 people arrested as demonstrators light bonfires and block a highway.",
-      "link": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
-      "published": "2026-12-20T02:13:56.000Z",
-      "source": "Al Jazeera",
-      "category": "ai",
-      "xml_category": "news",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "bbc-3",
-      "title": "Serbia seeks international help to investigate factory explosion",
-      "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
-      "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T02:00:53.000Z",
-      "source": "BBC",
-      "category": "general",
-      "xml_category": "",
-      "tags": [],
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg"
-    },
-    {
-      "id": "al-jazeera-16",
-      "title": "13 year old Iranian girl invades pitch to hug favourite player",
-      "summary": "Crowds have cheered a 13-year-old Iranian girl who ran onto a football pitch to hug her favourite player.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/13-year-old-iranian-girl-invades-pitch-to-hug-favourite-player?traffic_source=rss",
-      "published": "2026-12-20T01:41:09.000Z",
-      "source": "Al Jazeera",
-      "category": "general",
-      "xml_category": "show types",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "bbc-18",
-      "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
-      "summary": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
-      "link": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T01:15:27.000Z",
-      "source": "BBC",
-      "category": "ai",
-      "xml_category": "",
-      "tags": [],
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5de/live/a021ad10-fc54-11f1-8101-8da80f172ac3.jpg"
-    },
-    {
-      "id": "al-jazeera-17",
-      "title": "Why are US servicemen leaving the military?",
-      "summary": "A US Airforce pilot, Alejandro Muniz, quit over the war on Iran and he’s far from alone.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss",
-      "published": "2026-12-20T01:12:41.000Z",
-      "source": "Al Jazeera",
-      "category": "general",
-      "xml_category": "show types",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "al-jazeera-18",
-      "title": "Iraqi militias protest government disarmament order",
-      "summary": "Supporters of Iraq’s Kataib Hezbollah rallied in Basra after the government issued a disarmament order.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss",
-      "published": "2026-12-20T01:00:05.000Z",
-      "source": "Al Jazeera",
-      "category": "general",
-      "xml_category": "show types",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "al-jazeera-19",
-      "title": "Jordan executes three men for deadly church attack",
-      "summary": "The men, two Jordanian brothers and their brother-in-law, were sentenced to death in November.",
-      "link": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
-      "published": "2026-12-20T00:54:42.000Z",
-      "source": "Al Jazeera",
-      "category": "general",
-      "xml_category": "news",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "bbc-19",
-      "title": "This family share a home with young offenders - and say it's tougher than regular prison",
-      "summary": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
-      "link": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T00:49:44.000Z",
-      "source": "BBC",
-      "category": "general",
-      "xml_category": "",
-      "tags": [],
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a72/live/442608a0-faf9-11f1-857b-116d6e26972c.png"
-    },
-    {
-      "id": "bbc-13",
-      "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
-      "summary": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot.",
-      "link": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T00:16:54.000Z",
-      "source": "BBC",
-      "category": "general",
-      "xml_category": "",
-      "tags": [],
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d44/live/6839c040-fc04-11f1-857b-116d6e26972c.jpg"
-    },
-    {
-      "id": "al-jazeera-18",
-      "title": "Cuban president warns of ‘Hell on Earth’ if US invades",
-      "summary": "Cuban President Miguel Diaz-Canel says warns that there will be ‘Hell on Earth’ if anyone attacks the island nation.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
-      "published": "2026-12-20T00:05:33.000Z",
-      "source": "Al Jazeera",
-      "category": "general",
-      "xml_category": "show types",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "al-jazeera-19",
-      "title": "Anti-govt protests erupt in Israel",
-      "summary": "Former Israeli prime minister Benjamin Netanyahu addressed thousands of anti-government protesters in Tel Aviv.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
-      "published": "2026-12-20T00:04:24.000Z",
-      "source": "Al Jazeera",
-      "category": "general",
-      "xml_category": "show types",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "al-jazeera-18",
-      "title": "Iran war live: Rubio says no closer to ending conflict, Hormuz flows at 80%",
-      "summary": "Rubio&#039;s comments come as Iran warns of a &#039;greater risk&#039; to US troops if fighting resumes.",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
-      "published": "2026-12-20T00:00:26.000Z",
-      "source": "Al Jazeera",
-      "category": "general",
-      "xml_category": "news",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "al-jazeera-19",
-      "title": "Why has Nigeria’s national power grid crashed again?",
-      "summary": "Electricity cuts hit Africa&#039;s most populous nation and largest oil producer.",
-      "link": "https://www.aljazeera.com/video/inside-story/2026/12/19/why-has-nigerias-national-power-grid-crashed?traffic_source=rss",
-      "published": "2026-12-19T23:48:26.000Z",
-      "source": "Al Jazeera",
-      "category": "ai",
-      "xml_category": "tv shows",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "al-jazeera-18",
-      "title": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
-      "summary": "More than 60 injured after security forces open fire to disperse protesters blocking highways in central Bangladesh.",
-      "link": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss",
-      "published": "2026-12-19T23:46:30.000Z",
-      "source": "Al Jazeera",
-      "category": "general",
-      "xml_category": "news",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "al-jazeera-19",
-      "title": "Iran claims the US is arming dissidents. Is it true?",
-      "summary": "Iran said nearly 500 smuggled weapons have been discovered and seized by the Ministry of Intelligence in the past month.",
-      "link": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss",
-      "published": "2026-12-19T23:44:32.000Z",
-      "source": "Al Jazeera",
-      "category": "ai",
-      "xml_category": "news analysis",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "bbc-17",
-      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-      "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
-      "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T23:05:29.000Z",
-      "source": "BBC",
-      "category": "ai",
-      "xml_category": "",
-      "tags": [],
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg"
-    },
-    {
-      "id": "index-17",
-      "title": "Procurili ruski podaci. Procjenjuje se da je poginulo 720.000 vojnika",
-      "summary": "DO PROSINCA 2026. identificirano je više od 300.000 poginulih ruskih vojnika, no stvaran broj, uključujući nestale, procjenjuje se na 720.000, prema analizi Mediazone i Meduze.",
-      "link": "https://www.index.hr/vijesti/clanak/procurili-ruski-podaci-procjenjuje-se-da-je-poginulo-720000-vojnika/2870779.aspx",
-      "published": "2026-12-19T22:14:00.000Z",
-      "source": "Index",
-      "category": "general",
-      "xml_category": "vijesti",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "al-jazeera-0",
-      "title": "Arsenal vs Manchester United: Premier League – teams, prediction, lineups",
-      "summary": "Man United could spend Christmas at the bottom of the EPL table, but Arsenal manager says rivals will not be relegated.",
-      "link": "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
-      "published": "2026-12-19T22:11:36.000Z",
-      "source": "Al Jazeera",
-      "category": "general",
-      "xml_category": "sport",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "n1-info-19",
-      "title": "Melania Trump komentirala optužbe o povezanosti s Epsteinom",
-      "summary": "Prva dama Melania Trump rekla je da američki zastupnik koji odavno kritizira predsjednika širi \"laži\" nakon što je iznio sumnje da Donald Trump ne žel",
-      "link": "https://n1info.hr/svijet/melania-trump-komentirala-optuzbe-o-povezanosti-s-epsteinom/",
-      "published": "2026-12-19T22:02:15.000Z",
-      "source": "N1 Info",
-      "category": "general",
-      "xml_category": "svijet",
-      "tags": [],
-      "image": "https://n1info.hr/media/images/2026/4/10/1775798276_063_2270624257.width-1200.jpg"
-    },
-    {
-      "id": "al-jazeera-1",
-      "title": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
-      "summary": "Security forces in Bangladesh clashed with supporters of ousted leader Sheikh Hasina at a protest.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
-      "published": "2026-12-19T22:00:39.000Z",
-      "source": "Al Jazeera",
-      "category": "general",
-      "xml_category": "show types",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "index-18",
-      "title": "Kina poziva na stroži nadzor umjetne inteligencije",
-      "summary": "KINESKI ministar vanjskih poslova Wang Yi pozvao je na jači nadzor nad umjetnom inteligencijom i međunarodnu suradnju kako bi se osigurao siguran razvoj tehnologije i spriječili njezini rizici.",
-      "link": "https://www.index.hr/vijesti/clanak/kina-poziva-na-strozi-nadzor-umjetne-inteligencije/2870777.aspx",
-      "published": "2026-12-19T21:58:00.000Z",
-      "source": "Index",
-      "category": "general",
-      "xml_category": "vijesti",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "al-jazeera-2",
-      "title": "Police fire tear gas as anti-government protests sweep France",
-      "summary": "Police fired tear gas and arrested hundreds as anti-government protests swept across France.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
-      "published": "2026-12-19T21:53:46.000Z",
-      "source": "Al Jazeera",
-      "category": "general",
-      "xml_category": "show types",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "index-19",
-      "title": "VIDEO I FOTO Velik prosvjed u Izraelu. Netanyahuove pristaše traže pad nove vlade",
-      "summary": "NETANYAHUOVE pristaše prosvjeduju u Tel Avivu tražeći pad Eisenkotove vlade zbog ovisnosti o arapskim zastupnicima, uz upozorenja na moguće nasilje.",
-      "link": "https://www.index.hr/vijesti/clanak/video-i-foto-velik-prosvjed-u-izraelu-netanyahuove-pristase-traze-pad-nove-vlade/2870774.aspx",
-      "published": "2026-12-19T21:47:00.000Z",
-      "source": "Index",
-      "category": "general",
-      "xml_category": "vijesti",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "jutarnji-8",
-      "title": "Putin više ne može sakriti ono što se događa na ruskoj bojišnici, procurili podaci! Ovo bi mu moglo srušiti veliki plan",
-      "summary": "Rusija svoje gubitke u ratu koji se vodi u Ukrajini nije službeno objavila od rujna 2022. godine i odbacila je neovisne procjene kao nepouzdane, ali podaci koje je prikupila državna statistička agencija Rosstat govore da je rat u Ukrajini najsmrtonosniji sukob za Rusiju još od Drugog svjetskog rata.",
-      "link": "https://www.jutarnji.hr/vijesti/svijet/putin-vise-ne-moze-sakriti-ono-sto-se-dogada-na-ruskoj-bojisnici-procurili-podaci-ovo-bi-mu-moglo-srusiti-veliki-plan-15776385",
-      "published": "2026-12-19T21:44:38.000Z",
-      "source": "Jutarnji",
-      "category": "general",
-      "xml_category": "svijet",
-      "tags": [],
-      "image": "https://media.jutarnji.hr/images/slike/2026/12/19/f_40106256_1280.jpg?1797799513"
-    },
-    {
-      "id": "n1-info-18",
-      "title": "VIDEO / Netanyahuova sjena nad Izraelom: Desni ekstremisti i dalje prosvjeduju",
-      "summary": "Tisuće vladinih oponenata prosvjedovale su u Tel Avivu protiv nove izraelske vlade predvođene premijerom Gadijem Eisenkotom.",
-      "link": "https://n1info.hr/svijet/video-netanyahuova-sjena-nad-izraelom-desni-ekstremisti-i-dalje-prosvjeduju/",
-      "published": "2026-12-19T21:31:39.000Z",
-      "source": "N1 Info",
-      "category": "general",
-      "xml_category": "svijet",
-      "tags": [],
-      "image": "https://n1info.hr/media/images/1797715889_2026-12-19T212037Z_860351266_RC27BPAET4UF_RTRMADP_3_.width-1200.JPG"
-    },
-    {
-      "id": "index-16",
-      "title": "Trump: Pronašli smo iznimno osjetljive dokumente koji moraju ugledati svjetlo dana",
-      "summary": "DONALD Trump najavljuje objavu dokumenata o navodnoj zloupotrebi službi protiv njega, optužujući Baracka Obamu za osmišljavanje afere Russiagate.",
-      "link": "https://www.index.hr/vijesti/clanak/trump-pronasli-smo-iznimno-osjetljive-dokumente-koji-moraju-ugledati-svjetlo-dana/2870773.aspx",
-      "published": "2026-12-19T21:31:00.000Z",
-      "source": "Index",
-      "category": "general",
-      "xml_category": "vijesti",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "n1-info-19",
-      "title": "Kubanski predsjednik nakon Trumpovih prijetnji: \"Bio bi to pakao na zemlji\"",
-      "summary": "Svatko tko bi napao Kubu naišao bi na \"pakao na zemlji\", upozorio je kubanski predsjednik Miguel Díaz-Canel, dan nakon prijetnji američkog predsjednik",
-      "link": "https://n1info.hr/svijet/kubanski-predsjednik-nakon-trumpovih-prijetnji-bio-bi-to-pakao-na-zemlji/",
-      "published": "2026-12-19T21:22:52.000Z",
-      "source": "N1 Info",
-      "category": "politika",
-      "xml_category": "svijet",
-      "tags": [],
-      "image": "https://n1info.hr/media/images/2026/1/1768153909_000_92BX99E.width-1200.jpg"
-    },
-    {
-      "id": "n1-info-19",
-      "title": "Policija koristila suzavac pa uhitila stotine ljudi na protuvladinim prosvjedima u Francuskoj",
-      "summary": "Policija je uhitila stotine ljudi te je upotrijebila suzavac u pokušaju da suzbije prosvjede zbog visokih troškova života koji su se proširili diljem",
-      "link": "https://n1info.hr/svijet/policija-koristila-suzavac-pa-uhitila-stotine-ljudi-na-protuvladinim-prosvjedima-u-francuskoj/",
-      "published": "2026-12-19T21:14:19.000Z",
-      "source": "N1 Info",
-      "category": "general",
-      "xml_category": "svijet",
-      "tags": [],
-      "image": "https://n1info.hr/media/images/1797714762_2026-12-19T160416Z_2065008929_RC23BPATZPGI_RTRMADP_3.width-1200.JPG"
-    },
-    {
-      "id": "al-jazeera-3",
-      "title": "Three survivors rescued after US boat strike in Pacific",
-      "summary": "Three survivors rescued after US military strike on vessel allegedly linked to drug trafficking in Pacific waters.",
-      "link": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
-      "published": "2026-12-19T21:10:29.000Z",
-      "source": "Al Jazeera",
-      "category": "general",
-      "xml_category": "news",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "index-17",
-      "title": "Avion Air Francea okrenuo se usred Atlantika zbog alarma u teretnom prostoru",
-      "summary": "LET AIR Francea od Pariza do Miamija s 293 putnika preusmjeren je na Island zbog alarma u teretnom prostoru. Zrakoplov je sigurno sletio, a putnici će biti vraćeni u Pariz zamjenskim letom.",
-      "link": "https://www.index.hr/vijesti/clanak/avion-air-francea-okrenuo-se-usred-atlantika-zbog-alarma-u-teretnom-prostoru/2870768.aspx",
-      "published": "2026-12-19T21:08:00.000Z",
-      "source": "Index",
-      "category": "ai",
-      "xml_category": "vijesti",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "index-18",
-      "title": "Veliko nevrijeme stiže u SAD uoči Božića, moglo bi poremetiti milijune putovanja",
-      "summary": "SNAŽNO nevrijeme uoči Božića moglo bi poremetiti milijune putovanja u SAD-u zbog snijega, kiše i vjetra koji prijete većem dijelu zemlje.",
-      "link": "https://www.index.hr/vijesti/clanak/veliko-nevrijeme-stize-u-sad-uoci-bozica-moglo-bi-poremetiti-milijune-putovanja/2870769.aspx",
-      "published": "2026-12-19T21:02:00.000Z",
-      "source": "Index",
-      "category": "general",
-      "xml_category": "vijesti",
-      "tags": [],
-      "image": null
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/19/f_25375355_1280.jpg?1797831278"
     }
   ]
 }
