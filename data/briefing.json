@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T10:33:15.925Z",
-  "date_hr": "Nedjelja, 20. prosinca 2026.",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T06:02:06.291Z",
+  "date_hr": "Ponedjeljak, 21. prosinca 2026.",
   "weather": {
-    "icon": "🌧️",
-    "summary": "9–17°C, lagana kiša · 0.8 mm",
+    "icon": "🌦️",
+    "summary": "9–11°C, pljuskovi · 4.7 mm",
     "alerts": []
   },
   "fuel": {
-    "current_date": "20.12.2026",
+    "current_date": "21.12.2026",
     "eurodiesel": [
       {
         "company": "Adria Oil",
@@ -63,36 +63,46 @@
     "upcoming_premium": null
   },
   "market": {
-    "updated_at": "2026-12-20T10:33:15.925Z",
-    "btc_usd": 46354,
-    "btc_eur": 43449,
-    "btc_change_24h": -1.34,
-    "usd_eur": 0.9356
+    "updated_at": "2026-12-21T06:02:06.291Z",
+    "btc_usd": 45734,
+    "btc_eur": 42799,
+    "btc_change_24h": -1.55,
+    "usd_eur": 0.9361
   },
   "ai_news": [
     {
-      "title": "Anthropic ima četiri puta manje korisnika od OpenAI-a, ali ostvaruje znatno veće prihode",
-      "link": "https://www.bug.hr/biznis/anthropic-ima-cetiri-puta-manje-korisnika-od-openai-a-ali-ostvaruje-znatno-vece-65313",
-      "source": "Bug.hr"
+      "title": "Nvidia joins the backlash over Anthropic’s research block, and Musk agrees",
+      "link": "https://thenextweb.com/news/nvidia-anthropic-research-block-musk-no-claude-licence",
+      "source": "The Next Web"
     },
     {
-      "title": "Google predstavio Gemini Helium",
-      "link": "https://www.bug.hr/umjetna-inteligencija/google-predstavio-gemini-helium-65312",
-      "source": "Bug.hr"
+      "title": "Anthropic’s next Opus will refuse pretraining research, and critics object",
+      "link": "https://thenextweb.com/news/anthropic-claude-pretraining-research-block-next-opus",
+      "source": "The Next Web"
     },
     {
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "source": "TechCrunch AI"
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "source": "The Verge"
+    },
+    {
+      "title": "Sony, Warner, Universal and T-Series join fight over OpenAI’s India ruling",
+      "link": "https://thenextweb.com/news/music-labels-openai-india-copyright-ani-appeal",
+      "source": "The Next Web"
+    },
+    {
+      "title": "Claude’s quick write lets you dictate into almost any app on your computer",
+      "link": "https://thenextweb.com/news/claude-quick-write-dictation-live-translation",
+      "source": "The Next Web"
     }
   ],
   "micro_tips": {
     "vscode": {
-      "tip": "Peek Definition bez napuštanja fajla",
-      "keys": "Alt+F12"
+      "tip": "Dupliciraj trenutnu liniju ispod",
+      "keys": "Shift+Alt+↓"
     },
-    "sql": "EXPLAIN ANALYZE prikazuje stvarne vs procijenjene redove — ključno za tuning",
-    "oracle": "CONNECT BY LEVEL <= n generira broj redova bez pomoćne tablice",
-    "regex": "[^\\n]* svaki znak osim newline — dohvati cijelu liniju bez dotall flaga"
+    "sql": "Partial index s WHERE klauzulom smanjuje veličinu i ubrzava specifična filtriranja",
+    "oracle": "LISTAGG(col, ',') WITHIN GROUP (ORDER BY col) konkatenira u jedan string",
+    "regex": "(?<ime>\\d{4}) named group — referenciraj s \\k<ime> ili $<ime> u replace"
   }
 }
