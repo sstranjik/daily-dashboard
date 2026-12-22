@@ -1,16 +1,20 @@
 {
   "version": 2,
   "date": "2026-12-22",
-  "generated_at": "2026-12-22T06:02:12.245Z",
+  "generated_at": "2026-12-22T12:22:09.076Z",
   "date_hr": "Utorak, 22. prosinca 2026.",
   "weather": {
     "icon": "🌦️",
-    "summary": "6–10°C, pljuskovi · 2 mm",
+    "summary": "7–10°C, pljuskovi · 2.5 mm",
     "alerts": []
   },
   "fuel": {
     "current_date": "22.12.2026",
     "eurodiesel": [
+      {
+        "company": "Adria Oil",
+        "price": 1.67
+      },
       {
         "company": "Coral Croatia",
         "price": 1.67
@@ -30,10 +34,6 @@
       {
         "company": "Tifon",
         "price": 1.67
-      },
-      {
-        "company": "Adria Oil",
-        "price": 1.7
       }
     ],
     "premium_eurodiesel": [
@@ -63,10 +63,10 @@
     "upcoming_premium": null
   },
   "market": {
-    "updated_at": "2026-12-22T06:02:12.245Z",
-    "btc_usd": 44748,
-    "btc_eur": 41872,
-    "btc_change_24h": -2.14,
+    "updated_at": "2026-12-22T12:22:09.076Z",
+    "btc_usd": 45418,
+    "btc_eur": 42444,
+    "btc_change_24h": 0.97,
     "usd_eur": 0.9346
   },
   "ai_news": [
