@@ -1,61 +1,61 @@
 {
   "version": 2,
-  "date": "2026-12-21",
-  "generated_at": "2026-12-21T12:32:14.323Z",
-  "date_hr": "Ponedjeljak, 21. prosinca 2026.",
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T06:02:12.245Z",
+  "date_hr": "Utorak, 22. prosinca 2026.",
   "weather": {
     "icon": "🌦️",
-    "summary": "9–11°C, pljuskovi · 5.2 mm",
+    "summary": "6–10°C, pljuskovi · 2 mm",
     "alerts": []
   },
   "fuel": {
-    "current_date": "21.12.2026",
+    "current_date": "22.12.2026",
     "eurodiesel": [
       {
-        "company": "Adria Oil",
-        "price": 1.7
-      },
-      {
         "company": "Coral Croatia",
-        "price": 1.7
+        "price": 1.67
       },
       {
         "company": "INA",
-        "price": 1.7
+        "price": 1.67
       },
       {
         "company": "LUKOIL Croatia",
-        "price": 1.7
+        "price": 1.67
       },
       {
         "company": "Petrol",
-        "price": 1.7
+        "price": 1.67
       },
       {
         "company": "Tifon",
+        "price": 1.67
+      },
+      {
+        "company": "Adria Oil",
         "price": 1.7
       }
     ],
     "premium_eurodiesel": [
       {
         "company": "LUKOIL Croatia",
-        "price": 1.86
+        "price": 1.83
       },
       {
         "company": "INA",
-        "price": 1.95
+        "price": 1.92
       },
       {
         "company": "Petrol",
-        "price": 1.95
+        "price": 1.92
       },
       {
         "company": "Tifon",
-        "price": 1.95
+        "price": 1.92
       },
       {
         "company": "Coral Croatia",
-        "price": 2.06
+        "price": 2.03
       }
     ],
     "upcoming_date": null,
@@ -63,46 +63,46 @@
     "upcoming_premium": null
   },
   "market": {
-    "updated_at": "2026-12-21T12:32:14.323Z",
-    "btc_usd": 45004,
-    "btc_eur": 42025,
-    "btc_change_24h": -3.26,
-    "usd_eur": 0.9361
+    "updated_at": "2026-12-22T06:02:12.245Z",
+    "btc_usd": 44748,
+    "btc_eur": 41872,
+    "btc_change_24h": -2.14,
+    "usd_eur": 0.9346
   },
   "ai_news": [
     {
-      "title": "Nvidia joins the backlash over Anthropic’s research block, and Musk agrees",
-      "link": "https://thenextweb.com/news/nvidia-anthropic-research-block-musk-no-claude-licence",
+      "title": "Early Opus 5.6 got 19 AI agents to block a code change its user approved",
+      "link": "https://thenextweb.com/news/opus-5-6-system-card-ai-agents-blocked-code-merge",
       "source": "The Next Web"
     },
     {
-      "title": "Anthropic’s next Opus will refuse pretraining research, and critics object",
-      "link": "https://thenextweb.com/news/anthropic-claude-pretraining-research-block-next-opus",
+      "title": "OpenAI’s GPT-6.2 Cyber can find and patch flaws without source code",
+      "link": "https://thenextweb.com/news/openai-gpt-6-2-cyber-binary-patching-daybreak",
       "source": "The Next Web"
     },
     {
-      "title": "Trebali su optimizirati čip, a umjesto toga organizirali su vjenčanje. OpenAI ih je morao zaustaviti",
-      "link": "https://www.tportal.hr/tehno/clanak/trebali-su-optimizirati-cip-a-umjesto-toga-organizirali-su-vjencanje-openai-ih-je-morao-zaustaviti-20261221",
-      "source": "Tportal"
+      "title": "Anthropic faces antitrust questions over Claude’s pretraining block",
+      "link": "https://thenextweb.com/news/anthropic-claude-research-block-antitrust-caffarra-lecun",
+      "source": "The Next Web"
     },
     {
-      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-      "source": "The Verge"
+      "title": "OpenAI opens its unreleased GPT-Ada model to select partners via Voyager",
+      "link": "https://thenextweb.com/news/openai-voyager-gpt-ada-unreleased-model-partners-axios",
+      "source": "The Next Web"
     },
     {
-      "title": "Sony, Warner, Universal and T-Series join fight over OpenAI’s India ruling",
-      "link": "https://thenextweb.com/news/music-labels-openai-india-copyright-ani-appeal",
+      "title": "Anthropic offers up to $485,000 as Big Tech hires energy traders for AI",
+      "link": "https://thenextweb.com/news/big-tech-energy-traders-anthropic-485000-ai-data-centres",
       "source": "The Next Web"
     }
   ],
   "micro_tips": {
     "vscode": {
-      "tip": "Dupliciraj trenutnu liniju ispod",
-      "keys": "Shift+Alt+↓"
+      "tip": "Obriši cijelu liniju odjednom",
+      "keys": "Ctrl+Shift+K"
     },
-    "sql": "Partial index s WHERE klauzulom smanjuje veličinu i ubrzava specifična filtriranja",
-    "oracle": "LISTAGG(col, ',') WITHIN GROUP (ORDER BY col) konkatenira u jedan string",
-    "regex": "(?<ime>\\d{4}) named group — referenciraj s \\k<ime> ili $<ime> u replace"
+    "sql": "GROUP BY s ROLLUP za subtotale u jednom prolasku: GROUP BY ROLLUP(god, mj)",
+    "oracle": "TRUNC(datum_kolona) = TRUNC(SYSDATE) koristi B-tree index na datumskoj koloni",
+    "regex": "\\d{4}-\\d{2}-\\d{2} ISO datum pattern; za validaciju zatvori s ^...$"
   }
 }
