@@ -1,10 +1,6 @@
 {
-  "generated_at": "2026-12-21T21:53:12.687Z",
+  "generated_at": "2026-12-22T06:01:23.519Z",
   "stats": {
-    "Mochvara": {
-      "ok": true,
-      "count": 0
-    },
     "muzika.hr": {
       "ok": true,
       "count": 25
@@ -13,55 +9,44 @@
       "ok": true,
       "count": 0
     },
+    "Gavella": {
+      "ok": true,
+      "count": 46
+    },
+    "Mochvara": {
+      "ok": true,
+      "count": 14
+    },
     "Tvornica": {
       "ok": true,
       "count": 1
     },
-    "Gavella": {
+    "ZeKaeM": {
       "ok": true,
-      "count": 46
+      "count": 1
     },
     "Komedija": {
       "ok": true,
       "count": 0
     },
-    "HNK Zagreb": {
+    "Pogon": {
       "ok": true,
-      "count": 112
+      "count": 0
     },
     "Kerempuh": {
-      "ok": false,
-      "error": "fetch failed"
-    },
-    "ZeKaeM": {
-      "ok": false,
-      "error": "fetch failed"
-    },
-    "Pogon": {
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true,
+      "count": 0
     },
     "Trešnja": {
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true,
+      "count": 0
+    },
+    "HNK Zagreb": {
+      "ok": true,
+      "count": 111
     }
   },
   "concerts": [
-    {
-      "id": "523b851c6a",
-      "title": "Avant-garde electronics / experimental post-punk koncert: UREDDA Ponedjeljak 7.12.2026.",
-      "venue": "Mochvara",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "concert",
-      "date_iso": "2026-12-07T00:00:00",
-      "date_display": "pon, 07. 12. 2026.",
-      "time": null,
-      "link": "https://mochvara.hr/event-detail/6ae49c646c0eb3a51ad503d1/",
-      "source": "Mochvara",
-      "is_new": false,
-      "first_seen": "2026-10-30T14:01:22.563Z"
-    },
     {
       "id": "c5bd880b8e",
       "title": "Solisti Opernog studija i stipendisti Opere HNK-a u Zagrebu Advent s Operom HNK-a u Zagrebu",
@@ -1638,6 +1623,21 @@
       "first_seen": "2026-12-04T22:50:05.184Z"
     },
     {
+      "id": "2606770f20",
+      "title": "Balkan rock",
+      "venue": "Mochvara",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "concert",
+      "date_iso": "2027-01-15T22:00:00",
+      "date_display": "pet, 15. 01. 2027.",
+      "time": "22:00",
+      "link": "https://mochvara.hr/event-detail/6b29203ac3256823a025ad7b/",
+      "source": "Mochvara",
+      "is_new": true,
+      "first_seen": "2026-12-22T06:01:23.519Z"
+    },
+    {
       "id": "a277682c45",
       "title": "Razgled kazališta 166 sezona iza kulisa",
       "venue": "HNK Zagreb",
@@ -2749,36 +2749,6 @@
     }
   ],
   "theater": [
-    {
-      "id": "20b6d98b4f",
-      "title": "Sigurna kuća",
-      "venue": "Gavella",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "theater",
-      "date_iso": "2026-12-07T00:00:00",
-      "date_display": "pon, 07. 12. 2026.",
-      "time": null,
-      "link": "https://www.gavella.hr/predstave/aktualne-predstave/sigurna-kuca",
-      "source": "Gavella",
-      "is_new": false,
-      "first_seen": "2026-10-20T10:31:32.662Z"
-    },
-    {
-      "id": "4cc2d2076d",
-      "title": "Hirošima, ljubavi moja",
-      "venue": "Gavella",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "theater",
-      "date_iso": "2026-12-07T00:00:00",
-      "date_display": "pon, 07. 12. 2026.",
-      "time": null,
-      "link": "https://www.gavella.hr/predstave/hirosima-ljubavi-moja",
-      "source": "Gavella",
-      "is_new": false,
-      "first_seen": "2026-11-05T20:01:16.021Z"
-    },
     {
       "id": "784732f89d",
       "title": "Sigurna kuća",
@@ -4537,5 +4507,5 @@
       "first_seen": "2026-12-19T22:46:21.619Z"
     }
   ],
-  "new_count": 3
+  "new_count": 4
 }
