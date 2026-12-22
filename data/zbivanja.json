@@ -1,7 +1,11 @@
 {
-  "generated_at": "2026-12-22T18:01:27.219Z",
+  "generated_at": "2026-12-22T19:01:24.802Z",
   "stats": {
     "Mochvara": {
+      "ok": true,
+      "count": 14
+    },
+    "Lisinski": {
       "ok": true,
       "count": 0
     },
@@ -9,59 +13,40 @@
       "ok": true,
       "count": 25
     },
+    "Tvornica": {
+      "ok": true,
+      "count": 1
+    },
     "Gavella": {
       "ok": true,
       "count": 46
+    },
+    "ZeKaeM": {
+      "ok": true,
+      "count": 1
     },
     "Komedija": {
       "ok": true,
       "count": 0
     },
-    "Lisinski": {
-      "ok": true,
-      "count": 0
-    },
-    "Tvornica": {
-      "ok": true,
-      "count": 1
-    },
     "HNK Zagreb": {
       "ok": true,
       "count": 111
     },
-    "Trešnja": {
-      "ok": false,
-      "error": "fetch failed"
-    },
     "Kerempuh": {
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true,
+      "count": 0
+    },
+    "Trešnja": {
+      "ok": true,
+      "count": 0
     },
     "Pogon": {
-      "ok": false,
-      "error": "fetch failed"
-    },
-    "ZeKaeM": {
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true,
+      "count": 0
     }
   },
   "concerts": [
-    {
-      "id": "c5bd880b8e",
-      "title": "Solisti Opernog studija i stipendisti Opere HNK-a u Zagrebu Advent s Operom HNK-a u Zagrebu",
-      "venue": "HNK Zagreb",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "concert",
-      "date_iso": "2026-12-07T19:00:00",
-      "date_display": "pon, 07. 12. 2026.",
-      "time": "19:00",
-      "link": "https://hnk.hr/hr/opera/predstave/advent-s-operom-hnk-u-zagrebu/#07.12.19.00",
-      "source": "HNK Zagreb",
-      "is_new": false,
-      "first_seen": "2026-11-30T09:01:26.863Z"
-    },
     {
       "id": "5276d4ea0d",
       "title": "Petar Iljič Čajkovski — Rudolf Nurejev Orašar U prodaji na hnk.hr od 25.listopada 2026. od 10 sati",
