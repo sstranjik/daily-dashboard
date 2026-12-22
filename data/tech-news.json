@@ -1,9 +1,93 @@
 {
-  "last_updated": "2026-12-22T13:04:39.602Z",
+  "last_updated": "2026-12-22T14:01:28.363Z",
   "source_count": 11,
   "items": [
     {
+      "id": "techcrunch-ai-0",
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+      "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "published": "2026-12-22T13:33:18.000Z",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "xml_category": "ai",
+      "tags": [],
+      "image": null
+    },
+    {
       "id": "the-next-web-0",
+      "title": "Ivanti pulls its helpdesk cloud offline after an AI-driven ARTEX attack",
+      "summary": "Ivanti has shut down its entire cloud-hosted IT service management platform after an AI-driven attack. The hackers got into a database of credentials that customers kept in the helpdesk software. Some of those credentials have since turned up inside customers’ own systems. The attack came from autom",
+      "link": "https://thenextweb.com/news/ivanti-itsm-cloud-offline-ai-attack-response-firms",
+      "published": "2026-12-22T13:30:50.000Z",
+      "source": "The Next Web",
+      "category": "ai",
+      "xml_category": "security",
+      "tags": [],
+      "image": "https://media.thenextweb.com/2026/10/server-rack-patch-cables-green-light.avif"
+    },
+    {
+      "id": "the-verge-0",
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mik",
+      "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "published": "2026-12-22T13:27:18.000Z",
+      "source": "The Verge",
+      "category": "ai",
+      "xml_category": "[object object]",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "the-next-web-1",
+      "title": "SAP moves to buy French AI planning startup Pigment in a reported €3bn deal",
+      "summary": "SAP has entered exclusive talks to buy Pigment, a Paris startup that makes AI software for business planning. The German software maker announced the plan in a statement on Tuesday, without giving the price. It expects the deal to close in the first half of 2027. SAP will pay about €3bn ($3.2bn), th",
+      "link": "https://thenextweb.com/news/sap-pigment-acquisition-exclusive-talks-3bn",
+      "published": "2026-12-22T13:21:00.000Z",
+      "source": "The Next Web",
+      "category": "ai",
+      "xml_category": "merge and acquisition",
+      "tags": [],
+      "image": "https://media.thenextweb.com/2026/12/christian-klein-sap-ceo-black-hoodie-portrait.avif"
+    },
+    {
+      "id": "tportal-0",
+      "title": "Godinama je pokušavao sustići Nvidiju, a sada mu se u Kini otvorila prilika života",
+      "summary": "Američki Intel ugovorio je velike kupnje s kineskim klijentima za nove čipove za umjetnu inteligenciju, iskoristivši priliku koju su mu u drugom po veličini svjetskom gospodarstvu otvorile nevolje konkurenta Nvidije, rekla su za Reuters tri neimenovana izvora",
+      "link": "https://www.tportal.hr/tehno/clanak/godinama-je-pokusavao-sustici-nvidiju-a-sada-mu-se-u-kini-otvorila-prilika-zivota-20261222",
+      "published": "2026-12-22T13:16:00.000Z",
+      "source": "Tportal",
+      "category": "general",
+      "xml_category": "tech",
+      "tags": [],
+      "image": "https://www.tportal.hr/media/thumbnail/500x300/2847009.jpeg?cropId=0"
+    },
+    {
+      "id": "the-next-web-2",
+      "title": "SpaceX catches Starship’s booster on Flight 16 after four misses this year",
+      "summary": "SpaceX has caught a Starship Super Heavy booster with its launch tower for the first time since the rocket moved to its third version. The catch came about six and a half minutes into Starship’s 16th test flight on Monday, Ars Technica reported. The upper stage is still in orbit, and SpaceX plans to",
+      "link": "https://thenextweb.com/news/starship-flight-16-booster-catch-ship-tuesday-operational",
+      "published": "2026-12-22T13:12:03.000Z",
+      "source": "The Next Web",
+      "category": "space",
+      "xml_category": "spacex",
+      "tags": [],
+      "image": "https://media.thenextweb.com/2026/12/starship-upper-stage-engine-test-night.avif"
+    },
+    {
+      "id": "the-verge-1",
+      "title": "Xbox is down, stopping users from signing in and playing games",
+      "summary": "Xbox Live is currently experiencing a \"major\" outage that's leaving players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue is impacting users globally. According",
+      "link": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+      "published": "2026-12-22T13:07:33.000Z",
+      "source": "The Verge",
+      "category": "general",
+      "xml_category": "[object object]",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "the-next-web-3",
       "title": "Anthropic says its AI speed limit worked, but Axios sources call it hollow",
       "summary": "Anthropic says its first “speed limit” on AI building AI largely worked. For 14 days, staff used its newest internal model, Model 8, almost only for safety work. They largely kept it away from research that makes future models more capable. The company published the results in a blog post on Monday.",
       "link": "https://thenextweb.com/news/anthropic-ai-speed-limit-model-8-pilot-axios-hollow",
@@ -15,7 +99,19 @@
       "image": "https://media.thenextweb.com/2026/11/anthropic-logo-screen-silhouettes-black-white.avif"
     },
     {
-      "id": "the-verge-0",
+      "id": "the-next-web-4",
+      "title": "AutoInference launches TokCAN, a sovereign Canadian token factory",
+      "summary": "AutoInference launched TokCAN, a sovereign Canadian token factory. TokCAN gives individuals, startups, companies, nonprofits, researchers and public institutions API access to frontier-class AI models. A Canadian company serves them on GPUs in Canada, with zero data retention. Most Canadian organiza",
+      "link": "https://thenextweb.com/news/autoinference-tokcan-sovereign-canadian-token-factory",
+      "published": "2026-12-22T13:00:04.000Z",
+      "source": "The Next Web",
+      "category": "general",
+      "xml_category": "contributed",
+      "tags": [],
+      "image": "https://media.thenextweb.com/2026/12/autoinference-founders-deval-pandya-john-willes-marshall-wang.avif"
+    },
+    {
+      "id": "the-verge-2",
       "title": "The Arc browser is dead. It’s also everywhere",
       "summary": "There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development. First, it was a beloved browser with a dedicated group of fans who cared deeply about the product and the folks at The Browser Company ",
       "link": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
@@ -27,7 +123,7 @@
       "image": null
     },
     {
-      "id": "the-next-web-1",
+      "id": "the-next-web-5",
       "title": "China threatens countermeasures as allies join backlash to US chip curbs",
       "summary": "China has threatened countermeasures against the US chip curbs that Congress sent to President Donald Trump on Monday. Europe and Japan objected too. That sets Washington against its biggest rival and two close allies at once, The New York Times reported. China’s commerce ministry said on Tuesday th",
       "link": "https://thenextweb.com/news/us-chip-curbs-china-eu-japan-asml-backlash",
@@ -39,7 +135,7 @@
       "image": "https://media.thenextweb.com/2026/12/asml-campus-veldhoven-logo-tower.avif"
     },
     {
-      "id": "tportal-0",
+      "id": "tportal-1",
       "title": "Hrvatska inovacija nagrađena zlatom na Tajvanu",
       "summary": "Hrvatski znanstvenici i IT stručnjaci razvijaju tehnologiju koja bi uz pomoć umjetne inteligencije mogla procijeniti koliko pravilno izvodimo određeni pokret, objasniti gdje griješimo i predložiti kako poboljšati izvedbu. Njihova inovacija MOVE Model osvojila je zlatnu medalju na međunarodnom sajmu ",
       "link": "https://www.tportal.hr/tehno/clanak/hrvatska-inovacija-nagradena-zlatom-na-tajvanu-20261222",
@@ -51,7 +147,7 @@
       "image": "https://www.tportal.hr/media/thumbnail/500x300/2846960.jpeg?cropId=0"
     },
     {
-      "id": "the-verge-1",
+      "id": "the-verge-3",
       "title": "The danger in Surprise",
       "summary": "Cali Overs was on a school bus when she learned a detention center was coming to town. Overs, then a senior at Dysart High School, and her classmates in Surprise, Arizona, were on their way to a statewide student council conference in late January when the news broke. The Department of Homeland Secu",
       "link": "https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse",
@@ -87,7 +183,7 @@
       "image": "https://www.bug.hr/img/samsungovi-novi-pametni-satovi-vise-nece-imati-oled-zaslon_BLjmEK.jpg"
     },
     {
-      "id": "the-next-web-2",
+      "id": "the-next-web-6",
       "title": "Turning recorded events into estimates: mathematical models explained",
       "summary": "Recorded activity is an incomplete basis for personalization. It shows what happened but often misses how earlier events continue to influence the system and alter the effect of each new input. For instance, two batteries can operate for the same number of hours and retain different charge levels. S",
       "link": "https://thenextweb.com/news/mathematical-models-recorded-events-estimates",
@@ -99,7 +195,7 @@
       "image": "https://media.thenextweb.com/2026/12/furkan-kaya-lightweight-founder-portrait.avif"
     },
     {
-      "id": "the-verge-2",
+      "id": "the-verge-4",
       "title": "The smart home in 2026 was all talk",
       "summary": "Most mornings, when I say \"Alexa, make me a coffee grande,\" my smart Bosch espresso machine brews the Americano-style beverage without a problem. But once in a while, Alexa responds, \"I'd love to, but I'm fresh out of arms and a coffee maker,\" or shows me an AI-generated image of a coffee grinder. T",
       "link": "https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk",
@@ -135,7 +231,7 @@
       "image": "https://www.bug.hr/img/hakom-uvodi-stroza-pravila-za-telekome-i-vecu-zastitu-korisnika_ljaAsc.jpg"
     },
     {
-      "id": "tportal-1",
+      "id": "tportal-2",
       "title": "Mijenja se krvna slika hrvatskog IT-a: Programeri sve manje traženi, a za jednom strukom raste potražnja",
       "summary": "Godinama su se poslodavci otimali za programere, a danas se i hrvatski IT sektor suočava s promjenama koje donosi sve šira primjena umjetne inteligencije. Programeri su u godinu dana pali s 15. na 24. mjesto ljestvice najtraženijih zanimanja, no istodobno raste potražnja za stručnjacima za kiberneti",
       "link": "https://www.tportal.hr/tehno/clanak/mijenja-se-krvna-slika-hrvatskog-it-a-programeri-sve-manje-trazeni-a-za-jednom-strukom-raste-potraznja-20261222",
@@ -147,7 +243,7 @@
       "image": "https://www.tportal.hr/media/thumbnail/500x300/2775247.jpeg?cropId=0"
     },
     {
-      "id": "tportal-2",
+      "id": "tportal-3",
       "title": "Plaćamo li digitalne usluge osobnim podacima? Italija krenula na Google, TikTok i Spotify",
       "summary": "Italija je proširila istragu o neplaćenom porezu na dodanu vrijednost (PDV) na Spotify, TikTok i Google, a spor bi mogao imati dalekosežne posljedice za poslovne modele velikih tehnoloških kompanija, doznaje Reuters od osoba upoznatih sa slučajem",
       "link": "https://www.tportal.hr/tehno/clanak/placamo-li-digitalne-usluge-osobnim-podacima-italija-krenula-na-google-tiktok-i-spotify-20261222",
@@ -159,7 +255,7 @@
       "image": "https://www.tportal.hr/media/thumbnail/500x300/2824620.jpeg?cropId=0"
     },
     {
-      "id": "tportal-3",
+      "id": "tportal-4",
       "title": "Lav je kralj životinja, ali jedan se predator pokazao daleko strašnijim",
       "summary": "Što će prije natjerati zebru, žirafu ili leoparda da pobjegnu s pojilišta – režanje lava, pucanj iz puške ili običan ljudski razgovor? Znanstvenici su u južnoafričkoj savani proveli više od četiri tisuće pokusa i ustanovili da životinje dvostruko češće bježe kada začuju ljudski glas nego kada čuju l",
       "link": "https://www.tportal.hr/tehno/clanak/lav-je-kralj-zivotinja-ali-jedan-se-predator-pokazao-daleko-strasnijim-20261222",
@@ -183,7 +279,7 @@
       "image": "https://www.bug.hr/img/kineski-robot-umalo-pobijedio-svjetskog-prvaka-u-badmintonu-ima-samo-jednu_t4fr7G.jpg"
     },
     {
-      "id": "the-verge-3",
+      "id": "the-verge-5",
       "title": "Meta Muses can now talk to each other",
       "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange informatio",
       "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
@@ -207,7 +303,7 @@
       "image": "https://www.bug.hr/img/provaljeno-u-sustave-muzikera-ugrozeni-osobni-podaci-kupaca_LGqUaP.png"
     },
     {
-      "id": "tportal-4",
+      "id": "tportal-5",
       "title": "Milijuni djece postali suvlasnici Muskova SpaceX-a, ali dio roditelja ima ozbiljne dvojbe",
       "summary": "Svako dijete dobilo je dvije dionice SpaceX-a ukupne vrijednosti oko 300 dolara. Donacije su dio američkog programa porezno povlaštenih investicijskih računa za djecu, koji među roditeljima izaziva i određene dvojbe",
       "link": "https://www.tportal.hr/tehno/clanak/milijuni-djece-postali-suvlasnici-muskova-spacex-a-ali-dio-roditelja-ima-ozbiljne-dvojbe-20261222",
@@ -219,7 +315,7 @@
       "image": "https://www.tportal.hr/media/thumbnail/500x300/2846785.jpeg?cropId=0"
     },
     {
-      "id": "tportal-5",
+      "id": "tportal-6",
       "title": "Zagrebački startup privukao investiciju od 1,5 milijuna eura",
       "summary": "Zagrebački tehnološki startup PropsMadness prikupio je 1,5 milijuna eura u prvoj rundi institucionalnog financiranja koju su zajednički predvodili fondovi rizičnog kapitala South Central Ventures i Fil Rouge Capital. Tvrtka koja razvija platformu za sportsku analitiku većinu pretplatnika ima u SAD-u",
       "link": "https://www.tportal.hr/tehno/clanak/zagrebacki-startup-privukao-investiciju-od-1-5-milijuna-eura-vecina-pretplatnika-dolazi-mu-iz-sad-a-20261222",
@@ -231,7 +327,7 @@
       "image": "https://www.tportal.hr/media/thumbnail/500x300/2846868.jpeg?cropId=0"
     },
     {
-      "id": "tportal-6",
+      "id": "tportal-7",
       "title": "Vodeći Googleov stručnjak dao otkaz i upozorio na &#039;AI Černobil&#039;: &#039;Industrija radi nešto rizično&#039;",
       "summary": "Neel Nanda je zabrinut kako AI industrija razvija tehnologiju prebrzo, pa će njezini modeli nadmašiti postojeće sigurnosne mehanizme i dovesti do opasnih sustava",
       "link": "https://www.tportal.hr/tehno/clanak/vodeci-googleov-strucnjak-dao-otkaz-i-upozorio-na-ai-cernobil-industrija-radi-nesto-rizicno-20261222",
@@ -255,7 +351,7 @@
       "image": "https://www.bug.hr/img/njemacka-tvrtka-razvija-kompaktni-linux-tablet-s-nadogradivim-procesorom-i_g-1sYl.png"
     },
     {
-      "id": "tportal-7",
+      "id": "tportal-8",
       "title": "Stižu novi modeli Anthropica i OpenAI-ja. Fokus je na sigurnosti i usporavanju razvoja",
       "summary": "OpenAI je lansirao model za pronalaženje sigurnosnih propusta, a Anthropic je najavio kako će njihov sljedeći model blokirati pomoć pri obuci drugih modela",
       "link": "https://www.tportal.hr/tehno/clanak/stizu-novi-modeli-anthropica-i-openai-ja-fokus-je-na-sigurnosti-i-usporavanju-razvoja-20261222",
@@ -327,7 +423,7 @@
       "image": "https://mreza.bug.hr/img/americki-chatbotovi-16-puta-posjeceniji-od-kineskih_Wg_Vwl.jpg"
     },
     {
-      "id": "tportal-8",
+      "id": "tportal-9",
       "title": "AI spušta ljestvicu za hakere: Ono što su nekad mogle samo države sada je dostupno gotovo svima",
       "summary": "Umjetna inteligencija omogućuje izvođenje kibernetičkih napada brže, jednostavnije i uz manje ljudskog angažmana, upozorio je izvršni direktor Microsofta Satya Nadella. Smatra da bi programeri naprednih AI alata trebali omogućiti stručnjacima za kibernetičku sigurnost raniji i jeftiniji pristup tim ",
       "link": "https://www.tportal.hr/tehno/clanak/ai-spusta-ljestvicu-za-hakere-ono-sto-su-nekad-mogle-samo-drzave-sada-je-dostupno-gotovo-svima-20261222",
@@ -435,7 +531,7 @@
       "image": "https://autonet.bug.hr/img/byd-planira-debi-u-formuli-1-2030-u-igri-su-racing-bulls-i-williams_kMwmp9.jpeg"
     },
     {
-      "id": "tportal-9",
+      "id": "tportal-10",
       "title": "Amerikanci žele zaustaviti Kinu, ali na udaru je i Europa. Oglasila se Von der Leyen",
       "summary": "Predsjednica Europske komisije Ursula von der Leyen pozvala je Washington da preispita nove mjere kojima američki Kongres želi ograničiti pristup Kine naprednim čipovima i tehnologiji za njihovu proizvodnju. Bruxellesu meta to što bi američka ograničenja obuhvatila i najbliže saveznike SAD-a, a na u",
       "link": "https://www.tportal.hr/tehno/clanak/amerikanci-zele-zaustaviti-kinu-ali-na-udaru-je-i-europa-oglasila-se-von-der-leyen-20261222",
@@ -471,7 +567,7 @@
       "image": "https://autonet.bug.hr/img/od-ponoci-jeftiniji-i-benzin-i-dizel_JOCfFf.png"
     },
     {
-      "id": "the-verge-4",
+      "id": "the-verge-6",
       "title": "Nvidia scandal propels Congress to crack down on chip exports",
       "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Ch",
       "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
@@ -495,7 +591,7 @@
       "image": "https://www.zdnet.com/wp-content/uploads/sites/3/samsung27.jpg"
     },
     {
-      "id": "the-verge-5",
+      "id": "the-verge-7",
       "title": "Congress approves warrantless surveillance — but swears change is coming",
       "summary": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25 vot",
       "link": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
@@ -507,7 +603,7 @@
       "image": null
     },
     {
-      "id": "the-next-web-3",
+      "id": "the-next-web-7",
       "title": "X will hide likes, reposts and replies from its main feed, Musk says",
       "summary": "X will soon hide likes, reposts and replies from its main feed, Elon Musk said on Sunday. View counts have already gone from posts in the feed, and they appear only when a user taps into a post. Musk was answering investor Bill Ackman, who asked why the platform no longer showed views, The Hollywood",
       "link": "https://thenextweb.com/news/x-engagement-metrics-main-feed-musk-view-counts",
@@ -519,7 +615,7 @@
       "image": "https://media.thenextweb.com/2026/10/elon-musk-ivatech-paris.avif"
     },
     {
-      "id": "the-next-web-4",
+      "id": "the-next-web-8",
       "title": "US House sends AI chip export curbs to Trump after a 331-0 vote",
       "summary": "The US House of Representatives has passed a package of AI chip export controls by 331 votes to none. It now goes to President Donald Trump. The vote on Monday came a day after the Senate approved the same package unanimously, CNBC reported. Europe objected within hours. Late on Monday the EU said i",
       "link": "https://thenextweb.com/news/house-passes-ai-chip-export-controls-331-0-trump",
@@ -531,7 +627,7 @@
       "image": "https://media.thenextweb.com/2026/12/us-capitol-washington-dc-west-front-plaza.avif"
     },
     {
-      "id": "tportal-10",
+      "id": "tportal-11",
       "title": "VIDEO SpaceX na pragu povijesnog uspjeha: Slijede 22 sata neizvjesnosti",
       "summary": "SpaceX Elona Muska uspješno je lansirao Starship u sklopu ambiciozne misije kojom prvi put pokušava izvesti dvostruko hvatanje dijelova najvećeg raketnog sustava na svijetu. Prvi dio pothvata već je uspio – golema mehanička konstrukcija u Teksasu uhvatila je raketni potisnik, dok je Starship ušao u ",
       "link": "https://www.tportal.hr/tehno/clanak/video-spacex-na-pragu-povijesnog-uspjeha-slijede-22-sata-neizvjesnosti-20261221",
@@ -543,7 +639,7 @@
       "image": "https://www.tportal.hr/media/thumbnail/500x300/2846724.jpeg?cropId=0"
     },
     {
-      "id": "the-next-web-5",
+      "id": "the-next-web-9",
       "title": "Sterling raises $30M to let AI agents run investors’ portfolios",
       "summary": "AI investing startup Sterling has raised $30M led by Lightspeed and Ribbit Capital. It is building pods, AI agents that will build and trade a portfolio in a customer’s own brokerage account from a plain-language brief. Pods have not launched; Sterling’s research tool, live since September, costs $3",
       "link": "https://thenextweb.com/news/sterling-30m-ai-investing-pods-lightspeed-ribbit",
@@ -555,7 +651,7 @@
       "image": "https://media.thenextweb.com/2026/11/blue-ai-letters-blurred-textured-background.avif"
     },
     {
-      "id": "tportal-11",
+      "id": "tportal-12",
       "title": "Nakon skandala s Nvidijom Amerika povukla radikalan potez: Protiv nije bio baš nitko",
       "summary": "Američki Kongres jednoglasno je usvojio zakon kojim se znatno postrožava nadzor izvoza naprednih čipova za umjetnu inteligenciju, uvodi obveza praćenja njihove lokacije i nastoji spriječiti krijumčarenje osjetljive tehnologije u Kinu. Potez dolazi nakon velikog skandala koji je potresao Nvidiju i nj",
       "link": "https://www.tportal.hr/tehno/clanak/nakon-skandala-s-nvidijom-amerika-povukla-radikalan-potez-protiv-nije-bio-bas-nitko-20261221",
@@ -567,7 +663,7 @@
       "image": "https://www.tportal.hr/media/thumbnail/500x300/2837721.jpeg?cropId=0"
     },
     {
-      "id": "techcrunch-ai-0",
+      "id": "techcrunch-ai-1",
       "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
       "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
       "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
@@ -603,7 +699,7 @@
       "image": "https://media.thenextweb.com/2026/10/openai-about-page-laptop-screen-close-up.avif"
     },
     {
-      "id": "the-verge-6",
+      "id": "the-verge-8",
       "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
       "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux ",
       "link": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
@@ -615,7 +711,7 @@
       "image": null
     },
     {
-      "id": "techcrunch-ai-1",
+      "id": "techcrunch-ai-2",
       "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
       "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
       "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
@@ -627,7 +723,7 @@
       "image": null
     },
     {
-      "id": "tportal-12",
+      "id": "tportal-13",
       "title": "Zarađivali na ratovima i atentatima: Amerika odlučila stati na kraj bizarnom obliku klađenja",
       "summary": "Zastupnički dom američkog Kongresa u ponedjeljak je izglasao zakon kojim se stranicama za trgovanje financijskim izvedenicama, uključujući i popularnim tržištima predviđanja, zabranjuje omogućavanje klađenja na terorizam, atentate, ratove, američke vojne operacije ili slične aktivnosti.",
       "link": "https://www.tportal.hr/tehno/clanak/zaradivali-na-ratovima-i-atentatima-amerika-odlucila-stati-na-kraj-bizarnom-obliku-kladenja-20261221",
@@ -663,7 +759,7 @@
       "image": "https://media.thenextweb.com/2026/11/meta-muse-jolly-mascot-logo-waving1.avif"
     },
     {
-      "id": "the-verge-7",
+      "id": "the-verge-9",
       "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
       "summary": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th. The black-and-white images show landmarks like the Gale Crater where t",
       "link": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
@@ -687,7 +783,7 @@
       "image": "https://media.thenextweb.com/2026/11/ai-chip-circuit-board-concept.avif"
     },
     {
-      "id": "techcrunch-ai-2",
+      "id": "techcrunch-ai-3",
       "title": "Google blames &#8216;editorial lapse&#8217; for deleted blog post on AI search and traffic declines",
       "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
       "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
@@ -735,7 +831,7 @@
       "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2306944118.jpg"
     },
     {
-      "id": "techcrunch-ai-3",
+      "id": "techcrunch-ai-4",
       "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
       "summary": "Pricing will remain the same for both models.",
       "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
@@ -759,7 +855,7 @@
       "image": "https://magnet.bug.hr/img/prijenosi-uefa-europske-lige-i-konferencijske-lige-prelaze-na-rtl-i-voyo_NwPu_G.jpg"
     },
     {
-      "id": "tportal-13",
+      "id": "tportal-14",
       "title": "Popularna internetska trgovina na meti hakera: Kupcima poslali upozorenje",
       "summary": "Internetska trgovina Muziker, popularna i među hrvatskim kupcima, obavijestila je korisnike o sigurnosnom incidentu u kojem je neovlaštena osoba pristupila njezinim sustavima i osobnim podacima kupaca. Iz tvrtke upozoravaju na mogućnost prijevara i preporučuju promjenu lozinki",
       "link": "https://www.tportal.hr/tehno/clanak/popularna-internetska-trgovina-na-meti-hakera-kupcima-poslali-upozorenje-20261221",
@@ -867,7 +963,7 @@
       "image": "https://media.thenextweb.com/2026/12/culturgest-cgd-headquarters-entrance-lisbon.avif"
     },
     {
-      "id": "techcrunch-ai-4",
+      "id": "techcrunch-ai-5",
       "title": "Another AI employee leaves Google over frontier pacing concerns",
       "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
       "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
@@ -879,7 +975,7 @@
       "image": null
     },
     {
-      "id": "techcrunch-ai-5",
+      "id": "techcrunch-ai-6",
       "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
       "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
       "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
@@ -951,7 +1047,7 @@
       "image": "https://media.thenextweb.com/2026/12/micro1-openhands-logos-dark-starry-background.avif"
     },
     {
-      "id": "techcrunch-ai-6",
+      "id": "techcrunch-ai-7",
       "title": "Proton takes on Google Translate with a privacy-focused translation service",
       "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
       "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
@@ -1011,7 +1107,7 @@
       "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-dv617062.jpg"
     },
     {
-      "id": "techcrunch-ai-7",
+      "id": "techcrunch-ai-8",
       "title": "Earendil releases Pi Roam, an open source agentic operating system",
       "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
       "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
@@ -1047,7 +1143,7 @@
       "image": "https://media.thenextweb.com/2026/12/richard-ahlfeld-coreweave-portrait-window.avif"
     },
     {
-      "id": "techcrunch-ai-8",
+      "id": "techcrunch-ai-9",
       "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
       "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
       "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
@@ -1179,7 +1275,7 @@
       "image": "https://media.thenextweb.com/2026/09/data-centre-server-racks-dim-hall-3d-render.avif"
     },
     {
-      "id": "techcrunch-ai-9",
+      "id": "techcrunch-ai-10",
       "title": "AI agent Instinct now lets you browse Amazon, but you&#8217;ll need to use Alexa to check out",
       "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
       "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
@@ -1215,7 +1311,7 @@
       "image": "https://media.thenextweb.com/2026/04/DeepSeek.avif"
     },
     {
-      "id": "techcrunch-ai-10",
+      "id": "techcrunch-ai-11",
       "title": "OpenAI thinks &#8216;perplexity&#8217; could help put a speed limit on AI — researchers see some blind spots",
       "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
       "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
@@ -1275,7 +1371,7 @@
       "image": "https://media.thenextweb.com/2026/12/hands-holding-phone-ai-assistant-chat-earbuds-amazon-listing.avif"
     },
     {
-      "id": "tportal-14",
+      "id": "tportal-15",
       "title": "Znate li za ovih pet važnih sigurnosnih postavki za Microsoft 365? Evo o čemu se radi",
       "summary": "Pregled i prilagođavanje sigurnosnih konfiguracija smanjuje rizik od neovlaštenog pristupa, kršenja podataka i rezultirajuće financijske ili reputacijske štete",
       "link": "https://www.tportal.hr/tehno/clanak/znate-li-za-ovih-pet-vaznih-sigurnosnih-postavki-za-microsoft-365-evo-o-cemu-se-radi-20261221",
@@ -1297,138 +1393,6 @@
       "xml_category": "openai",
       "tags": [],
       "image": "https://media.thenextweb.com/2026/10/openai-logo-smartphone-red-screen.avif"
-    },
-    {
-      "id": "the-verge-7",
-      "title": "Instinct is the first AI agent given access to Amazon listings",
-      "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platf",
-      "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-      "published": "2026-12-21T14:00:00.000Z",
-      "source": "The Verge",
-      "category": "ai",
-      "xml_category": "[object object]",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "the-next-web-9",
-      "title": "Oracle co-CEO said 500 people could run its cloud, Business Insider reports",
-      "summary": "Oracle co-CEO Clay Magouyrk has told colleagues several times that he could run the company’s cloud business with 500 people or fewer, Business Insider reported on Monday. Two people who heard the remarks told Ashley Stewart, who wrote the report. Some Oracle leaders also want headcount below 100,00",
-      "link": "https://thenextweb.com/news/oracle-ai-push-magouyrk-500-people-war-room-business-insider",
-      "published": "2026-12-21T13:59:38.000Z",
-      "source": "The Next Web",
-      "category": "ai",
-      "xml_category": "oracle",
-      "tags": [],
-      "image": "https://media.thenextweb.com/2026/11/oracle-office-dubai-internet-city-3.avif"
-    },
-    {
-      "id": "tportal-15",
-      "title": "Nisu samo pametne naočale problem - niz uređaja stalno snimaju što govorimo",
-      "summary": "Ova godina nije bila sjajna za one koji se još drže posljednjih ostataka osobne privatnosti. Tehnologije nadzora doživjele su pravi procvat, a jedna je potiho postala sveprisutnom",
-      "link": "https://www.tportal.hr/tehno/clanak/nisu-samo-pametne-naocale-problem-niz-uredaja-stalno-snimaju-sto-govorimo-20261221",
-      "published": "2026-12-21T13:59:00.000Z",
-      "source": "Tportal",
-      "category": "general",
-      "xml_category": "tech",
-      "tags": [],
-      "image": "https://www.tportal.hr/media/thumbnail/500x300/2846508.jpeg?cropId=0"
-    },
-    {
-      "id": "the-next-web-7",
-      "title": "JFrog finds 4,980 fake AI agent skills pushing an infostealer on skills.sh",
-      "summary": "At least 4,980 fake AI agent skills on skills.sh are built to plant an information stealer on Windows machines, JFrog said on Monday. The skills climbed the directory’s rankings on install counts that the researchers believe someone faked. Skills.sh is a public directory of add-ons for coding agents",
-      "link": "https://thenextweb.com/news/fake-ai-agent-skills-skills-sh-jfrog-windows-infostealer",
-      "published": "2026-12-21T13:54:36.000Z",
-      "source": "The Next Web",
-      "category": "ai",
-      "xml_category": "data and security",
-      "tags": [],
-      "image": "https://media.thenextweb.com/2026/11/laptop-screen-javascript-code-editor-blue-purple.avif"
-    },
-    {
-      "id": "netokracija-2",
-      "title": "Želite stati na konferencijsku pozornicu? KIOSK otvara priliku novim govornicima",
-      "summary": "Još niste govorili na konferenciji, ali imate ideju koju bi kreativna industrija trebala čuti? Do sutra se možete prijaviti na KIOSK Next Up i osvojiti 15 minuta na pozornici uz međunarodna imena kreativne scene.",
-      "link": "https://www.netokracija.com/kiosk-next-up-prijave-250407",
-      "published": "2026-12-21T13:48:32.000Z",
-      "source": "Netokracija",
-      "category": "general",
-      "xml_category": "novost",
-      "tags": [],
-      "image": "https://www.netokracija.com/wp-content/uploads/2026/12/Basic-LK-26-300x180.png"
-    },
-    {
-      "id": "the-next-web-8",
-      "title": "Anthropic offers up to $485,000 as Big Tech hires energy traders for AI",
-      "summary": "Nvidia, Oracle, Anthropic, OpenAI, Alphabet, Amazon and Microsoft have all posted jobs for energy traders, contract negotiators and engineers in recent weeks, Bloomberg reported on Monday. Several of the roles are about building power plants for AI data centres, Julia Amann and Julian Hast wrote. Th",
-      "link": "https://thenextweb.com/news/big-tech-energy-traders-anthropic-485000-ai-data-centres",
-      "published": "2026-12-21T13:45:53.000Z",
-      "source": "The Next Web",
-      "category": "ai",
-      "xml_category": "sustainability",
-      "tags": [],
-      "image": "https://media.thenextweb.com/2026/11/gas-turbines-power-plant-southaven-mississippi-aerial.avif"
-    },
-    {
-      "id": "zdnet-6",
-      "title": "Happy Linux 7.4 release to all who celebrate: What’s inside",
-      "summary": "Linus Torvalds has released the new, extra-large Linux 7.4 kernel. Now he wants maintainers to take the holidays off.",
-      "link": "https://www.zdnet.com/tech/linux-7-4-release-torvalds/",
-      "published": "2026-12-21T13:35:56.000Z",
-      "source": "ZDNet",
-      "category": "tech",
-      "xml_category": "[object object]",
-      "tags": [],
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Linux-7.4-release-holidays-penguin.jpg"
-    },
-    {
-      "id": "tportal-16",
-      "title": "Nove mogućnosti u mGrađanima: Jednu uslugu možete obaviti bez odlaska na šalter",
-      "summary": "Mobilna aplikacija mGrađani proširena je s dvije nove e-usluge – mPristojbe i Uvjerenje da se ne vodi prekršajni postupak",
-      "link": "https://www.tportal.hr/tehno/clanak/nove-mogucnosti-u-mgradanima-jednu-uslugu-mozete-obaviti-bez-odlaska-na-salter-20261221",
-      "published": "2026-12-21T13:35:00.000Z",
-      "source": "Tportal",
-      "category": "general",
-      "xml_category": "tech",
-      "tags": [],
-      "image": "https://www.tportal.hr/media/thumbnail/500x300/2846510.jpeg?cropId=0"
-    },
-    {
-      "id": "bug.hr-18",
-      "title": "PlayStation nije jedina opcija: Nintendo Switch 2 donosi 120 Hz, 4K i igranje u pokretu",
-      "summary": "Hibridna Nintendova konzola kombinira mogućnosti kućnog i prijenosnog gaming sustava, snažniji hardver i prepoznatljivu biblioteku igara, a u Instarovoj blagdanskoj ponudi dostupna je po sniženoj cijeni.",
-      "link": "https://www.bug.hr/promo/playstation-nije-jedina-opcija-nintendo-switch-2-donosi-120-hz-4k-i-igranje-u-65363",
-      "published": "2026-12-21T13:27:00.000Z",
-      "source": "Bug.hr",
-      "category": "general",
-      "xml_category": "promo",
-      "tags": [],
-      "image": "https://www.bug.hr/img/playstation-nije-jedina-opcija-nintendo-switch-2-donosi-120-hz-4k-i-igranje-u_xsBMut.png"
-    },
-    {
-      "id": "the-next-web-9",
-      "title": "EU will review Nvidia’s $12.93bn Hugging Face deal after Nvidia asked it to",
-      "summary": "The European Commission will review Nvidia’s $12.93bn purchase of Hugging Face, after no EU country objected to moving the deal to Brussels, the Commission said on Monday. Nvidia now has to file the deal with the Commission, and it cannot close it until the Commission clears it. The deal falls below",
-      "link": "https://thenextweb.com/news/nvidia-hugging-face-eu-review-article-4-5-referral",
-      "published": "2026-12-21T13:14:09.000Z",
-      "source": "The Next Web",
-      "category": "general",
-      "xml_category": "merge and acquisition",
-      "tags": [],
-      "image": "https://media.thenextweb.com/2026/12/berlaymont-european-commission-eu-flags-brussels.avif"
-    },
-    {
-      "id": "the-next-web-9",
-      "title": "Super Micro ‘fixer’ now helps the Megaspeed probe, Business Insider reports",
-      "summary": "Ting-Wei “Willy” Sun is now helping the US Megaspeed probe, Business Insider reported on Monday. Sun is the broker who admitted helping divert Nvidia-powered servers to China. Jacob Shamsian, who wrote the story, reviewed a transcript of Sun’s closed-door plea hearing in Manhattan. Sun pleaded guilt",
-      "link": "https://thenextweb.com/news/super-micro-fixer-willy-sun-megaspeed-probe-business-insider",
-      "published": "2026-12-21T13:08:31.000Z",
-      "source": "The Next Web",
-      "category": "general",
-      "xml_category": "legal",
-      "tags": [],
-      "image": "https://media.thenextweb.com/2026/12/thurgood-marshall-us-courthouse-foley-square-manhattan.avif"
     }
   ]
 }
