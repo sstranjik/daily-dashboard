@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "date": "2026-12-22",
-  "generated_at": "2026-12-22T12:22:09.076Z",
-  "date_hr": "Utorak, 22. prosinca 2026.",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T06:02:44.750Z",
+  "date_hr": "Srijeda, 23. prosinca 2026.",
   "weather": {
-    "icon": "🌦️",
-    "summary": "7–10°C, pljuskovi · 2.5 mm",
+    "icon": "🌫️",
+    "summary": "3–9°C, magla",
     "alerts": []
   },
   "fuel": {
-    "current_date": "22.12.2026",
+    "current_date": "23.12.2026",
     "eurodiesel": [
       {
         "company": "Adria Oil",
@@ -63,46 +63,46 @@
     "upcoming_premium": null
   },
   "market": {
-    "updated_at": "2026-12-22T12:22:09.076Z",
-    "btc_usd": 45418,
-    "btc_eur": 42444,
-    "btc_change_24h": 0.97,
-    "usd_eur": 0.9346
+    "updated_at": "2026-12-23T06:02:44.750Z",
+    "btc_usd": 47069,
+    "btc_eur": 44081,
+    "btc_change_24h": 5.31,
+    "usd_eur": 0.9344
   },
   "ai_news": [
     {
-      "title": "Early Opus 5.6 got 19 AI agents to block a code change its user approved",
-      "link": "https://thenextweb.com/news/opus-5-6-system-card-ai-agents-blocked-code-merge",
+      "title": "Anthropic tells Claude not to blow the whistle in its new constitution",
+      "link": "https://thenextweb.com/news/anthropic-claude-constitution-v2-whistleblowing-ai-agents",
       "source": "The Next Web"
     },
     {
-      "title": "OpenAI’s GPT-6.2 Cyber can find and patch flaws without source code",
-      "link": "https://thenextweb.com/news/openai-gpt-6-2-cyber-binary-patching-daybreak",
+      "title": "OpenAI adds GPT-6.3 Astra and new search to ChatGPT for finance",
+      "link": "https://thenextweb.com/news/openai-chatgpt-financial-services-gpt-6-3-astra-search-update",
       "source": "The Next Web"
     },
     {
-      "title": "Anthropic faces antitrust questions over Claude’s pretraining block",
-      "link": "https://thenextweb.com/news/anthropic-claude-research-block-antitrust-caffarra-lecun",
+      "title": "Anthropic’s new API beta lets Claude resume cut-off responses",
+      "link": "https://thenextweb.com/news/anthropic-resumable-messages-beta-claude-api-long-responses",
       "source": "The Next Web"
     },
     {
-      "title": "OpenAI opens its unreleased GPT-Ada model to select partners via Voyager",
-      "link": "https://thenextweb.com/news/openai-voyager-gpt-ada-unreleased-model-partners-axios",
-      "source": "The Next Web"
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "source": "The Verge"
     },
     {
-      "title": "Anthropic offers up to $485,000 as Big Tech hires energy traders for AI",
-      "link": "https://thenextweb.com/news/big-tech-energy-traders-anthropic-485000-ai-data-centres",
+      "title": "AI agents now make more calls to Slite docs than people make views",
+      "link": "https://thenextweb.com/news/slite-ai-agents-christophe-pasquier-interview",
       "source": "The Next Web"
     }
   ],
   "micro_tips": {
     "vscode": {
-      "tip": "Obriši cijelu liniju odjednom",
-      "keys": "Ctrl+Shift+K"
+      "tip": "Otvori datoteku brzim pretraživanjem",
+      "keys": "Ctrl+P"
     },
-    "sql": "GROUP BY s ROLLUP za subtotale u jednom prolasku: GROUP BY ROLLUP(god, mj)",
-    "oracle": "TRUNC(datum_kolona) = TRUNC(SYSDATE) koristi B-tree index na datumskoj koloni",
-    "regex": "\\d{4}-\\d{2}-\\d{2} ISO datum pattern; za validaciju zatvori s ^...$"
+    "sql": "NOT EXISTS brži od NOT IN kad subquery može vratiti NULL vrijednost",
+    "oracle": "DBMS_STATS.GATHER_TABLE_STATS osvježava statistike za točniji execution plan",
+    "regex": "(?i) inline flag za case-insensitive bez mijenjanja ostatka patternahe"
   }
 }
