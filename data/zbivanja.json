@@ -1,25 +1,29 @@
 {
-  "generated_at": "2026-12-24T12:03:22.578Z",
+  "generated_at": "2026-12-24T12:53:39.317Z",
   "stats": {
-    "Mochvara": {
-      "ok": true,
-      "count": 0
-    },
-    "muzika.hr": {
-      "ok": true,
-      "count": 25
-    },
     "Lisinski": {
       "ok": true,
       "count": 0
+    },
+    "Mochvara": {
+      "ok": true,
+      "count": 14
+    },
+    "Gavella": {
+      "ok": true,
+      "count": 44
     },
     "Tvornica": {
       "ok": true,
       "count": 1
     },
-    "Gavella": {
+    "muzika.hr": {
       "ok": true,
-      "count": 44
+      "count": 25
+    },
+    "ZeKaeM": {
+      "ok": true,
+      "count": 1
     },
     "Komedija": {
       "ok": true,
@@ -27,23 +31,19 @@
     },
     "HNK Zagreb": {
       "ok": true,
-      "count": 114
-    },
-    "Kerempuh": {
-      "ok": false,
-      "error": "fetch failed"
-    },
-    "ZeKaeM": {
-      "ok": false,
-      "error": "fetch failed"
+      "count": 115
     },
     "Pogon": {
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true,
+      "count": 0
+    },
+    "Kerempuh": {
+      "ok": true,
+      "count": 0
     },
     "Trešnja": {
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true,
+      "count": 0
     }
   },
   "concerts": [
@@ -2885,6 +2885,21 @@
       "first_seen": "2026-10-20T10:31:32.662Z"
     },
     {
+      "id": "b8967a76e9",
+      "title": "Hrvatsko narodno kazalište u Zagrebu Kazališni doručak s Tenom Štivičić",
+      "venue": "HNK Zagreb",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "theater",
+      "date_iso": "2026-12-30T12:00:00",
+      "date_display": "sri, 30. 12. 2026.",
+      "time": "12:00",
+      "link": "https://hnk.hr/hr/drama/predstave/kazali%C5%A1ni-doru%C4%8Dak-s-tenom-%C5%A1tivi%C4%8Di%C4%87/#30.12.12.00",
+      "source": "HNK Zagreb",
+      "is_new": true,
+      "first_seen": "2026-12-24T12:53:39.317Z"
+    },
+    {
       "id": "c1b28fbf65",
       "title": "San o noći",
       "venue": "Gavella",
@@ -4462,5 +4477,5 @@
       "first_seen": "2026-12-19T22:46:21.619Z"
     }
   ],
-  "new_count": 3
+  "new_count": 4
 }
