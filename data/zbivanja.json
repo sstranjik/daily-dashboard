@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T09:01:37.013Z",
+  "generated_at": "2026-12-24T10:01:29.787Z",
   "stats": {
     "muzika.hr": {
       "ok": true,
@@ -13,37 +13,37 @@
       "ok": true,
       "count": 0
     },
-    "Gavella": {
-      "ok": true,
-      "count": 44
-    },
     "Tvornica": {
       "ok": true,
       "count": 1
+    },
+    "Gavella": {
+      "ok": true,
+      "count": 44
     },
     "ZeKaeM": {
       "ok": true,
       "count": 1
     },
-    "Komedija": {
-      "ok": true,
-      "count": 0
-    },
-    "Pogon": {
-      "ok": true,
-      "count": 0
-    },
     "Kerempuh": {
+      "ok": true,
+      "count": 0
+    },
+    "Komedija": {
       "ok": true,
       "count": 0
     },
     "HNK Zagreb": {
       "ok": true,
-      "count": 113
+      "count": 114
     },
     "Trešnja": {
       "ok": true,
       "count": 0
+    },
+    "Pogon": {
+      "ok": false,
+      "error": "The operation was aborted due to timeout"
     }
   },
   "concerts": [
@@ -4325,6 +4325,21 @@
       "first_seen": "2026-12-11T15:01:26.182Z"
     },
     {
+      "id": "06e75c905f",
+      "title": "Lada Kaštelan Trilogija o Agamemnonu 2.0",
+      "venue": "HNK Zagreb",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "theater",
+      "date_iso": "2027-04-01T19:30:00",
+      "date_display": "čet, 01. 04. 2027.",
+      "time": "19:30",
+      "link": "https://hnk.hr/hr/drama/predstave/trilogija-o-agamemnonu-20/#01.04.19.30",
+      "source": "HNK Zagreb",
+      "is_new": true,
+      "first_seen": "2026-12-24T10:01:29.787Z"
+    },
+    {
       "id": "e4260dee69",
       "title": "Tena Štivičić Raseljene",
       "venue": "HNK Zagreb",
@@ -4477,5 +4492,5 @@
       "first_seen": "2026-12-19T22:46:21.619Z"
     }
   ],
-  "new_count": 3
+  "new_count": 4
 }
