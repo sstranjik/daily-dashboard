@@ -1,12 +1,13 @@
 {
   "version": 2,
   "date": "2026-12-24",
-  "generated_at": "2026-12-24T06:03:02.195Z",
+  "generated_at": "2026-12-24T12:04:12.473Z",
   "date_hr": "Četvrtak, 24. prosinca 2026.",
   "weather": {
-    "icon": "🌫️",
-    "summary": "1–6°C, magla",
-    "alerts": []
+    "icon": "🌡️",
+    "summary": "Vremenski podaci nedostupni",
+    "alerts": [],
+    "error": "HTTP 429"
   },
   "fuel": {
     "current_date": "24.12.2026",
@@ -63,10 +64,10 @@
     "upcoming_premium": null
   },
   "market": {
-    "updated_at": "2026-12-24T06:03:02.195Z",
-    "btc_usd": 47666,
-    "btc_eur": 44599,
-    "btc_change_24h": 1.27,
+    "updated_at": "2026-12-24T12:04:12.473Z",
+    "btc_usd": 48217,
+    "btc_eur": 45100,
+    "btc_change_24h": 2.24,
     "usd_eur": 0.9365
   },
   "ai_news": [
@@ -91,9 +92,9 @@
       "source": "The Next Web"
     },
     {
-      "title": "Anthropic staff flagged none of 861 staged rogue AI attacks, METR finds",
-      "link": "https://thenextweb.com/news/metr-anthropic-report-861-staged-rogue-ai-attacks",
-      "source": "The Next Web"
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "source": "The Verge"
     }
   ],
   "micro_tips": {
