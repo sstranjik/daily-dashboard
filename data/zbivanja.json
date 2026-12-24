@@ -1,13 +1,17 @@
 {
-  "generated_at": "2026-12-24T12:53:39.317Z",
+  "generated_at": "2026-12-24T13:01:29.390Z",
   "stats": {
-    "Lisinski": {
+    "muzika.hr": {
       "ok": true,
-      "count": 0
+      "count": 25
     },
     "Mochvara": {
       "ok": true,
       "count": 14
+    },
+    "Lisinski": {
+      "ok": true,
+      "count": 0
     },
     "Gavella": {
       "ok": true,
@@ -17,10 +21,6 @@
       "ok": true,
       "count": 1
     },
-    "muzika.hr": {
-      "ok": true,
-      "count": 25
-    },
     "ZeKaeM": {
       "ok": true,
       "count": 1
@@ -28,10 +28,6 @@
     "Komedija": {
       "ok": true,
       "count": 0
-    },
-    "HNK Zagreb": {
-      "ok": true,
-      "count": 115
     },
     "Pogon": {
       "ok": true,
@@ -44,6 +40,10 @@
     "Trešnja": {
       "ok": true,
       "count": 0
+    },
+    "HNK Zagreb": {
+      "ok": true,
+      "count": 115
     }
   },
   "concerts": [
@@ -2896,7 +2896,7 @@
       "time": "12:00",
       "link": "https://hnk.hr/hr/drama/predstave/kazali%C5%A1ni-doru%C4%8Dak-s-tenom-%C5%A1tivi%C4%8Di%C4%87/#30.12.12.00",
       "source": "HNK Zagreb",
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-24T12:53:39.317Z"
     },
     {
@@ -4477,5 +4477,5 @@
       "first_seen": "2026-12-19T22:46:21.619Z"
     }
   ],
-  "new_count": 4
+  "new_count": 3
 }
