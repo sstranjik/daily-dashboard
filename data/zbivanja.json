@@ -1,10 +1,6 @@
 {
-  "generated_at": "2026-12-24T13:01:29.390Z",
+  "generated_at": "2026-12-24T14:01:26.671Z",
   "stats": {
-    "muzika.hr": {
-      "ok": true,
-      "count": 25
-    },
     "Mochvara": {
       "ok": true,
       "count": 14
@@ -21,6 +17,10 @@
       "ok": true,
       "count": 1
     },
+    "muzika.hr": {
+      "ok": true,
+      "count": 25
+    },
     "ZeKaeM": {
       "ok": true,
       "count": 1
@@ -29,21 +29,21 @@
       "ok": true,
       "count": 0
     },
-    "Pogon": {
+    "HNK Zagreb": {
       "ok": true,
-      "count": 0
+      "count": 115
     },
     "Kerempuh": {
       "ok": true,
       "count": 0
     },
     "Trešnja": {
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "error": "fetch failed"
     },
-    "HNK Zagreb": {
-      "ok": true,
-      "count": 115
+    "Pogon": {
+      "ok": false,
+      "error": "fetch failed"
     }
   },
   "concerts": [
