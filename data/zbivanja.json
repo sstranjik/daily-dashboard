@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T06:01:28.667Z",
+  "generated_at": "2026-12-24T06:01:24.131Z",
   "stats": {
     "Mochvara": {
       "ok": true,
@@ -13,21 +13,13 @@
       "ok": true,
       "count": 25
     },
-    "ZeKaeM": {
-      "ok": true,
-      "count": 0
-    },
-    "Kerempuh": {
-      "ok": true,
-      "count": 0
-    },
-    "Trešnja": {
-      "ok": true,
-      "count": 0
-    },
     "Lisinski": {
       "ok": true,
       "count": 0
+    },
+    "Mochvara": {
+      "ok": true,
+      "count": 14
     },
     "Gavella": {
       "ok": true,
@@ -37,13 +29,17 @@
       "ok": true,
       "count": 0
     },
-    "Tvornica": {
-      "ok": true,
-      "count": 1
-    },
     "HNK Zagreb": {
       "ok": true,
       "count": 113
+    },
+    "Pogon": {
+      "ok": true,
+      "count": 1
+    },
+    "Trešnja": {
+      "ok": true,
+      "count": 0
     }
   },
   "concerts": [
@@ -1664,7 +1660,7 @@
       "time": "20:00",
       "link": "https://mochvara.hr/event-detail/6b1144f0aa37cb2e972551f8/",
       "source": "Mochvara",
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-23T23:53:24.269Z"
     },
     {
@@ -4477,5 +4473,5 @@
       "first_seen": "2026-12-19T22:46:21.619Z"
     }
   ],
-  "new_count": 4
+  "new_count": 3
 }

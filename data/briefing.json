@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "date": "2026-12-23",
-  "generated_at": "2026-12-23T11:58:10.623Z",
-  "date_hr": "Srijeda, 23. prosinca 2026.",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T06:03:02.195Z",
+  "date_hr": "Četvrtak, 24. prosinca 2026.",
   "weather": {
     "icon": "🌫️",
-    "summary": "3–9°C, magla",
+    "summary": "1–6°C, magla",
     "alerts": []
   },
   "fuel": {
-    "current_date": "23.12.2026",
+    "current_date": "24.12.2026",
     "eurodiesel": [
       {
         "company": "Adria Oil",
@@ -63,46 +63,46 @@
     "upcoming_premium": null
   },
   "market": {
-    "updated_at": "2026-12-23T11:58:10.623Z",
-    "btc_usd": 47193,
-    "btc_eur": 44186,
-    "btc_change_24h": 4.2,
-    "usd_eur": 0.9344
+    "updated_at": "2026-12-24T06:03:02.195Z",
+    "btc_usd": 47666,
+    "btc_eur": 44599,
+    "btc_change_24h": 1.27,
+    "usd_eur": 0.9365
   },
   "ai_news": [
     {
-      "title": "Anthropic tells Claude not to blow the whistle in its new constitution",
-      "link": "https://thenextweb.com/news/anthropic-claude-constitution-v2-whistleblowing-ai-agents",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "title": "Google’s AI agents work out molecular structures from NMR data",
+      "link": "https://thenextweb.com/news/google-research-ai-agents-nmr-molecular-structures-gemini",
+      "source": "The Next Web"
+    },
+    {
+      "title": "Claude is refusing to do a ton of math now",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "source": "The Verge"
+    },
+    {
+      "title": "Anthropic shares lose 11% in two days, their worst run since the IPO",
+      "link": "https://thenextweb.com/news/anthropic-shares-worst-two-day-drop-nasdaq-100-ai-debt-oracle-openai",
       "source": "The Next Web"
     },
     {
       "title": "Anthropic staff flagged none of 861 staged rogue AI attacks, METR finds",
       "link": "https://thenextweb.com/news/metr-anthropic-report-861-staged-rogue-ai-attacks",
       "source": "The Next Web"
-    },
-    {
-      "title": "OpenAI adds GPT-6.3 Astra and new search to ChatGPT for finance",
-      "link": "https://thenextweb.com/news/openai-chatgpt-financial-services-gpt-6-3-astra-search-update",
-      "source": "The Next Web"
-    },
-    {
-      "title": "Anthropic’s new API beta lets Claude resume cut-off responses",
-      "link": "https://thenextweb.com/news/anthropic-resumable-messages-beta-claude-api-long-responses",
-      "source": "The Next Web"
-    },
-    {
-      "title": "Mathematicians challenge OpenAI to show its receipts",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-      "source": "The Verge"
     }
   ],
   "micro_tips": {
     "vscode": {
-      "tip": "Otvori datoteku brzim pretraživanjem",
-      "keys": "Ctrl+P"
+      "tip": "Toggle Word Wrap za dugačke linije",
+      "keys": "Alt+Z"
     },
-    "sql": "NOT EXISTS brži od NOT IN kad subquery može vratiti NULL vrijednost",
-    "oracle": "DBMS_STATS.GATHER_TABLE_STATS osvježava statistike za točniji execution plan",
-    "regex": "(?i) inline flag za case-insensitive bez mijenjanja ostatka patternahe"
+    "sql": "Parametrizirani upiti = plan cache reuse + SQL injection zaštita istovremeno",
+    "oracle": "NVL2(expr, kad_nije_null, kad_je_null) kompaktnija od dvostrukog NVL-a",
+    "regex": "\\s+ pokriva space, tab i newline; \\S je negacija (svaki ne-whitespace)"
   }
 }
