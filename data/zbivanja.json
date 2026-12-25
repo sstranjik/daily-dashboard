@@ -1,67 +1,52 @@
 {
-  "generated_at": "2026-12-25T18:01:19.728Z",
+  "generated_at": "2026-12-25T19:01:24.986Z",
   "stats": {
-    "muzika.hr": {
+    "Mochvara": {
       "ok": true,
-      "count": 25
+      "count": 0
     },
     "Lisinski": {
       "ok": true,
       "count": 0
     },
-    "Gavella": {
-      "ok": true,
-      "count": 44
-    },
-    "Mochvara": {
-      "ok": true,
-      "count": 14
-    },
     "Tvornica": {
       "ok": true,
       "count": 1
     },
-    "ZeKaeM": {
+    "Gavella": {
       "ok": true,
-      "count": 1
+      "count": 44
     },
     "Komedija": {
       "ok": true,
       "count": 0
     },
+    "muzika.hr": {
+      "ok": true,
+      "count": 25
+    },
     "HNK Zagreb": {
       "ok": true,
       "count": 114
     },
-    "Kerempuh": {
-      "ok": true,
-      "count": 0
+    "ZeKaeM": {
+      "ok": false,
+      "error": "fetch failed"
     },
     "Trešnja": {
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "error": "fetch failed"
     },
     "Pogon": {
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "error": "fetch failed"
+    },
+    "Kerempuh": {
+      "ok": false,
+      "error": "fetch failed"
     }
   },
   "concerts": [
-    {
-      "id": "d965a2c730",
-      "title": "Močvarni Laboratorij — Večer stvaralaštva srednjoškolaca: Primijenjena i Klasična u Močvari",
-      "venue": "Mochvara",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "concert",
-      "date_iso": "2026-12-10T19:00:00",
-      "date_display": "čet, 10. 12. 2026.",
-      "time": "19:00",
-      "link": "https://mochvara.hr/event-detail/6b16b6311a2f8a8306095edf/",
-      "source": "Mochvara",
-      "is_new": false,
-      "first_seen": "2026-12-07T14:01:28.273Z"
-    },
     {
       "id": "f2110e9033",
       "title": "Pekinška patka + Mrva",
