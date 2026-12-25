@@ -1,16 +1,15 @@
 {
   "version": 2,
-  "date": "2026-12-24",
-  "generated_at": "2026-12-24T12:04:12.473Z",
-  "date_hr": "Četvrtak, 24. prosinca 2026.",
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T06:02:29.647Z",
+  "date_hr": "Petak, 25. prosinca 2026.",
   "weather": {
-    "icon": "🌡️",
-    "summary": "Vremenski podaci nedostupni",
-    "alerts": [],
-    "error": "HTTP 429"
+    "icon": "🌧️",
+    "summary": "2–9°C, lagana kiša · 1.6 mm",
+    "alerts": []
   },
   "fuel": {
-    "current_date": "24.12.2026",
+    "current_date": "25.12.2026",
     "eurodiesel": [
       {
         "company": "Adria Oil",
@@ -64,46 +63,46 @@
     "upcoming_premium": null
   },
   "market": {
-    "updated_at": "2026-12-24T12:04:12.473Z",
-    "btc_usd": 48217,
-    "btc_eur": 45100,
-    "btc_change_24h": 2.24,
-    "usd_eur": 0.9365
+    "updated_at": "2026-12-25T06:02:29.647Z",
+    "btc_usd": 49684,
+    "btc_eur": 46389,
+    "btc_change_24h": 4.32,
+    "usd_eur": 0.9343
   },
   "ai_news": [
     {
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "title": "In defense of OpenAI&#8217;s anti-capitalist poet AI agents",
+      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
       "source": "TechCrunch AI"
     },
     {
-      "title": "Google’s AI agents work out molecular structures from NMR data",
-      "link": "https://thenextweb.com/news/google-research-ai-agents-nmr-molecular-structures-gemini",
+      "title": "ChatGPT can now generate sound effects for your videos and games",
+      "link": "https://thenextweb.com/news/openai-chatgpt-codex-sound-generation-effects",
       "source": "The Next Web"
     },
     {
-      "title": "Claude is refusing to do a ton of math now",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "source": "The Verge"
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "source": "TechCrunch AI"
     },
     {
-      "title": "Anthropic shares lose 11% in two days, their worst run since the IPO",
-      "link": "https://thenextweb.com/news/anthropic-shares-worst-two-day-drop-nasdaq-100-ai-debt-oracle-openai",
+      "title": "Some of Claude’s 222 cryptography notes overstate their claims, review says",
+      "link": "https://thenextweb.com/news/claude-cryptography-notes-review-symbolic-software",
       "source": "The Next Web"
     },
     {
-      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
       "source": "The Verge"
     }
   ],
   "micro_tips": {
     "vscode": {
-      "tip": "Toggle Word Wrap za dugačke linije",
-      "keys": "Alt+Z"
+      "tip": "Nađi i selektiraj sljedeće pojavljivanje",
+      "keys": "Ctrl+D"
     },
-    "sql": "Parametrizirani upiti = plan cache reuse + SQL injection zaštita istovremeno",
-    "oracle": "NVL2(expr, kad_nije_null, kad_je_null) kompaktnija od dvostrukog NVL-a",
-    "regex": "\\s+ pokriva space, tab i newline; \\S je negacija (svaki ne-whitespace)"
+    "sql": "Batch INSERT umjesto jednog-po-jednog: INSERT INTO t VALUES (...),(...),...",
+    "oracle": "FETCH FIRST n ROWS ONLY umjesto ROWNUM — kompatibilno s ORDER BY i čitljivije",
+    "regex": "^(?!.*pattern) negative lookahead: \"ova linija ne smije sadržavati X\""
   }
 }
