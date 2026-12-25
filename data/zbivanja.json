@@ -1,6 +1,10 @@
 {
-  "generated_at": "2026-12-25T09:01:21.537Z",
+  "generated_at": "2026-12-25T10:01:24.528Z",
   "stats": {
+    "Mochvara": {
+      "ok": true,
+      "count": 0
+    },
     "Lisinski": {
       "ok": true,
       "count": 0
@@ -9,41 +13,37 @@
       "ok": true,
       "count": 44
     },
-    "Mochvara": {
-      "ok": true,
-      "count": 14
-    },
     "Tvornica": {
       "ok": true,
       "count": 1
-    },
-    "ZeKaeM": {
-      "ok": true,
-      "count": 1
-    },
-    "muzika.hr": {
-      "ok": true,
-      "count": 25
     },
     "Komedija": {
       "ok": true,
       "count": 0
     },
-    "Kerempuh": {
+    "muzika.hr": {
       "ok": true,
-      "count": 0
+      "count": 25
     },
     "HNK Zagreb": {
       "ok": true,
       "count": 114
     },
-    "Pogon": {
-      "ok": true,
-      "count": 0
+    "Kerempuh": {
+      "ok": false,
+      "error": "fetch failed"
     },
     "Trešnja": {
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "error": "fetch failed"
+    },
+    "Pogon": {
+      "ok": false,
+      "error": "fetch failed"
+    },
+    "ZeKaeM": {
+      "ok": false,
+      "error": "fetch failed"
     }
   },
   "concerts": [
