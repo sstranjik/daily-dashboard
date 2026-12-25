@@ -1,33 +1,25 @@
 {
-  "generated_at": "2026-12-25T20:01:23.743Z",
+  "generated_at": "2026-12-25T21:01:33.897Z",
   "stats": {
+    "Mochvara": {
+      "ok": true,
+      "count": 0
+    },
     "muzika.hr": {
       "ok": true,
       "count": 25
-    },
-    "Mochvara": {
-      "ok": true,
-      "count": 14
     },
     "Lisinski": {
       "ok": true,
       "count": 0
     },
-    "Gavella": {
-      "ok": true,
-      "count": 44
-    },
     "Tvornica": {
       "ok": true,
       "count": 1
     },
-    "ZeKaeM": {
+    "Gavella": {
       "ok": true,
-      "count": 1
-    },
-    "Kerempuh": {
-      "ok": true,
-      "count": 0
+      "count": 44
     },
     "Komedija": {
       "ok": true,
@@ -38,30 +30,23 @@
       "count": 114
     },
     "Trešnja": {
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "error": "fetch failed"
+    },
+    "Kerempuh": {
+      "ok": false,
+      "error": "fetch failed"
     },
     "Pogon": {
       "ok": false,
-      "error": "The operation was aborted due to timeout"
+      "error": "fetch failed"
+    },
+    "ZeKaeM": {
+      "ok": false,
+      "error": "fetch failed"
     }
   },
   "concerts": [
-    {
-      "id": "f2110e9033",
-      "title": "Pekinška patka + Mrva",
-      "venue": "Vintage Industrial Bar Savska ulica 160",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "concert",
-      "date_iso": "2026-12-10T21:00:00",
-      "date_display": "čet, 10. 12. 2026.",
-      "time": "21:00",
-      "link": "https://www.muzika.hr/event/pekinska-patka-mrva-zagreb/",
-      "source": "muzika.hr",
-      "is_new": false,
-      "first_seen": "2026-11-28T14:39:50.938Z"
-    },
     {
       "id": "35f8bd40b8",
       "title": "Lang Lang",
