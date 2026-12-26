@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "date": "2026-12-25",
-  "generated_at": "2026-12-25T11:55:16.876Z",
-  "date_hr": "Petak, 25. prosinca 2026.",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T06:02:25.483Z",
+  "date_hr": "Subota, 26. prosinca 2026.",
   "weather": {
-    "icon": "🌧️",
-    "summary": "2–9°C, lagana kiša · 2 mm",
+    "icon": "☁️",
+    "summary": "2–8°C, oblačno",
     "alerts": []
   },
   "fuel": {
-    "current_date": "25.12.2026",
+    "current_date": "26.12.2026",
     "eurodiesel": [
       {
         "company": "Adria Oil",
@@ -63,46 +63,46 @@
     "upcoming_premium": null
   },
   "market": {
-    "updated_at": "2026-12-25T11:55:16.876Z",
-    "btc_usd": 50336,
-    "btc_eur": 46998,
-    "btc_change_24h": 4.37,
-    "usd_eur": 0.9343
+    "updated_at": "2026-12-26T06:02:25.483Z",
+    "btc_usd": 49016,
+    "btc_eur": 45675,
+    "btc_change_24h": -1.46,
+    "usd_eur": 0.9346
   },
   "ai_news": [
     {
-      "title": "In defense of OpenAI&#8217;s anti-capitalist poet AI agents",
-      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "source": "TechCrunch AI"
-    },
-    {
-      "title": "ChatGPT can now generate sound effects for your videos and games",
-      "link": "https://thenextweb.com/news/openai-chatgpt-codex-sound-generation-effects",
+      "title": "Chinese podcast host WavPub blocks Claude, citing 11,857 crawler requests",
+      "link": "https://thenextweb.com/news/wavpub-blocks-claude-anthropic-crawlers-podcasts",
       "source": "The Next Web"
     },
     {
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "source": "TechCrunch AI"
-    },
-    {
-      "title": "Some of Claude’s 222 cryptography notes overstate their claims, review says",
-      "link": "https://thenextweb.com/news/claude-cryptography-notes-review-symbolic-software",
+      "title": "Claude finds a likely 1968 Chinese nuclear test in an Apollo 8 photo",
+      "link": "https://thenextweb.com/news/apollo-8-photo-chinese-nuclear-test-1968-claude-opus",
       "source": "The Next Web"
     },
     {
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "source": "The Verge"
+      "title": "Claude can now store your passwords and sign in to websites for you",
+      "link": "https://thenextweb.com/news/claude-saved-logins-passwords-sign-in-anthropic",
+      "source": "The Next Web"
+    },
+    {
+      "title": "AI chatbots drop safe medical advice when patients argue, study finds",
+      "link": "https://thenextweb.com/news/ai-chatbots-medical-advice-patients-push-back-study",
+      "source": "The Next Web"
+    },
+    {
+      "title": "AI labs’ own safety group adds Nvidia and SpaceX as its role grows",
+      "link": "https://thenextweb.com/news/frontier-model-forum-nvidia-spacex-ai-safety-rules",
+      "source": "The Next Web"
     }
   ],
   "micro_tips": {
     "vscode": {
-      "tip": "Nađi i selektiraj sljedeće pojavljivanje",
-      "keys": "Ctrl+D"
+      "tip": "Multi-cursor: postavi cursor na više mjesta istovremeno",
+      "keys": "Alt+Click"
     },
-    "sql": "Batch INSERT umjesto jednog-po-jednog: INSERT INTO t VALUES (...),(...),...",
-    "oracle": "FETCH FIRST n ROWS ONLY umjesto ROWNUM — kompatibilno s ORDER BY i čitljivije",
-    "regex": "^(?!.*pattern) negative lookahead: \"ova linija ne smije sadržavati X\""
+    "sql": "EXISTS umjesto IN za subqueries — brže jer stane na prvom podudaranju: WHERE EXISTS (SELECT 1 FROM ...)",
+    "oracle": "/*+ INDEX(t ime_indexa) */ forsira specifičan index kad optimizer bira full scan",
+    "regex": "\\b granica riječi: \\bword\\b podudara cijelu riječ, ne \"password\" ili \"swordfish\""
   }
 }
