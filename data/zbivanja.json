@@ -1,39 +1,15 @@
 {
-  "generated_at": "2026-12-26T19:01:28.365Z",
+  "generated_at": "2026-12-26T20:01:27.931Z",
   "stats": {
-    "Mochvara": {
-      "ok": true,
-      "count": 0
-    },
-    "Pogon": {
-      "ok": true,
-      "count": 0
-    },
     "muzika.hr": {
       "ok": true,
       "count": 25
     },
-    "ZeKaeM": {
+    "Mochvara": {
       "ok": true,
-      "count": 0
-    },
-    "Kerempuh": {
-      "ok": true,
-      "count": 0
-    },
-    "Trešnja": {
-      "ok": true,
-      "count": 0
+      "count": 14
     },
     "Lisinski": {
-      "ok": true,
-      "count": 0
-    },
-    "Gavella": {
-      "ok": true,
-      "count": 44
-    },
-    "Komedija": {
       "ok": true,
       "count": 0
     },
@@ -41,57 +17,36 @@
       "ok": true,
       "count": 1
     },
+    "Gavella": {
+      "ok": true,
+      "count": 44
+    },
+    "ZeKaeM": {
+      "ok": true,
+      "count": 1
+    },
+    "Komedija": {
+      "ok": true,
+      "count": 0
+    },
+    "Kerempuh": {
+      "ok": true,
+      "count": 0
+    },
     "HNK Zagreb": {
       "ok": true,
       "count": 114
+    },
+    "Trešnja": {
+      "ok": true,
+      "count": 0
+    },
+    "Pogon": {
+      "ok": false,
+      "error": "The operation was aborted due to timeout"
     }
   },
   "concerts": [
-    {
-      "id": "e9b89f4b73",
-      "title": "Petar Iljič Čajkovski — Rudolf Nurejev Orašar",
-      "venue": "HNK Zagreb",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "concert",
-      "date_iso": "2026-12-11T19:30:00",
-      "date_display": "pet, 11. 12. 2026.",
-      "time": "19:30",
-      "link": "https://hnk.hr/hr/balet/predstave/ora%C5%A1arr2025/#11.12.19.30",
-      "source": "HNK Zagreb",
-      "is_new": false,
-      "first_seen": "2026-10-27T16:01:26.594Z"
-    },
-    {
-      "id": "0670a4b282",
-      "title": "Buč Kesidi",
-      "venue": "Vintage Industrial Bar Savska ulica 160",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "concert",
-      "date_iso": "2026-12-11T20:00:00",
-      "date_display": "pet, 11. 12. 2026.",
-      "time": "20:00",
-      "link": "https://www.muzika.hr/event/buc-kesidi-vintage-industrial-bar-zagreb-2026/",
-      "source": "muzika.hr",
-      "is_new": false,
-      "first_seen": "2026-11-23T06:01:28.078Z"
-    },
-    {
-      "id": "11226f5cab",
-      "title": "JeboTon fešta",
-      "venue": "Grada Vukovara 68",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "concert",
-      "date_iso": "2026-12-11T20:00:00",
-      "date_display": "pet, 11. 12. 2026.",
-      "time": "20:00",
-      "link": "https://www.muzika.hr/event/jeboton-festa-zagreb/",
-      "source": "muzika.hr",
-      "is_new": false,
-      "first_seen": "2026-11-28T14:39:50.938Z"
-    },
     {
       "id": "97de742053",
       "title": "Back to nulte",
