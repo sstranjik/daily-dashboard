@@ -1,15 +1,10 @@
 {
-  "last_updated": "2026-12-26T11:24:53.371Z",
+  "last_updated": "2026-12-27T06:02:09.598Z",
   "location": {
     "lat": 45.8202433,
     "lon": 15.8835749
   },
   "non_working_days": [
-    {
-      "date": "2026-12-26",
-      "type": "holiday",
-      "label": "Sveti Stjepan"
-    },
     {
       "date": "2026-12-27",
       "type": "sunday",
@@ -19,6 +14,11 @@
       "date": "2027-01-01",
       "type": "holiday",
       "label": "Nova godina"
+    },
+    {
+      "date": "2027-01-03",
+      "type": "sunday",
+      "label": "Nedjelja"
     }
   ],
   "stores": [
@@ -32,11 +32,6 @@
       "dist": 48,
       "hours": [
         {
-          "date": "2026-12-26",
-          "open": true,
-          "time": "07:00-14:00"
-        },
-        {
           "date": "2026-12-27",
           "open": true,
           "time": "07:00-21:00"
@@ -45,6 +40,11 @@
           "date": "2027-01-01",
           "open": true,
           "time": "07:00-14:00"
+        },
+        {
+          "date": "2027-01-03",
+          "open": true,
+          "time": "07:00-21:00"
         }
       ]
     },
@@ -58,14 +58,19 @@
       "dist": 193,
       "hours": [
         {
-          "date": "2026-12-26",
-          "open": false,
-          "time": null
+          "date": "2026-12-27",
+          "open": true,
+          "time": "07:00-21:00"
         },
         {
-          "date": "2026-12-27",
-          "open": false,
-          "time": null
+          "date": "2027-01-01",
+          "open": true,
+          "time": "07:00-14:00"
+        },
+        {
+          "date": "2027-01-03",
+          "open": true,
+          "time": "07:00-21:00"
         }
       ]
     },
@@ -79,11 +84,6 @@
       "dist": 372,
       "hours": [
         {
-          "date": "2026-12-26",
-          "open": false,
-          "time": null
-        },
-        {
           "date": "2026-12-27",
           "open": true,
           "time": "08:00-20:00"
@@ -92,6 +92,11 @@
           "date": "2027-01-01",
           "open": false,
           "time": null
+        },
+        {
+          "date": "2027-01-03",
+          "open": true,
+          "time": "08:00-20:00"
         }
       ]
     },
@@ -125,11 +130,6 @@
       "dist": 417,
       "hours": [
         {
-          "date": "2026-12-26",
-          "open": false,
-          "time": null
-        },
-        {
           "date": "2026-12-27",
           "open": true,
           "time": "08:00-20:00"
@@ -138,6 +138,11 @@
           "date": "2027-01-01",
           "open": false,
           "time": null
+        },
+        {
+          "date": "2027-01-03",
+          "open": true,
+          "time": "08:00-20:00"
         }
       ]
     },
@@ -151,11 +156,6 @@
       "dist": 450,
       "hours": [
         {
-          "date": "2026-12-26",
-          "open": false,
-          "time": null
-        },
-        {
           "date": "2026-12-27",
           "open": true,
           "time": "09:00-20:00"
@@ -164,6 +164,11 @@
           "date": "2027-01-01",
           "open": false,
           "time": null
+        },
+        {
+          "date": "2027-01-03",
+          "open": true,
+          "time": "09:00-20:00"
         }
       ]
     },
@@ -247,11 +252,6 @@
       "dist": 606,
       "hours": [
         {
-          "date": "2026-12-26",
-          "open": true,
-          "time": "07:00-14:00"
-        },
-        {
           "date": "2026-12-27",
           "open": true,
           "time": "07:00-21:00"
@@ -260,6 +260,11 @@
           "date": "2027-01-01",
           "open": true,
           "time": "07:00-14:00"
+        },
+        {
+          "date": "2027-01-03",
+          "open": true,
+          "time": "07:00-21:00"
         }
       ]
     },
@@ -313,17 +318,17 @@
       "dist": 755,
       "hours": [
         {
-          "date": "2026-12-26",
-          "open": false,
-          "time": null
-        },
-        {
           "date": "2026-12-27",
           "open": false,
           "time": null
         },
         {
           "date": "2027-01-01",
+          "open": false,
+          "time": null
+        },
+        {
+          "date": "2027-01-03",
           "open": false,
           "time": null
         }
@@ -409,17 +414,17 @@
       "dist": 828,
       "hours": [
         {
-          "date": "2026-12-26",
-          "open": true,
-          "time": "08:00-14:00"
-        },
-        {
           "date": "2026-12-27",
           "open": true,
           "time": "08:00-14:00"
         },
         {
           "date": "2027-01-01",
+          "open": true,
+          "time": "08:00-14:00"
+        },
+        {
+          "date": "2027-01-03",
           "open": true,
           "time": "08:00-14:00"
         }
@@ -455,17 +460,17 @@
       "dist": 841,
       "hours": [
         {
-          "date": "2026-12-26",
-          "open": true,
-          "time": "07:00-20:00"
-        },
-        {
           "date": "2026-12-27",
           "open": true,
           "time": "07:00-20:00"
         },
         {
           "date": "2027-01-01",
+          "open": true,
+          "time": "07:00-20:00"
+        },
+        {
+          "date": "2027-01-03",
           "open": true,
           "time": "07:00-20:00"
         }
@@ -511,17 +516,17 @@
       "dist": 856,
       "hours": [
         {
-          "date": "2026-12-26",
-          "open": true,
-          "time": "07:00-15:00"
-        },
-        {
           "date": "2026-12-27",
           "open": true,
           "time": "07:00-15:00"
         },
         {
           "date": "2027-01-01",
+          "open": true,
+          "time": "07:00-15:00"
+        },
+        {
+          "date": "2027-01-03",
           "open": true,
           "time": "07:00-15:00"
         }
@@ -557,11 +562,6 @@
       "dist": 888,
       "hours": [
         {
-          "date": "2026-12-26",
-          "open": false,
-          "time": null
-        },
-        {
           "date": "2026-12-27",
           "open": true,
           "time": "08:00-20:00"
@@ -570,6 +570,11 @@
           "date": "2027-01-01",
           "open": false,
           "time": null
+        },
+        {
+          "date": "2027-01-03",
+          "open": true,
+          "time": "08:00-20:00"
         }
       ]
     },
@@ -713,11 +718,6 @@
       "dist": 987,
       "hours": [
         {
-          "date": "2026-12-26",
-          "open": false,
-          "time": null
-        },
-        {
           "date": "2026-12-27",
           "open": true,
           "time": "08:00-20:00"
@@ -726,6 +726,11 @@
           "date": "2027-01-01",
           "open": false,
           "time": null
+        },
+        {
+          "date": "2027-01-03",
+          "open": true,
+          "time": "08:00-20:00"
         }
       ]
     },
@@ -899,11 +904,6 @@
       "dist": 1204,
       "hours": [
         {
-          "date": "2026-12-26",
-          "open": true,
-          "time": "07:00-14:00"
-        },
-        {
           "date": "2026-12-27",
           "open": true,
           "time": "07:00-21:00"
@@ -912,6 +912,11 @@
           "date": "2027-01-01",
           "open": true,
           "time": "07:00-14:00"
+        },
+        {
+          "date": "2027-01-03",
+          "open": true,
+          "time": "07:00-21:00"
         }
       ]
     },
@@ -945,17 +950,17 @@
       "dist": 1275,
       "hours": [
         {
-          "date": "2026-12-26",
-          "open": true,
-          "time": "08:00-15:00"
-        },
-        {
           "date": "2026-12-27",
           "open": true,
           "time": "08:00-15:00"
         },
         {
           "date": "2027-01-01",
+          "open": true,
+          "time": "08:00-15:00"
+        },
+        {
+          "date": "2027-01-03",
           "open": true,
           "time": "08:00-15:00"
         }
@@ -1001,11 +1006,6 @@
       "dist": 1418,
       "hours": [
         {
-          "date": "2026-12-26",
-          "open": false,
-          "time": null
-        },
-        {
           "date": "2026-12-27",
           "open": true,
           "time": "08:00-21:00"
@@ -1014,6 +1014,11 @@
           "date": "2027-01-01",
           "open": false,
           "time": null
+        },
+        {
+          "date": "2027-01-03",
+          "open": true,
+          "time": "08:00-21:00"
         }
       ]
     },

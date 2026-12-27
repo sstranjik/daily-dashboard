@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "date": "2026-12-26",
-  "generated_at": "2026-12-26T11:25:16.694Z",
-  "date_hr": "Subota, 26. prosinca 2026.",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T06:02:33.474Z",
+  "date_hr": "Nedjelja, 27. prosinca 2026.",
   "weather": {
-    "icon": "☁️",
-    "summary": "2–8°C, oblačno",
+    "icon": "🌧️",
+    "summary": "5–7°C, lagana kiša",
     "alerts": []
   },
   "fuel": {
-    "current_date": "26.12.2026",
+    "current_date": "27.12.2026",
     "eurodiesel": [
       {
         "company": "Adria Oil",
@@ -63,46 +63,46 @@
     "upcoming_premium": null
   },
   "market": {
-    "updated_at": "2026-12-26T11:25:16.694Z",
-    "btc_usd": 49292,
-    "btc_eur": 46050,
-    "btc_change_24h": -1.93,
-    "usd_eur": 0.9346
+    "updated_at": "2026-12-27T06:02:33.474Z",
+    "btc_usd": 49219,
+    "btc_eur": 45903,
+    "btc_change_24h": 0.46,
+    "usd_eur": 0.9344
   },
   "ai_news": [
     {
-      "title": "Chinese podcast host WavPub blocks Claude, citing 11,857 crawler requests",
-      "link": "https://thenextweb.com/news/wavpub-blocks-claude-anthropic-crawlers-podcasts",
+      "title": "North Korean hackers used US AI to steal faces and crypto, WSJ reports",
+      "link": "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj",
       "source": "The Next Web"
     },
     {
-      "title": "Claude finds a likely 1968 Chinese nuclear test in an Apollo 8 photo",
-      "link": "https://thenextweb.com/news/apollo-8-photo-chinese-nuclear-test-1968-claude-opus",
+      "title": "Amazon in talks to open its store to Meta and OpenAI agents, FT reports",
+      "link": "https://thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft",
       "source": "The Next Web"
     },
     {
-      "title": "Claude can now store your passwords and sign in to websites for you",
-      "link": "https://thenextweb.com/news/claude-saved-logins-passwords-sign-in-anthropic",
+      "title": "AI agenti planiraju vjenčanje, a papa pita gdje je tu čovjek",
+      "link": "https://www.bug.hr/dogadjaji/ai-agenti-planiraju-vjencanje-a-papa-pita-gdje-je-tu-covjek-65483",
+      "source": "Bug.hr"
+    },
+    {
+      "title": "Developer plays a vinyl record with an iPhone camera and GPT-6.3 Astra",
+      "link": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera",
       "source": "The Next Web"
     },
     {
-      "title": "AI chatbots drop safe medical advice when patients argue, study finds",
-      "link": "https://thenextweb.com/news/ai-chatbots-medical-advice-patients-push-back-study",
-      "source": "The Next Web"
-    },
-    {
-      "title": "AI labs’ own safety group adds Nvidia and SpaceX as its role grows",
-      "link": "https://thenextweb.com/news/frontier-model-forum-nvidia-spacex-ai-safety-rules",
+      "title": "Claude Opus silently cut protein data, a Stanford researcher says",
+      "link": "https://thenextweb.com/news/claude-opus-protein-data-removed-stanford-fang-wu",
       "source": "The Next Web"
     }
   ],
   "micro_tips": {
     "vscode": {
-      "tip": "Multi-cursor: postavi cursor na više mjesta istovremeno",
-      "keys": "Alt+Click"
+      "tip": "Command Palette: brzi pristup svim komandama",
+      "keys": "Ctrl+Shift+P"
     },
-    "sql": "EXISTS umjesto IN za subqueries — brže jer stane na prvom podudaranju: WHERE EXISTS (SELECT 1 FROM ...)",
-    "oracle": "/*+ INDEX(t ime_indexa) */ forsira specifičan index kad optimizer bira full scan",
-    "regex": "\\b granica riječi: \\bword\\b podudara cijelu riječ, ne \"password\" ili \"swordfish\""
+    "sql": "Nikad SELECT * u produkciji — navedi kolone, manji I/O i bolji cache plan",
+    "oracle": "/*+ PARALLEL(t 4) */ paralelno izvršavanje querija na N thread-ova",
+    "regex": "(?:group) non-capturing group: grupiraj bez pamćenja za veće performanse"
   }
 }
