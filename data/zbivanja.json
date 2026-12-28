@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-28T17:01:31.207Z",
+  "generated_at": "2026-12-28T18:01:23.571Z",
   "stats": {
     "muzika.hr": {
       "ok": true,
       "count": 25
     },
-    "Mochvara": {
-      "ok": true,
-      "count": 14
-    },
     "Lisinski": {
       "ok": true,
       "count": 0
+    },
+    "Mochvara": {
+      "ok": true,
+      "count": 14
     },
     "Gavella": {
       "ok": true,
@@ -33,10 +33,6 @@
       "ok": true,
       "count": 0
     },
-    "Pogon": {
-      "ok": true,
-      "count": 0
-    },
     "HNK Zagreb": {
       "ok": true,
       "count": 114
@@ -44,6 +40,10 @@
     "Trešnja": {
       "ok": true,
       "count": 0
+    },
+    "Pogon": {
+      "ok": false,
+      "error": "The operation was aborted due to timeout"
     }
   },
   "concerts": [
@@ -1051,6 +1051,21 @@
       "source": "HNK Zagreb",
       "is_new": false,
       "first_seen": "2026-12-18T10:01:35.353Z"
+    },
+    {
+      "id": "2b739a19ae",
+      "title": "DUBRAVKO LAPAINE U KOPRIVI",
+      "venue": "O LAPAINE U KOPRIVI MMC Kopriva Ilica 196",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "concert",
+      "date_iso": "2027-01-09T19:30:00",
+      "date_display": "sub, 09. 01. 2027.",
+      "time": "19:30",
+      "link": "https://www.muzika.hr/event/dubravko-lapaine-u-koprivi/",
+      "source": "muzika.hr",
+      "is_new": true,
+      "first_seen": "2026-12-28T18:01:23.571Z"
     },
     {
       "id": "bde89b5af9",
@@ -4207,5 +4222,5 @@
       "first_seen": "2026-12-19T22:46:21.619Z"
     }
   ],
-  "new_count": 3
+  "new_count": 4
 }
