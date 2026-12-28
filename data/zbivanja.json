@@ -1,19 +1,15 @@
 {
-  "generated_at": "2026-12-27T22:41:48.608Z",
+  "generated_at": "2026-12-28T06:01:25.917Z",
   "stats": {
     "muzika.hr": {
       "ok": true,
       "count": 25
     },
+    "Mochvara": {
+      "ok": true,
+      "count": 14
+    },
     "Lisinski": {
-      "ok": true,
-      "count": 0
-    },
-    "Gavella": {
-      "ok": true,
-      "count": 44
-    },
-    "Komedija": {
       "ok": true,
       "count": 0
     },
@@ -21,7 +17,19 @@
       "ok": true,
       "count": 1
     },
-    "Mochvara": {
+    "Gavella": {
+      "ok": true,
+      "count": 44
+    },
+    "ZeKaeM": {
+      "ok": true,
+      "count": 1
+    },
+    "Komedija": {
+      "ok": true,
+      "count": 0
+    },
+    "Kerempuh": {
       "ok": true,
       "count": 0
     },
@@ -29,39 +37,16 @@
       "ok": true,
       "count": 114
     },
-    "Trešnja": {
-      "ok": false,
-      "error": "fetch failed"
-    },
-    "ZeKaeM": {
-      "ok": false,
-      "error": "fetch failed"
-    },
     "Pogon": {
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true,
+      "count": 0
     },
-    "Kerempuh": {
-      "ok": false,
-      "error": "fetch failed"
+    "Trešnja": {
+      "ok": true,
+      "count": 0
     }
   },
   "concerts": [
-    {
-      "id": "b73a173855",
-      "title": "22. Sajam Gramofonskih Ploča u Zagrebu",
-      "venue": "Dvorana Klasične gimnazije Križanićeva 4a",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "concert",
-      "date_iso": "2026-12-13T00:00:00",
-      "date_display": "ned, 13. 12. 2026.",
-      "time": null,
-      "link": "https://www.muzika.hr/event/22-sajam-gramofonskih-ploca-u-zagrebu/",
-      "source": "muzika.hr",
-      "is_new": false,
-      "first_seen": "2026-12-03T11:01:26.976Z"
-    },
     {
       "id": "88448eb5a5",
       "title": "Nagrade Hrvatske glazbene mladeži Gala koncert laureata i svečana dodjela 38. Nagrade „Ivo Vuljević“",
