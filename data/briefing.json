@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "date": "2026-12-27",
-  "generated_at": "2026-12-27T11:33:27.150Z",
-  "date_hr": "Nedjelja, 27. prosinca 2026.",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T06:02:32.256Z",
+  "date_hr": "Ponedjeljak, 28. prosinca 2026.",
   "weather": {
-    "icon": "🌫️",
-    "summary": "4–7°C, magla",
+    "icon": "☁️",
+    "summary": "3–8°C, oblačno",
     "alerts": []
   },
   "fuel": {
-    "current_date": "27.12.2026",
+    "current_date": "28.12.2026",
     "eurodiesel": [
       {
         "company": "Adria Oil",
@@ -63,46 +63,46 @@
     "upcoming_premium": null
   },
   "market": {
-    "updated_at": "2026-12-27T11:33:27.150Z",
-    "btc_usd": 49744,
-    "btc_eur": 46392,
-    "btc_change_24h": 1.05,
-    "usd_eur": 0.9344
+    "updated_at": "2026-12-28T06:02:32.256Z",
+    "btc_usd": 48352,
+    "btc_eur": 45274,
+    "btc_change_24h": -1.79,
+    "usd_eur": 0.9347
   },
   "ai_news": [
     {
-      "title": "North Korean hackers used US AI to steal faces and crypto, WSJ reports",
-      "link": "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj",
+      "title": "Claude Code’s creator hasn’t read every code change ‘in a while’",
+      "link": "https://thenextweb.com/news/claude-code-creator-boris-cherny-tips-code-changes",
       "source": "The Next Web"
     },
     {
-      "title": "Amazon in talks to open its store to Meta and OpenAI agents, FT reports",
-      "link": "https://thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft",
-      "source": "The Next Web"
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "title": "Amazon se \"uplašio\" filma o Samu Altmanu. Tko će onda snimati istine o eri umjetne inteligencije?",
+      "link": "https://magnet.bug.hr/film/amazon-se-uplasio-filma-o-samu-altmanu-tko-ce-onda-snimati-istine-o-eri-65474",
+      "source": "Bug.hr"
+    },
+    {
+      "title": "Sam Altman pretvara svoje imanje u utvrdu za preživljavanje",
+      "link": "https://www.bug.hr/osobe/sam-altman-pretvara-svoje-imanje-u-utvrdu-za-prezivljavanje-65506",
+      "source": "Bug.hr"
     },
     {
       "title": "State agency confirms collapse at Nscale’s data centre site for Anthropic",
       "link": "https://thenextweb.com/news/nscale-data-centre-collapse-anthropic-monarch",
       "source": "The Next Web"
-    },
-    {
-      "title": "AI agenti planiraju vjenčanje, a papa pita gdje je tu čovjek",
-      "link": "https://www.bug.hr/dogadjaji/ai-agenti-planiraju-vjencanje-a-papa-pita-gdje-je-tu-covjek-65483",
-      "source": "Bug.hr"
-    },
-    {
-      "title": "Developer plays a vinyl record with an iPhone camera and GPT-6.3 Astra",
-      "link": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera",
-      "source": "The Next Web"
     }
   ],
   "micro_tips": {
     "vscode": {
-      "tip": "Command Palette: brzi pristup svim komandama",
-      "keys": "Ctrl+Shift+P"
+      "tip": "Rename Symbol svuda u projektu (refactoring)",
+      "keys": "F2"
     },
-    "sql": "Nikad SELECT * u produkciji — navedi kolone, manji I/O i bolji cache plan",
-    "oracle": "/*+ PARALLEL(t 4) */ paralelno izvršavanje querija na N thread-ova",
-    "regex": "(?:group) non-capturing group: grupiraj bez pamćenja za veće performanse"
+    "sql": "Covering index: uključi sve kolone iz WHERE + SELECT u index pa nema pristupa tablici",
+    "oracle": "/*+ NO_MERGE(v) */ sprječava merging inline viewa s parent queryjem",
+    "regex": "(?=pattern) lookahead: \"iza ovog mora slijediti X\" bez konzumiranja znakova"
   }
 }
