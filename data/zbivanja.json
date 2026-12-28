@@ -1,14 +1,6 @@
 {
-  "generated_at": "2026-12-28T06:01:23.512Z",
+  "generated_at": "2026-12-28T07:01:31.188Z",
   "stats": {
-    "muzika.hr": {
-      "ok": true,
-      "count": 25
-    },
-    "Mochvara": {
-      "ok": true,
-      "count": 14
-    },
     "Lisinski": {
       "ok": true,
       "count": 0
@@ -16,6 +8,10 @@
     "Tvornica": {
       "ok": true,
       "count": 1
+    },
+    "Mochvara": {
+      "ok": true,
+      "count": 14
     },
     "Gavella": {
       "ok": true,
@@ -29,21 +25,25 @@
       "ok": true,
       "count": 0
     },
-    "Pogon": {
+    "muzika.hr": {
       "ok": true,
-      "count": 0
-    },
-    "Kerempuh": {
-      "ok": true,
-      "count": 0
+      "count": 25
     },
     "HNK Zagreb": {
       "ok": true,
       "count": 114
     },
-    "Trešnja": {
+    "Kerempuh": {
       "ok": true,
       "count": 0
+    },
+    "Trešnja": {
+      "ok": false,
+      "error": "fetch failed"
+    },
+    "Pogon": {
+      "ok": false,
+      "error": "fetch failed"
     }
   },
   "concerts": [
