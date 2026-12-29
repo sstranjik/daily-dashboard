@@ -1,15 +1,16 @@
 {
   "version": 2,
-  "date": "2026-12-28",
-  "generated_at": "2026-12-28T13:52:40.273Z",
-  "date_hr": "Ponedjeljak, 28. prosinca 2026.",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T06:02:41.410Z",
+  "date_hr": "Utorak, 29. prosinca 2026.",
   "weather": {
-    "icon": "☁️",
-    "summary": "3–9°C, oblačno",
-    "alerts": []
+    "icon": "🌡️",
+    "summary": "Vremenski podaci nedostupni",
+    "alerts": [],
+    "error": "The operation was aborted due to timeout"
   },
   "fuel": {
-    "current_date": "28.12.2026",
+    "current_date": "29.12.2026",
     "eurodiesel": [
       {
         "company": "Adria Oil",
@@ -21,41 +22,41 @@
       },
       {
         "company": "INA",
-        "price": 1.67
+        "price": 1.69
       },
       {
         "company": "LUKOIL Croatia",
-        "price": 1.67
+        "price": 1.69
       },
       {
         "company": "Petrol",
-        "price": 1.67
+        "price": 1.69
       },
       {
         "company": "Tifon",
-        "price": 1.67
+        "price": 1.69
       }
     ],
     "premium_eurodiesel": [
       {
         "company": "LUKOIL Croatia",
-        "price": 1.83
+        "price": 1.85
       },
       {
         "company": "INA",
-        "price": 1.92
+        "price": 1.94
       },
       {
         "company": "Petrol",
-        "price": 1.92
+        "price": 1.94
       },
       {
         "company": "Tifon",
-        "price": 1.92
+        "price": 1.94
       },
       {
         "company": "Coral Croatia",
-        "price": 2.03
+        "price": 2.05
       }
     ],
     "upcoming_date": null,
@@ -63,46 +64,46 @@
     "upcoming_premium": null
   },
   "market": {
-    "updated_at": "2026-12-28T13:52:40.273Z",
-    "btc_usd": 48578,
-    "btc_eur": 45533,
-    "btc_change_24h": -1.85,
-    "usd_eur": 0.9347
+    "updated_at": "2026-12-29T06:02:41.410Z",
+    "btc_usd": 49001,
+    "btc_eur": 45925,
+    "btc_change_24h": 1.2,
+    "usd_eur": 0.9364
   },
   "ai_news": [
+    {
+      "title": "EleutherAI expects to swap Claude for Gemini, The Information reports",
+      "link": "https://thenextweb.com/news/eleutherai-claude-gemini-anthropic-research-limits",
+      "source": "The Next Web"
+    },
     {
       "title": "Google bars Gemini from helping to break widely used encryption",
       "link": "https://thenextweb.com/news/google-gemini-encryption-safeguards-carbon-neon",
       "source": "The Next Web"
     },
     {
-      "title": "Anthropic turns off a hidden Claude check that scanned some computers",
-      "link": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic",
+      "title": "OpenAI’s Codex can now preview iPhone apps in a browser, no Xcode needed",
+      "link": "https://thenextweb.com/news/openai-codex-cloud-iphone-apps-without-xcode",
       "source": "The Next Web"
     },
     {
-      "title": "Claude Code’s creator hasn’t read every code change ‘in a while’",
-      "link": "https://thenextweb.com/news/claude-code-creator-boris-cherny-tips-code-changes",
-      "source": "The Next Web"
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "source": "TechCrunch AI"
     },
     {
-      "title": "A click on ‘approve’ won’t shield AI agent firms, South Korea says",
-      "link": "https://thenextweb.com/news/south-korea-ai-agents-privacy-guide-user-approval",
+      "title": "AWS details its Codex-powered OpenAI agents, free during preview",
+      "link": "https://thenextweb.com/news/aws-bedrock-managed-agents-openai-codex-preview",
       "source": "The Next Web"
-    },
-    {
-      "title": "Anthropic je potajno špijunirao korisnike",
-      "link": "https://www.tportal.hr/tehno/clanak/anthropic-je-potajno-spijunirao-korisnike-20261228",
-      "source": "Tportal"
     }
   ],
   "micro_tips": {
     "vscode": {
-      "tip": "Rename Symbol svuda u projektu (refactoring)",
-      "keys": "F2"
+      "tip": "Quick Fix i Code Actions na trenutnoj poziciji",
+      "keys": "Ctrl+."
     },
-    "sql": "Covering index: uključi sve kolone iz WHERE + SELECT u index pa nema pristupa tablici",
-    "oracle": "/*+ NO_MERGE(v) */ sprječava merging inline viewa s parent queryjem",
-    "regex": "(?=pattern) lookahead: \"iza ovog mora slijediti X\" bez konzumiranja znakova"
+    "sql": "Window funkcije (ROW_NUMBER, LAG, LEAD) umjesto self-join za redosljed i razlike",
+    "oracle": "/*+ RESULT_CACHE */ cache-ira rezultat funkcije u SGA za ponovljene pozive",
+    "regex": ".+? lazy quantifier: stane na prvom mogućem podudaranju, ne zadnjem"
   }
 }
