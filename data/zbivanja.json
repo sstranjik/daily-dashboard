@@ -1,13 +1,9 @@
 {
-  "generated_at": "2026-12-29T14:01:25.005Z",
+  "generated_at": "2026-12-29T14:07:08.653Z",
   "stats": {
-    "muzika.hr": {
-      "ok": true,
-      "count": 25
-    },
     "Mochvara": {
       "ok": true,
-      "count": 14
+      "count": 0
     },
     "Lisinski": {
       "ok": true,
@@ -21,29 +17,33 @@
       "ok": true,
       "count": 43
     },
-    "ZeKaeM": {
-      "ok": true,
-      "count": 1
-    },
     "Komedija": {
       "ok": true,
       "count": 0
     },
-    "Kerempuh": {
+    "muzika.hr": {
       "ok": true,
-      "count": 0
+      "count": 25
     },
     "HNK Zagreb": {
       "ok": true,
       "count": 113
     },
     "Trešnja": {
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "error": "fetch failed"
+    },
+    "Kerempuh": {
+      "ok": false,
+      "error": "fetch failed"
     },
     "Pogon": {
       "ok": false,
-      "error": "The operation was aborted due to timeout"
+      "error": "fetch failed"
+    },
+    "ZeKaeM": {
+      "ok": false,
+      "error": "fetch failed"
     }
   },
   "concerts": [
@@ -978,6 +978,21 @@
       "first_seen": "2026-12-19T15:01:32.568Z"
     },
     {
+      "id": "f0eea0a7b1",
+      "title": "TiMater - promocija albuma \"Bez gubitaka\"",
+      "venue": "Zagreb",
+      "city": "Croatia",
+      "country": "HR",
+      "category": "concert",
+      "date_iso": "2027-01-08T20:00:00",
+      "date_display": "pet, 08. 01. 2027.",
+      "time": "20:00",
+      "link": "https://www.muzika.hr/event/timater-promocija-albuma-bez-gubitaka-sax/",
+      "source": "muzika.hr",
+      "is_new": true,
+      "first_seen": "2026-12-29T14:07:08.653Z"
+    },
+    {
       "id": "d9b7bae59f",
       "title": "Iron Maiden Tribute by Made In Iron",
       "venue": "Vintage Industrial Bar Savska ulica 160",
@@ -1169,7 +1184,7 @@
       "time": null,
       "link": "https://www.muzika.hr/event/pearl-jam-tribute-by-jeremys-alive-zagreb-2027/",
       "source": "muzika.hr",
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-17T10:01:26.857Z"
     },
     {
