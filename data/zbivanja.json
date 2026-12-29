@@ -1,17 +1,13 @@
 {
-  "generated_at": "2026-12-29T11:01:28.324Z",
+  "generated_at": "2026-12-29T12:01:32.387Z",
   "stats": {
-    "muzika.hr": {
+    "Mochvara": {
       "ok": true,
-      "count": 25
+      "count": 14
     },
     "Lisinski": {
       "ok": true,
       "count": 0
-    },
-    "Mochvara": {
-      "ok": true,
-      "count": 14
     },
     "Gavella": {
       "ok": true,
@@ -21,6 +17,10 @@
       "ok": true,
       "count": 1
     },
+    "muzika.hr": {
+      "ok": true,
+      "count": 25
+    },
     "ZeKaeM": {
       "ok": true,
       "count": 1
@@ -29,13 +29,13 @@
       "ok": true,
       "count": 0
     },
-    "HNK Zagreb": {
-      "ok": true,
-      "count": 113
-    },
     "Kerempuh": {
       "ok": true,
       "count": 0
+    },
+    "HNK Zagreb": {
+      "ok": true,
+      "count": 113
     },
     "Pogon": {
       "ok": true,
@@ -736,6 +736,21 @@
       "source": "Mochvara",
       "is_new": false,
       "first_seen": "2026-12-20T06:01:20.370Z"
+    },
+    {
+      "id": "1988b12e55",
+      "title": "Rasprodano: Cinkuši",
+      "venue": "Mochvara",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "concert",
+      "date_iso": "2026-12-30T20:00:00",
+      "date_display": "sri, 30. 12. 2026.",
+      "time": "20:00",
+      "link": "https://mochvara.hr/event-detail/6b17deec7c647bf90bf64a4a/",
+      "source": "Mochvara",
+      "is_new": true,
+      "first_seen": "2026-12-29T12:01:32.387Z"
     },
     {
       "id": "f8250541bb",
@@ -4237,5 +4252,5 @@
       "first_seen": "2026-12-19T22:46:21.619Z"
     }
   ],
-  "new_count": 3
+  "new_count": 4
 }
