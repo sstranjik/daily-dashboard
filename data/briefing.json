@@ -1,24 +1,23 @@
 {
   "version": 2,
   "date": "2026-12-29",
-  "generated_at": "2026-12-29T06:02:41.410Z",
+  "generated_at": "2026-12-29T13:16:24.254Z",
   "date_hr": "Utorak, 29. prosinca 2026.",
   "weather": {
-    "icon": "🌡️",
-    "summary": "Vremenski podaci nedostupni",
-    "alerts": [],
-    "error": "The operation was aborted due to timeout"
+    "icon": "🌫️",
+    "summary": "0–9°C, magla",
+    "alerts": []
   },
   "fuel": {
     "current_date": "29.12.2026",
     "eurodiesel": [
       {
-        "company": "Adria Oil",
+        "company": "Coral Croatia",
         "price": 1.67
       },
       {
-        "company": "Coral Croatia",
-        "price": 1.67
+        "company": "Adria Oil",
+        "price": 1.69
       },
       {
         "company": "INA",
@@ -64,10 +63,10 @@
     "upcoming_premium": null
   },
   "market": {
-    "updated_at": "2026-12-29T06:02:41.410Z",
-    "btc_usd": 49001,
-    "btc_eur": 45925,
-    "btc_change_24h": 1.2,
+    "updated_at": "2026-12-29T13:16:24.254Z",
+    "btc_usd": 48275,
+    "btc_eur": 45277,
+    "btc_change_24h": -0.02,
     "usd_eur": 0.9364
   },
   "ai_news": [
@@ -77,9 +76,9 @@
       "source": "The Next Web"
     },
     {
-      "title": "Google bars Gemini from helping to break widely used encryption",
-      "link": "https://thenextweb.com/news/google-gemini-encryption-safeguards-carbon-neon",
-      "source": "The Next Web"
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "source": "The Verge"
     },
     {
       "title": "OpenAI’s Codex can now preview iPhone apps in a browser, no Xcode needed",
