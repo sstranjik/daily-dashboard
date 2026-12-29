@@ -1,9 +1,633 @@
 {
-  "last_updated": "2026-12-28T21:01:22.942Z",
+  "last_updated": "2026-12-29T00:03:04.265Z",
   "source_count": 11,
   "items": [
     {
+      "id": "tportal-0",
+      "title": "IT-jevci, tražite posao? Izdvojili smo pet zanimljivih oglasa",
+      "summary": "Ako se među tvojim novogodišnjim odlukama nalazi i promjena posla, ne moraš čekati da 31. prosinca otkuca ponoć. Na portalu MojPosao već te čekaju zanimljive poslovne prilike, a mi smo izdvojili nekoliko njih",
+      "link": "https://www.tportal.hr/tehno/clanak/it-jevci-trazite-posao-izdvojili-smo-pet-zanimljivih-oglasa-20261228",
+      "published": "2026-12-29T00:00:00.000Z",
+      "source": "Tportal",
+      "category": "general",
+      "xml_category": "tech",
+      "tags": [],
+      "image": "https://www.tportal.hr/media/thumbnail/500x300/2833604.jpeg?cropId=0"
+    },
+    {
       "id": "večernji-list-0",
+      "title": "Novi besplatni alat za vozače u Hrvatskoj: Upišete '60 u 40' i odmah znate kolika je kazna",
+      "summary": "U segmentu Zaustavljanje i parkiranje izdvaja se pojam 'Pauk je odnio automobil'. Ta potkategorija otvara izbor između deset gradova. Zasad se nude Zagreb, Split, Rijeka, Osijek, Zadar, Pula, Šibenik, Dubrovnik, Poreč i Opatija. Za njih se nude odgovori na pitanje o lokaciji odvezenog nepropisno par",
+      "link": "https://www.vecernji.hr/barkod/vodic-kroz-kazne-kroz-dva-klika-do-lokacije-izgubljenog-auta-i-iznosa-za-uguravanje-u-raskrizje-2026324",
+      "published": "2026-12-28T23:06:00.000Z",
+      "source": "Večernji list",
+      "category": "general",
+      "xml_category": "",
+      "tags": [],
+      "image": "https://www.vecernji.hr/media/img/83/15/0f9b7e10aac022c46629.png"
+    },
+    {
+      "id": "tportal-1",
+      "title": "Dnevni horoskop za 29.12.: Vodenjacima se isplatilo vjerovati u sebe, Vagama ljubav uljepšava kraj godine",
+      "summary": "Posljednji dani prosinca pojedinim horoskopskim znakovima mogli bi donijeti prilike kojima se više nisu nadali, ugodna financijska iznenađenja i razgovore koji će promijeniti njihov pogled na budućnost. Dok će neki imati razloga za slavlje i prije dočeka Nove godine, drugi će napokon skupiti hrabros",
+      "link": "https://www.tportal.hr/lifestyle/clanak/dnevni-horoskop-za-29-12-vodenjacima-se-isplatilo-vjerovati-u-sebe-vagama-ljubav-uljepsava-kraj-godine-20261228",
+      "published": "2026-12-28T23:00:00.000Z",
+      "source": "Tportal",
+      "category": "general",
+      "xml_category": "lifestyle",
+      "tags": [],
+      "image": "https://www.tportal.hr/media/thumbnail/500x300/2841109.jpeg?cropId=4376767"
+    },
+    {
+      "id": "tportal-0",
+      "title": "Hitno se sastaje Vijeće sigurnosti UN-a",
+      "summary": "Vijeće sigurnosti Ujedinjenih naroda (UN) u utorak će održati izvanredni sastanak povodom američkog napada na Kubu, izvijestila je njemačka novinska agencija dpa",
+      "link": "https://www.tportal.hr/vijesti/clanak/hitno-se-sastaje-vijece-sigurnosti-un-a-20261228",
+      "published": "2026-12-28T22:53:00.000Z",
+      "source": "Tportal",
+      "category": "general",
+      "xml_category": "vijesti",
+      "tags": [],
+      "image": "https://www.tportal.hr/media/thumbnail/500x300/2667282.jpeg?cropId=0"
+    },
+    {
+      "id": "index-0",
+      "title": "Korado Korlević: Psi su u društvu, ovog trenutka, štetniji nego petarde",
+      "summary": "ASTRONOM Korado Korlević tvrdi da su psi štetniji za društvo nego petarde jer uzrokuju medicinsku štetu i smanjuju potrebu ljudi za djecom",
+      "link": "https://www.index.hr/vijesti/clanak/korado-korlevic-psi-su-u-drustvu-ovog-trenutka-stetniji-nego-petarde/2873738.aspx",
+      "published": "2026-12-28T22:48:00.000Z",
+      "source": "Index",
+      "category": "general",
+      "xml_category": "vijesti",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "tportal-1",
+      "title": "Planirate doček na otvorenom? Stigla nova prognoza, DHMZ već izdao upozorenja",
+      "summary": "Ako Novu godinu planirate dočekati na otvorenom, vremenska prognoza mogla bi vam pokvariti planove. Nakon mirnog i uglavnom sunčanog utorka Hrvatsku očekuje promjena vremena koja će donijeti zatopljenje, kišu i jako jugo, a ponegdje se najjače oborine očekuju upravo u novogodišnjoj noći",
+      "link": "https://www.tportal.hr/vijesti/clanak/planirate-docek-na-otvorenom-stigla-nova-prognoza-dhmz-vec-izdao-upozorenja-20261228",
+      "published": "2026-12-28T22:48:00.000Z",
+      "source": "Tportal",
+      "category": "general",
+      "xml_category": "vijesti",
+      "tags": [],
+      "image": "https://www.tportal.hr/media/thumbnail/500x300/2849653.jpeg?cropId=0"
+    },
+    {
+      "id": "večernji-list-1",
+      "title": "Rusija i Kina zatražile hitnu sjednicu Vijeća sigurnosti UN-a zbog američkog napada na Kubu",
+      "summary": "Na zahtjev Rusije i Kine Vijeće sigurnosti UN-a održat će izvanrednu sjednicu zbog američkog napada na Kubu. Dok Moskva i Peking osuđuju američku vojnu intervenciju, Donald Trump opravdava napad tvrdnjom da kubanski program bespilotnih letjelica i projektila predstavlja prijetnju SAD-u. Glavni tajni",
+      "link": "https://www.vecernji.hr/vijesti/rusija-i-kina-zatrazile-hitnu-sjednicu-vijeca-sigurnosti-un-a-zbog-americkog-napada-na-kubu-2026462",
+      "published": "2026-12-28T22:48:00.000Z",
+      "source": "Večernji list",
+      "category": "general",
+      "xml_category": "",
+      "tags": [],
+      "image": "https://www.vecernji.hr/media/img/16/fd/e284a150d625632ee09a.jpeg"
+    },
+    {
+      "id": "večernji-list-2",
+      "title": "Norvežanka Kvandal prva pobjednica na turneji \"Četiri skakaonice\"",
+      "summary": "Za 25-godišnju Kvandal to je 13. pojedinačna pobjeda u Svjetskom kupu, a treća u ovoj sezoni, nakon dvije pobjede na domaćem terenu u Lillehammeru.",
+      "link": "https://www.vecernji.hr/sport/norvezanka-kvandal-prva-pobjednica-na-turneji-cetiri-skakaonice-2026420",
+      "published": "2026-12-28T22:45:00.000Z",
+      "source": "Večernji list",
+      "category": "general",
+      "xml_category": "",
+      "tags": [],
+      "image": "https://www.vecernji.hr/media/img/a0/a3/a6ff752ff39bbf0b2365.jpeg"
+    },
+    {
+      "id": "tportal-4",
+      "title": "Dva Oscara i niz nezaboravnih uloga: Denzel Washington ima karijeru kakvom se rijetki mogu pohvaliti",
+      "summary": "Jedan od najcjenjenijih holivudskih glumaca danas slavi 72. rođendan, a iza njega su desetljeća velikih filmskih uspjeha. Od povijesnih drama do napetih trilera i akcijskih hitova, Denzel Washington ostvario je niz uloga koje su ostavile dubok trag u filmskoj povijesti, a neke od njih publika i dana",
+      "link": "https://www.tportal.hr/showtime/clanak/dva-oscara-i-niz-nezaboravnih-uloga-denzel-washington-ima-karijeru-kakvom-se-rijetki-mogu-pohvaliti-foto-20261228",
+      "published": "2026-12-28T22:39:00.000Z",
+      "source": "Tportal",
+      "category": "general",
+      "xml_category": "showtime",
+      "tags": [],
+      "image": "https://www.tportal.hr/media/thumbnail/500x300/2849650.jpeg?cropId=4397926"
+    },
+    {
+      "id": "dnevnik.hr-1",
+      "title": "Ukrajina napala tvornicu ključnih protuzračnih sustava u Rusiji: Pogođena i baza za dronove u Donjecku",
+      "summary": "Ukrajinska vojska tvrdi da je u južnoj Rusiji napala postrojenje za proizvodnju sustava \"Pancir\", dok je na istoku zemlje pogođena baza za lansiranje borbenih dronova.]]>",
+      "link": "https://dnevnik.hr/vijesti/svijet/ukrajina-napala-tvornicu-kljucnih-protuzracnih-sustava-u-rusiji-pogodjena-i-baza-za-dronove-u-donjecku---1023593.html",
+      "published": "2026-12-28T22:34:00.000Z",
+      "source": "Dnevnik.hr",
+      "category": "general",
+      "xml_category": "<![cdata[svijet]]>>",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "večernji-list-3",
+      "title": "Benčić odgovorila na prozivke HDZ-a i Selak Raspudić: 'Nismo povukli nego ažurirali prijedlog zakona'",
+      "summary": "Sandra Benčić odbacila je tvrdnje HDZ-ova Krunoslava Katičića i Marije Selak Raspudić da je Možemo! povukao prijedlog izmjena Kaznenog zakona, ustvrdivši da je on ažuriran radi dodatnog jačanja zaštite djece žrtava seksualnog nasilja. Najavila je njegovo uvrštavanje na dnevni red Sabora nakon završe",
+      "link": "https://www.vecernji.hr/vijesti/bencic-odgovorila-na-prozivke-hdz-a-i-selak-raspudic-nismo-povukli-nego-azurirali-prijedlog-zakona-2026461",
+      "published": "2026-12-28T22:34:00.000Z",
+      "source": "Večernji list",
+      "category": "general",
+      "xml_category": "",
+      "tags": [],
+      "image": "https://www.vecernji.hr/media/img/d7/55/c753a675e5fa6aa8a974.jpeg"
+    },
+    {
+      "id": "tportal-5",
+      "title": "Poznato je troje najboljih u &#039;MasterChefu&#039;: Posljednji dvoboj donio je emotivan oproštaj",
+      "summary": "Posljednje mjesto u polufinalu &#039;MasterChefa&#039; odlučeno je u zahtjevnom kulinarskom dvoboju dviju kandidatkinja koje su od početka natjecanja bile dio istog mentorskog tima. Pred njima su se našla jela nagrađivanog slovenskog chefa, a presudili su preciznost, organizacija i detalji na tanjur",
+      "link": "https://www.tportal.hr/showtime/clanak/poznato-je-troje-najboljih-u-masterchefu-posljednji-dvoboj-donio-je-emotivan-oprostaj-20261228",
+      "published": "2026-12-28T22:33:00.000Z",
+      "source": "Tportal",
+      "category": "general",
+      "xml_category": "showtime",
+      "tags": [],
+      "image": "https://www.tportal.hr/media/thumbnail/500x300/2849631.jpeg?cropId=4397755"
+    },
+    {
+      "id": "večernji-list-4",
+      "title": "Ena Kokanović Nagy izborila polufinale MasterChefa: u dvoboju je osvojila 61 bod",
+      "summary": "Ena Kokanović Nagy izborila je polufinale MasterChefa osvojivši 61 bod u dvoboju s Pavlom Obadić Toljan, u kojem su imale 100 minuta za pripremu dvaju jela slovenskog kuhara Filipa Matjaža.",
+      "link": "https://www.vecernji.hr/showbiz/ena-kokanovic-nagy-izborila-polufinale-masterchefa-u-dvoboju-je-osvojila-61-bod-2026424",
+      "published": "2026-12-28T22:30:00.000Z",
+      "source": "Večernji list",
+      "category": "general",
+      "xml_category": "",
+      "tags": [],
+      "image": "https://www.vecernji.hr/media/img/cc/88/7488c433a265b93b9aec.jpeg"
+    },
+    {
+      "id": "tportal-2",
+      "title": "Nakon 32 bombe na Havanu Trump poslao novu prijetnju, oglasio se i šef UN-a",
+      "summary": "Američki predsjednik Donald Trump nakon zračnih napada na Kubu u ponedjeljak poručio je da bi Sjedinjene Države mogle &#039;ići do kraja&#039;, ostavljajući otvorenom mogućnost rušenja komunističkog režima na otoku. Unatoč osudama iz cijelog svijeta, nije isključio nastavak vojne operacije ako diplo",
+      "link": "https://www.tportal.hr/vijesti/clanak/trump-prijeti-novim-udarima-nismo-zavrsili-mozda-cemo-ici-do-kraja-kuba-ce-biti-slobodna-20261228",
+      "published": "2026-12-28T22:27:00.000Z",
+      "source": "Tportal",
+      "category": "general",
+      "xml_category": "vijesti",
+      "tags": [],
+      "image": "https://www.tportal.hr/media/thumbnail/500x300/2849194.jpeg?cropId=0"
+    },
+    {
+      "id": "24sata-0",
+      "title": "Sudar busa i BMW-a u Rijeci",
+      "summary": "Na mjestu nesreće intervenirali su vatrogasci i hitna pomoć, a zasad nije poznato ima li ozlijeđenih ni koliko je putnika bilo u autobusu.",
+      "link": "https://www.24sata.hr/news/sudar-busa-i-bmw-a-u-rijeci-1178820",
+      "published": "2026-12-28T22:22:00.000Z",
+      "source": "24sata",
+      "category": "general",
+      "xml_category": "vijesti",
+      "tags": [],
+      "image": "https://img.24sata.hr/vzaqZ-8Dc-RANMChjVyvZ6bRJ5I=/800x450/smart/media/images/2026-52/dizajn-bez-naslova-41.png.jpg"
+    },
+    {
+      "id": "večernji-list-5",
+      "title": "Jedna Trumpova rečenica ponovno je uzburkala stari sukob: Zašto se London sada toliko boji referenduma o Irskoj?",
+      "summary": "Izjava američkog predsjednika Donalda Trumpa o ujedinjenju Irske ponovno je otvorila pitanje budućnosti Sjeverne Irske i potaknula zahtjeve za održavanjem referenduma. Dok Dublin razmatra tri moguća scenarija, uključujući potpuno ujedinjenje otoka u roku od pet godina, London odbacuje mogućnost skor",
+      "link": "https://www.vecernji.hr/vijesti/trumpova-izjava-pokrenula-politicke-prijepore-dublin-razmatra-ujedinjenje-irske-u-roku-od-pet-godina-2026460",
+      "published": "2026-12-28T22:22:00.000Z",
+      "source": "Večernji list",
+      "category": "general",
+      "xml_category": "",
+      "tags": [],
+      "image": "https://www.vecernji.hr/media/img/d8/32/69522b550dabfc7b0d80.jpeg"
+    },
+    {
+      "id": "tportal-7",
+      "title": "Pulska Arena u blagdanskom ruhu izgleda čarobno: Pogledajte spektakularne prizore iz zraka",
+      "summary": "Jedan od najpoznatijih hrvatskih spomenika ovih je blagdana zasjao u sasvim drukčijem izdanju. Pulska Arena, osvijetljena raskošnim svjetlosnim instalacijama i okružena adventskim sadržajima, posebno impresivno izgleda iz zraka, a noćne fotografije otkrivaju prizore koji spajaju gotovo dvije tisuće ",
+      "link": "https://www.tportal.hr/lifestyle/clanak/pulska-arena-u-blagdanskom-ruhu-izgleda-carobno-pogledajte-spektakularne-prizore-iz-zraka-foto-20261228",
+      "published": "2026-12-28T22:18:00.000Z",
+      "source": "Tportal",
+      "category": "general",
+      "xml_category": "lifestyle",
+      "tags": [],
+      "image": "https://www.tportal.hr/media/thumbnail/500x300/2849644.jpeg?cropId=4397902"
+    },
+    {
+      "id": "index-1",
+      "title": "Benčić: Nismo povukli prijedlog zakona o zaštiti djece, nego ga pojačali",
+      "summary": "SANDRA Benčić tvrdi da Možemo! nije povukao izmjene Kaznenog zakona o zlostavljanju djece, nego ih doradio radi veće zaštite",
+      "link": "https://www.index.hr/vijesti/clanak/bencic-nismo-povukli-prijedlog-zakona-o-zastiti-djece-nego-ga-pojacali/2873731.aspx",
+      "published": "2026-12-28T22:16:53.000Z",
+      "source": "Index",
+      "category": "general",
+      "xml_category": "vijesti",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "jutarnji-0",
+      "title": "Benčić: Nismo povukli nego ažurirali prijedlog izmjena Kaznenog zakona",
+      "summary": "Saborska zastupnica Možemo! Sandra Benčić poručila je u ponedjeljak da svoj prijedlog izmjena Kaznenog zakona nisu povukli iz saborske procedure, nego ažurirali kako bi \"još dodatno pojačali zaštitu djece žrtava seksualnog nasilja\". \"Nismo povukli nego ažurirali prijedlog kako bi još dodatno pojačal",
+      "link": "https://www.jutarnji.hr/vijesti/hrvatska/bencic-nismo-povukli-nego-azurirali-prijedlog-izmjena-kaznenog-zakona-15778728",
+      "published": "2026-12-28T22:14:43.000Z",
+      "source": "Jutarnji",
+      "category": "general",
+      "xml_category": "hrvatska",
+      "tags": [],
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/28/f_39863053_1280.jpg?1798496152"
+    },
+    {
+      "id": "tportal-3",
+      "title": "Ukrajinci pogodili dva važna ruska vojna objekta",
+      "summary": "Ukrajinska vojska priopćila je u ponedjeljak da su njezine snage pogodile postrojenje za proizvodnju protuzračnih sustava u Krasnodarskom kraju u južnoj Rusiji te bazu za bespilotne letjelice u okupiranom dijelu istočne Ukrajine",
+      "link": "https://www.tportal.hr/vijesti/clanak/ukrajinci-pogodili-dva-vazna-ruska-vojna-objekta-20261228",
+      "published": "2026-12-28T22:14:00.000Z",
+      "source": "Tportal",
+      "category": "general",
+      "xml_category": "vijesti",
+      "tags": [],
+      "image": "https://www.tportal.hr/media/thumbnail/500x300/2849649.jpeg?cropId=4397886"
+    },
+    {
+      "id": "n1-info-0",
+      "title": "Benčić odgovorila na kritike: \"Nismo povukli nego ažurirali prijedlog kako bismo pojačali zaštitu djece\"",
+      "summary": "Saborska zastupnica Možemo! Sandra Benčić poručila je da svoj prijedlog izmjena Kaznenog zakona nisu povukli iz saborske procedure, nego ažurirali kak",
+      "link": "https://n1info.hr/vijesti/bencic-odgovorila-na-kritike-nismo-povukli-nego-azurirali-prijedlog-kako-bismo-pojacali-zastitu-djece/",
+      "published": "2026-12-28T22:11:26.000Z",
+      "source": "N1 Info",
+      "category": "general",
+      "xml_category": "vijesti",
+      "tags": [],
+      "image": "https://n1info.hr/media/images/2026/12/28/1798495734_PXL_291026_161491653.width-1200.jpg"
+    },
+    {
+      "id": "index-0",
+      "title": "Hrvat u Njemačkoj pucao na auto nakon svađe u prometu. Uhitili ga specijalci",
+      "summary": "NJEMAČKI specijalci uhitili su Hrvata koji je nakon svađe u prometu pucao na automobil",
+      "link": "https://www.index.hr/vijesti/clanak/hrvat-u-njemackoj-pucao-na-auto-nakon-svadje-u-prometu-uhitili-ga-specijalci/2873729.aspx",
+      "published": "2026-12-28T22:10:53.000Z",
+      "source": "Index",
+      "category": "general",
+      "xml_category": "vijesti",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "24sata-1",
+      "title": "FOTO Razbijena cisterna u ZG-u: Jedan čovjek završio u bolnici",
+      "summary": "Prometna nesreća dogodila se u ponedjeljak predvečer na Radničkoj cesti kod Elektro-kontakta i Končara, u smjeru središta grada. Kako nam je dojavila čitateljica, na mjestu nesreće nalazio se veći broj policajaca i vatrogasaca. Zagrebačka policija potvrdila je da je oko 17.40 sati zaprimila dojavu o",
+      "link": "https://www.24sata.hr/news/foto-razbijena-cisterna-u-zg-u-jedan-covjek-zavrsio-u-bolnici-1178818",
+      "published": "2026-12-28T22:10:00.000Z",
+      "source": "24sata",
+      "category": "general",
+      "xml_category": "vijesti",
+      "tags": [],
+      "image": "https://img.24sata.hr/hLF6yfC0_UCJUGp675uVDS9FW4k=/800x450/smart/media/images/2026-52/pxl-281226-164828290.jpg"
+    },
+    {
+      "id": "tportal-9",
+      "title": "Oglasio se Conor McGregor i poslao jasnu poruku: &#039;Nema šanse!&#039;",
+      "summary": "Popularni MMA borac Conor McGregor nema namjeru otići u mirovinu prije nego odradi još barem jednu borbu, a na društvenim mrežama najavljuje svoj povratak.",
+      "link": "https://www.tportal.hr/sport/clanak/oglasio-se-conor-mcgregor-i-poslao-jasnu-poruku-nema-sanse-20261228",
+      "published": "2026-12-28T22:07:00.000Z",
+      "source": "Tportal",
+      "category": "general",
+      "xml_category": "sport",
+      "tags": [],
+      "image": "https://www.tportal.hr/media/thumbnail/500x300/2849643.jpeg?cropId=4397863"
+    },
+    {
+      "id": "dnevnik.hr-0",
+      "title": "Benčić: \"Nismo povukli nego ažurirali prijedlog izmjena Kaznenog zakona\"",
+      "summary": "Koordinatorica stranke Možemo! odgovorila je na optužbe zastupnika HDZ-a i Drita te najavila kada će prijedlog o ukidanju zastare za spolno zlostavljanje djece doći na saborski dnevni red.]]>",
+      "link": "https://dnevnik.hr/vijesti/hrvatska/zastupnici-hdz-a-i-drita-napali-mozemo-stigao-ostar-odgovor-nismo-povukli-nego-azurirali-prijedlog---1023591.html",
+      "published": "2026-12-28T22:03:00.000Z",
+      "source": "Dnevnik.hr",
+      "category": "general",
+      "xml_category": "<![cdata[hrvatska]]>>",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "tportal-4",
+      "title": "Je li Možemo! povukao prijedlog o ukidanju zastare? Oglasila se Sandra Benčić",
+      "summary": "Saborska zastupnica Možemo! Sandra Benčić poručila je u ponedjeljak da svoj prijedlog izmjena Kaznenog zakona nisu povukli iz saborske procedure, nego ažurirali kako bi &#039;još dodatno pojačali zaštitu djece žrtava seksualnog nasilja&#039;",
+      "link": "https://www.tportal.hr/vijesti/clanak/bencic-odgovorila-hdz-u-i-selak-raspudic-nismo-povukli-nego-azurirali-prijedlog-20261228",
+      "published": "2026-12-28T22:02:00.000Z",
+      "source": "Tportal",
+      "category": "general",
+      "xml_category": "vijesti",
+      "tags": [],
+      "image": "https://www.tportal.hr/media/thumbnail/500x300/2839007.jpeg?cropId=0"
+    },
+    {
+      "id": "jutarnji-1",
+      "title": "‘Zaštita djece nije sredstvo za PR kampanje, moraliziranje i prikupljanje političkih bodova!‘",
+      "summary": "Saborski zastupnik Krunoslav Katičić (HDZ) poručio je u ponedjeljak da zaštita djece nije sredstvo za PR kampanje i prikupljanje političkih bodova, reagirajući na postupke stranke Možemo! koju je prozvao da drugima dijeli lekcije, a ne zna napisati kvalitetan zakon. \"Danima je Možemo! optuživao drug",
+      "link": "https://www.jutarnji.hr/vijesti/hrvatska/zastita-djece-nije-sredstvo-za-pr-kampanje-moraliziranje-i-prikupljanje-politickih-bodova-15778723",
+      "published": "2026-12-28T22:00:29.000Z",
+      "source": "Jutarnji",
+      "category": "general",
+      "xml_category": "hrvatska",
+      "tags": [],
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/28/f_40079209_1280.jpg?1798496152"
+    },
+    {
+      "id": "tportal-5",
+      "title": "Trump otvorio stare rane: Kako je Amerika prije 65 godina doživjela poniženje na Kubi",
+      "summary": "Američki napad na Kubu predstavlja najizravniju konfrontaciju Washingtona i Havane još od neuspjele invazije u Zaljevu svinja 1961. godine. Tadašnji pokušaj rušenja Fidela Castra, koji je organizirala američka obavještajna agencija CIA uz odobrenje predsjednika Johna F. Kennedyja, završio je potpuni",
+      "link": "https://www.tportal.hr/vijesti/clanak/trump-otvorio-stare-rane-kako-je-amerika-prije-65-godina-dozivjela-ponizenje-na-kubi-20261228",
+      "published": "2026-12-28T22:00:00.000Z",
+      "source": "Tportal",
+      "category": "general",
+      "xml_category": "vijesti",
+      "tags": [],
+      "image": "https://www.tportal.hr/media/thumbnail/500x300/2849293.jpeg?cropId=0"
+    },
+    {
+      "id": "tportal-6",
+      "title": "Putin okupio državni vrh: Iznesene znakovite brojke",
+      "summary": "Ruski predsjednik Vladimir Putin održao je posljednji ovogodišnji sastanak sa stalnim članovima Vijeća sigurnosti, na kojem se raspravljalo o stanju obrambene industrije, gospodarstva i financija te planovima za 2027. godinu. Putin je pritom izrazio uvjerenje u pobjedu Rusije",
+      "link": "https://www.tportal.hr/vijesti/clanak/putin-okupio-drzavni-vrh-iznesene-znakovite-brojke-20261228",
+      "published": "2026-12-28T22:00:00.000Z",
+      "source": "Tportal",
+      "category": "general",
+      "xml_category": "vijesti",
+      "tags": [],
+      "image": "https://www.tportal.hr/media/thumbnail/500x300/2849640.jpeg?cropId=4397831"
+    },
+    {
+      "id": "tportal-7",
+      "title": "Ne stišava se sukob oko zastare, Katičić poručio Možemo!: &#039;Ponudili su prijedlog s pravnim nedosljednostima&#039;",
+      "summary": "Saborski zastupnik Krunoslav Katičić (HDZ) poručio je u ponedjeljak da zaštita djece nije sredstvo za PR kampanje i prikupljanje političkih bodova, reagirajući na postupke stranke Možemo! koju je prozvao da drugima dijeli lekcije, a ne zna napisati kvalitetan zakon",
+      "link": "https://www.tportal.hr/vijesti/clanak/katicic-prozvao-mozemo-lako-je-drugima-dijeliti-moralne-lekcije-puno-je-teze-napisati-kvalitetan-zakon-20261228",
+      "published": "2026-12-28T22:00:00.000Z",
+      "source": "Tportal",
+      "category": "general",
+      "xml_category": "vijesti",
+      "tags": [],
+      "image": "https://www.tportal.hr/media/thumbnail/500x300/2834474.jpeg?cropId=0"
+    },
+    {
+      "id": "večernji-list-6",
+      "title": "Tottenham ljetos potrošio 350 milijuna eura, a sada opet kreće u veliki šoping",
+      "summary": "De Zerbi je istaknuo kako najuspješnije momčadi u Premier ligi kontinuirano troše novac te da Tottenham mora učiniti isto u siječnju kako bi mogao konkurirati za sam vrh.",
+      "link": "https://www.vecernji.hr/sport/tottenham-ljetos-potrosio-350-milijuna-eura-a-sada-opet-krece-u-veliki-soping-2026426",
+      "published": "2026-12-28T22:00:00.000Z",
+      "source": "Večernji list",
+      "category": "general",
+      "xml_category": "",
+      "tags": [],
+      "image": "https://www.vecernji.hr/media/img/c5/d9/c326ab5fc51fc8aa2be6.jpeg"
+    },
+    {
+      "id": "večernji-list-7",
+      "title": "Hollywood ga je gotovo zaboravio, a sada se slavni glumac vraća ulogom koja ga je proslavila",
+      "summary": "Brendan Fraser i Rachel Weisz ponovno su zajedno na setu filma „Mumija 4”, što uzbuđuje obožavatelje koji su dugo čekali njihov povratak.",
+      "link": "https://www.vecernji.hr/showbiz/hollywood-ga-je-gotovo-zaboravio-a-sada-se-slavni-glumac-vraca-ulogom-koja-ga-je-proslavila-2004596",
+      "published": "2026-12-28T22:00:00.000Z",
+      "source": "Večernji list",
+      "category": "general",
+      "xml_category": "",
+      "tags": [],
+      "image": "https://www.vecernji.hr/media/img/45/25/4f4aaf6deb907dd9c236.jpeg"
+    },
+    {
+      "id": "večernji-list-8",
+      "title": "Novak Đoković korak bliže prema osvajanju šest milijuna dolara, ostala je još jedna prepreka",
+      "summary": "U finalu će Đoković odmjeriti snage s Talijanom Lorenzom Musettijem, koji je ranije danas u dva seta svladao Španjolca Carlosa Alcaraza.",
+      "link": "https://www.vecernji.hr/sport/novak-dokovic-korak-blize-prema-osvajanju-sest-milijuna-dolara-ostala-je-jos-jedna-prepreka-2026459",
+      "published": "2026-12-28T21:59:00.000Z",
+      "source": "Večernji list",
+      "category": "general",
+      "xml_category": "",
+      "tags": [],
+      "image": "https://www.vecernji.hr/media/img/f2/13/ff5f5ad0cea24a7079a4.jpeg"
+    },
+    {
+      "id": "tportal-14",
+      "title": "Kraljica Maxima i njezin suprug traže zaposlenika: Plaća je izdašna, ali jedan uvjet je presudan",
+      "summary": "Raditi za kraljevsku obitelj možda zvuči kao posao iz snova, a nizozemski dvor upravo nudi takvu priliku. Kralj Willem-Alexander i kraljica Máxima traže novog voditelja dvorskih službi, kojemu nude plaću do 7094 eura bruto mjesečno, no zainteresirani kandidati moraju zadovoljiti niz zahtjevnih krite",
+      "link": "https://www.tportal.hr/showtime/clanak/kraljica-maxima-i-njezin-suprug-traze-zaposlenika-placa-je-izdasna-ali-jedan-uvjet-je-presudan-foto-20261228",
+      "published": "2026-12-28T21:58:00.000Z",
+      "source": "Tportal",
+      "category": "general",
+      "xml_category": "showtime",
+      "tags": [],
+      "image": "https://www.tportal.hr/media/thumbnail/500x300/2849639.jpeg?cropId=4397810"
+    },
+    {
+      "id": "index-1",
+      "title": "VIDEO Sudar autobusa i BMW-a u Rijeci, autobus se zabio u trgovinu",
+      "summary": "U SUDARU autobusa i BMW-a u Rijeci oba su vozila završila na nogostupu, autobus se zabio u trgovinu, a vozač automobila prevezen je u bolnicu",
+      "link": "https://www.index.hr/vijesti/clanak/video-sudar-autobusa-i-bmwa-u-rijeci-autobus-se-zabio-u-trgovinu/2873726.aspx",
+      "published": "2026-12-28T21:56:00.000Z",
+      "source": "Index",
+      "category": "general",
+      "xml_category": "vijesti",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "tportal-8",
+      "title": "Kašljete, imate temperaturu, a testovi na gripu i koronu su negativni? Liječnici objasnili što se događa",
+      "summary": "U Hrvatskoj je od početka sezone prijavljeno više od 10.700 slučajeva gripe, a zagrebačka Klinika za infektivne bolesti &#039;Dr. Fran Mihaljević&#039; gotovo je puna. Istovremeno kruži niz drugih respiratornih virusa koji mogu izazvati slične simptome, dok splitski liječnici bilježe sve više slučaj",
+      "link": "https://www.tportal.hr/vijesti/clanak/kasljete-imate-temperaturu-a-testovi-na-gripu-i-koronu-su-negativni-lijecnici-objasnili-sto-se-dogada-20261228",
+      "published": "2026-12-28T21:51:00.000Z",
+      "source": "Tportal",
+      "category": "general",
+      "xml_category": "vijesti",
+      "tags": [],
+      "image": "https://www.tportal.hr/media/thumbnail/500x300/2675934.jpeg?cropId=0"
+    },
+    {
+      "id": "večernji-list-9",
+      "title": "Pucnjava u Njemačkoj: Specijalci uhitili 51-godišnjeg Hrvata, u njegovu stanu pronađeni dokazi",
+      "summary": "Njemačka policija sumnjiči 51-godišnjeg hrvatskog državljanina da je vatrenim oružjem prijetio vozaču, a potom pucao u njegov automobil. Uhitili su ga pripadnici specijalne policijske jedinice, a tijekom pretrage njegova stana pronađeni su potencijalno važni dokazi",
+      "link": "https://www.vecernji.hr/vijesti/pucnjava-u-njemackoj-specijalci-uhitili-51-godisnjeg-hrvata-u-njegovu-stanu-pronadeni-dokazi-2026455",
+      "published": "2026-12-28T21:50:00.000Z",
+      "source": "Večernji list",
+      "category": "general",
+      "xml_category": "",
+      "tags": [],
+      "image": "https://www.vecernji.hr/media/img/5c/7c/c712ba8e8224f1f05344.jpeg"
+    },
+    {
+      "id": "tportal-9",
+      "title": "Bruxelles satima nije reagirao na napad na Kubu: Jedan detalj upada u oko",
+      "summary": "Američki napadi na Kubu izazvali su brojne međunarodne reakcije i otvorili pitanje mogućeg izbijanja novog ratnog sukoba, kao i posljedica koje bi daljnja eskalacija mogla imati na međunarodne odnose. Hoće li američki napad ostati izolirana vojna akcija ili je riječ o početku šireg sukoba te hoće li",
+      "link": "https://www.tportal.hr/vijesti/clanak/bruxelles-satima-nije-reagirao-na-napad-na-kubu-jedan-detalj-upada-u-oko-foto-20261228",
+      "published": "2026-12-28T21:43:00.000Z",
+      "source": "Tportal",
+      "category": "general",
+      "xml_category": "vijesti",
+      "tags": [],
+      "image": "https://www.tportal.hr/media/thumbnail/500x300/2834022.jpeg?cropId=0"
+    },
+    {
+      "id": "dnevnik.hr-4",
+      "title": "Glavni tajnik HDZ-a napao Možemo!: \"Zaštita djece nije sredstvo za PR kampanje\"",
+      "summary": "Glavni tajnik HDZ-a Krunoslav Katičić reagirao je na Facebooku na povlačenje prijedloga izmjena Kaznenog zakona koji je uputila stranka Možemo!.]]>",
+      "link": "https://dnevnik.hr/vijesti/hrvatska/glavni-tajnik-hdz-a-napao-mozemo-zastita-djece-nije-sredstvo-za-pr-kampanje---1023589.html",
+      "published": "2026-12-28T21:42:00.000Z",
+      "source": "Dnevnik.hr",
+      "category": "general",
+      "xml_category": "<![cdata[hrvatska]]>>",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "tportal-10",
+      "title": "Hrvatska i Srbija pred novim poglavljem? Bakić progovorio o 1716 nestalih",
+      "summary": "Pobjeda Radomira Saičića na predsjedničkim izborima u Srbiji otvara pitanje budućih odnosa Beograda i Zagreba. Novoizabrani srbijanski predsjednik već je u prvom govoru poručio susjedima da je spreman razgovarati i o najtežim pitanjima, a zastupnik Studentske liste Jovo Bakić najavio je suradnju s H",
+      "link": "https://www.tportal.hr/vijesti/clanak/hrvatska-i-srbija-pred-novim-poglavljem-bakic-progovorio-o-1716-nestalih-20261228",
+      "published": "2026-12-28T21:39:00.000Z",
+      "source": "Tportal",
+      "category": "general",
+      "xml_category": "vijesti",
+      "tags": [],
+      "image": "https://www.tportal.hr/media/thumbnail/500x300/2849638.jpeg?cropId=0"
+    },
+    {
+      "id": "tportal-18",
+      "title": "Ronaldo nema sumnje: &#039;On će lakoćom osvojiti Zlatnu loptu i razveseliti mog sina&#039;",
+      "summary": "Cristiano Ronaldo smatra kako će Kylian Mbappe bez problema osvojiti nagradu za najboljeg nogometaša u budućnosti.",
+      "link": "https://www.tportal.hr/sport/clanak/ronaldo-nema-sumnje-on-ce-lakocom-osvojiti-zlatnu-loptu-i-razveseliti-mog-sina-20261228",
+      "published": "2026-12-28T21:38:00.000Z",
+      "source": "Tportal",
+      "category": "general",
+      "xml_category": "sport",
+      "tags": [],
+      "image": "https://www.tportal.hr/media/thumbnail/500x300/2847831.jpeg?cropId=4393344"
+    },
+    {
+      "id": "tportal-19",
+      "title": "Tri horoskopska znaka očekuje godina za pamćenje: U 2027. donosit će najbolje financijske odluke dosad",
+      "summary": "Nova godina donosi nove prilike, ali i odluke koje bi mogle imati dugoročan utjecaj na financijsku sigurnost. Dok će neki horoskopski znakovi morati pripaziti na impulzivnu potrošnju, drugima bi 2027. mogla biti posebno povoljna za pametna ulaganja, povećanje prihoda i ostvarivanje ciljeva koje već ",
+      "link": "https://www.tportal.hr/lifestyle/clanak/tri-horoskopska-znaka-ocekuje-godina-za-pamcenje-u-2027-donosit-ce-najbolje-financijske-odluke-dosad-foto-20261228",
+      "published": "2026-12-28T21:36:00.000Z",
+      "source": "Tportal",
+      "category": "general",
+      "xml_category": "lifestyle",
+      "tags": [],
+      "image": "https://www.tportal.hr/media/thumbnail/500x300/2849637.jpeg?cropId=4397786"
+    },
+    {
+      "id": "večernji-list-10",
+      "title": "Pobjeda Cibone, Poraz Splita",
+      "summary": "Cibona je samo dan nakon pobjede u ABA ligi protiv Krke, slavila u Zaboku 87-61. Američki dvojac Ricky McGill (14) i Khalif Battle (12) najbolji kod Cibone, a Ivan Majcunić (12) kod Zaboka.",
+      "link": "https://www.vecernji.hr/sport/pobjeda-cibone-poraz-splita-2026445",
+      "published": "2026-12-28T21:30:00.000Z",
+      "source": "Večernji list",
+      "category": "general",
+      "xml_category": "",
+      "tags": [],
+      "image": "https://www.vecernji.hr/media/img/56/e4/634121b5c4d7fc58000a.jpeg"
+    },
+    {
+      "id": "tportal-11",
+      "title": "Zaokret u izraelskoj diplomaciji: Lapid mijenja Netanyahuovu politiku prema Europi",
+      "summary": "Novi izraelski ministar vanjskih poslova Yair Lapid u ponedjeljak je izdao nove smjernice diplomatskim predstavništvima u inozemstvu, naloživši im da izbjegavaju jednostrana savezništva s određenim političkim snagama",
+      "link": "https://www.tportal.hr/vijesti/clanak/zaokret-u-izraelskoj-diplomaciji-lapid-mijenja-netanyahuovu-politiku-prema-europi-20261228",
+      "published": "2026-12-28T21:29:00.000Z",
+      "source": "Tportal",
+      "category": "tech",
+      "xml_category": "vijesti",
+      "tags": [],
+      "image": "https://www.tportal.hr/media/thumbnail/500x300/2849636.jpeg?cropId=0"
+    },
+    {
+      "id": "index-2",
+      "title": "HDZ-ovac napao Možemo: Zaštita djece nije sredstvo za PR kampanje",
+      "summary": "HDZ-OV Krunoslav Katičić poručio je da zaštita djece nije za PR kampanje nakon što je Možemo povukao prijedlog izmjena Kaznenog zakona",
+      "link": "https://www.index.hr/vijesti/clanak/hdzovac-napao-mozemo-zastita-djece-nije-sredstvo-za-pr-kampanje/2873715.aspx",
+      "published": "2026-12-28T21:23:57.000Z",
+      "source": "Index",
+      "category": "general",
+      "xml_category": "vijesti",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "večernji-list-11",
+      "title": "Zelenski iznio zabrinjavajuće obavještajne podatke: Rusija priprema veliki napad uoči Nove godine",
+      "summary": "Ukrajinski predsjednik Volodimir Zelenski upozorio je da Rusija uoči novogodišnjeg primirja, prema obavještajnim podacima, priprema novi masovni napad na energetsku i kritičnu infrastrukturu te sustave vodoopskrbe. Istodobno je upozorio na kašnjenje dogovorenih američkih isporuka projektila za protu",
+      "link": "https://www.vecernji.hr/vijesti/zelenski-iznio-zabrinjavajuce-obavjestajne-podatke-rusija-priprema-veliki-napad-uoci-nove-godine-2026452",
+      "published": "2026-12-28T21:21:00.000Z",
+      "source": "Večernji list",
+      "category": "general",
+      "xml_category": "",
+      "tags": [],
+      "image": "https://www.vecernji.hr/media/img/ca/ag/70a94325bb308e0420f6.jpeg"
+    },
+    {
+      "id": "dnevnik.hr-5",
+      "title": "Dramatičan apel iz zloglasnog zatvora: \"Zarobljeni smo u ovoj noćnoj mori\"",
+      "summary": "Britanski par osuđen na 10 godina zatvora zbog špijunaže uputio je otvoreno pismo iz teheranskog zatvora.]]>",
+      "link": "https://dnevnik.hr/vijesti/svijet/dramatican-apel-iz-zloglasnog-iranskog-zatvora-zarobljeni-smo-u-ovoj-nocnoj-mori---1023586.html",
+      "published": "2026-12-28T21:08:00.000Z",
+      "source": "Dnevnik.hr",
+      "category": "general",
+      "xml_category": "<![cdata[svijet]]>>",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "večernji-list-12",
+      "title": "FOTO Dramatični prizori s Radničke ceste u Zagrebu: Kabina kamiona doslovno 'obgrlila' rasvjetni stup",
+      "summary": "O silini udara svjedoče prizori s mjesta nesreće na zagrebačkoj Radničkoj cesti, gdje je teško oštećena kabina kamiona doslovno 'obgrlila' stup javne rasvjete. Jedna osoba prevezena je u KBC Zagreb, a policija i vatrogasci još su na terenu zbog sanacije posljedica nesreće i istjecanja goriva",
+      "link": "https://www.vecernji.hr/vijesti/foto-dramaticni-prizori-s-radnicke-ceste-u-zagrebu-kabina-kamiona-doslovno-obgrlila-rasvjetni-stup-2026450",
+      "published": "2026-12-28T21:06:00.000Z",
+      "source": "Večernji list",
+      "category": "general",
+      "xml_category": "",
+      "tags": [],
+      "image": "https://www.vecernji.hr/media/img/39/76/65a429458b9da664f361.jpeg"
+    },
+    {
+      "id": "večernji-list-13",
+      "title": "VIDEO Službena FIS-ova komentatorica stalno pogrešno izgovarala prezime Zrinke Ljutić",
+      "summary": "Naime, Ljutić je izgovarala kao Ljućik",
+      "link": "https://www.vecernji.hr/sport/video-sluzbena-fis-ova-komentatorica-stalno-pogresno-izgovarala-prezime-zrinke-ljutic-2026446",
+      "published": "2026-12-28T21:05:00.000Z",
+      "source": "Večernji list",
+      "category": "general",
+      "xml_category": "",
+      "tags": [],
+      "image": "https://www.vecernji.hr/media/img/cc/0e/9d75e15da5a00078a0c2.jpeg"
+    },
+    {
+      "id": "večernji-list-14",
+      "title": "Švicarska uvodi promjene kakve dugo nisu viđene: Vraća se dvostruko prezime, a kućanstva će plaćati manju pristojbu",
+      "summary": "Međutim, nova pravila ne omogućuju djeci korištenje dvostrukog prezimena.",
+      "link": "https://www.vecernji.hr/vijesti/vece-mirovine-nove-porezne-olaksice-promjene-za-roditelje-i-radnike-2024765",
+      "published": "2026-12-28T21:04:00.000Z",
+      "source": "Večernji list",
+      "category": "general",
+      "xml_category": "",
+      "tags": [],
+      "image": "https://www.vecernji.hr/media/img/b3/32/265c394244200812d74c.jpeg"
+    },
+    {
+      "id": "jutarnji-2",
+      "title": "Bačić najavio kamatu od oko dva posto i povrat 55 posto PDV-a za novi dom: ‘Evo koliko će koštati kvadrat!‘",
+      "summary": "Ministar graditeljstva Branko Bačić najavio je u ponedjeljak za RTL Danas povoljne kredite za gradnju kuće ili kupnju stana u novogradnji s kamatom od oko dva posto te povrat 55 posto plaćenog PDV-a. U razgovoru s reporterkom Marinom Brcković poručio je i da je plan sve zamjenske kuće te višestamben",
+      "link": "https://www.jutarnji.hr/vijesti/hrvatska/bacic-najavio-kamatu-od-oko-dva-posto-i-povrat-55-posto-pdv-a-za-novi-dom-evo-koliko-ce-kostati-kvadrat-15778709",
+      "published": "2026-12-28T21:01:05.000Z",
+      "source": "Jutarnji",
+      "category": "general",
+      "xml_category": "hrvatska",
+      "tags": [],
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/28/f_40166664_1280.jpg?1798496152"
+    },
+    {
+      "id": "tportal-12",
+      "title": "Papa Lav ima novog četveronožnog prijatelja, objavljene prve snimke preslatkog Maxa",
+      "summary": "Među kardinalima, vatikanskim žandarima i pripadnicima Švicarske garde posljednjih se tjedana može vidjeti i jedan neobičan stanovnik Apostolske palače. Zove se Max, ima gusto bijelo krzno i obožava pseće keksiće, a njegov je vlasnik papa Lav XIV.",
+      "link": "https://www.tportal.hr/vijesti/clanak/papa-lav-ima-novog-cetveronoznog-prijatelja-objavljene-prve-snimke-preslatkog-maxa-20261228",
+      "published": "2026-12-28T21:00:00.000Z",
+      "source": "Tportal",
+      "category": "general",
+      "xml_category": "vijesti",
+      "tags": [],
+      "image": "https://www.tportal.hr/media/thumbnail/500x300/2845763.jpeg?cropId=0"
+    },
+    {
+      "id": "večernji-list-15",
       "title": "Glumila je Sophie u božićnom hitu 'The Holiday': Danas ima 27 godina i izgleda neprepoznatljivo!",
       "summary": "Nakon te uloge i angažmana u seriji \"Casualty\" od 2008. do 2010. godine, Englefield se zauvijek povukla iz glume. Godinama se držala podalje od javnosti, no tijekom pandemije koronavirusa skrenula je pažnju javnosti kada su njezini videozapisi na TikToku postali viralni, iako je profil naknadno ugas",
       "link": "https://www.vecernji.hr/showbiz/glumila-je-sophie-u-bozicnom-hitu-the-holiday-danas-ima-27-godina-i-izgleda-neprepoznatljivo-2023174",
@@ -15,7 +639,7 @@
       "image": "https://www.vecernji.hr/media/img/15/34/dbf2a58ca6b34398234e.jpeg"
     },
     {
-      "id": "tportal-0",
+      "id": "tportal-13",
       "title": "Rusija i Kina povukle zajednički potez nakon Trumpova napada na Kubu",
       "summary": "Rusija i Kina zatražile su hitan sastanak Vijeća sigurnosti Ujedinjenih naroda povodom američkog napada na Kubu",
       "link": "https://www.tportal.hr/vijesti/clanak/rusija-i-kina-povukle-zajednicki-potez-nakon-trumpova-napada-na-kubu-20261228",
@@ -39,7 +663,7 @@
       "image": "https://www.tportal.hr/media/thumbnail/500x300/2848537.jpeg?cropId=4394575"
     },
     {
-      "id": "24sata-0",
+      "id": "24sata-2",
       "title": "Ministar Bačić najavio velike promjene: 'Stambeni krediti uz kamatu od samo dva posto'",
       "summary": "Ministar Bačić rekao je da je nakon petrinjskog potresa izgrađeno 650 zamjenskih kuća, dok je još 220 u gradnji, a dodatnih 150 planira se izgraditi do kraja 2027. godine",
       "link": "https://www.24sata.hr/news/ministar-bacic-najavio-velike-promjene-stambeni-krediti-uz-kamatu-od-samo-dva-posto-1178806",
@@ -51,7 +675,7 @@
       "image": "https://img.24sata.hr/wUmLw0Fo5mZmoPEEbVx1E31vQWo=/800x450/smart/media/images/2026-52/6f687319-36b6-4314-9941-02dc58eafcbe.jpg"
     },
     {
-      "id": "večernji-list-1",
+      "id": "večernji-list-16",
       "title": "Ferrari želi dovesti bivšeg šefa Red Bulla, već ga je kontaktirao",
       "summary": "Prema navodima BBC-ja, predsjednik Ferrarija John Elkann ozbiljno razmatra angažiranje 53-godišnjeg Britanca, a tu ideju podržava i potpredsjednik Piero Ferrari. Međutim, glavni izvršni direktor tvrtke, Benedetto Vigna, protivi se njegovu imenovanju.",
       "link": "https://www.vecernji.hr/sport/ferrari-zeli-dovesti-bivseg-sefa-red-bulla-vec-ga-je-kontaktirao-2026435",
@@ -72,10 +696,10 @@
       "category": "general",
       "xml_category": "zagreb",
       "tags": [],
-      "image": "https://media.jutarnji.hr/images/slike/2026/12/28/f_40139354_1280.jpg?1798490636"
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/28/f_40139354_1280.jpg?1798497281"
     },
     {
-      "id": "tportal-1",
+      "id": "tportal-14",
       "title": "Vojni analitičar: Pojavila se još jedna opasnost koja je mnogima promakla",
       "summary": "Vojni analitičar Robert Barić smatra da Kuba ne predstavlja ozbiljnu vojnu prijetnju Sjedinjenim Državama te da američki napadi teško mogu dovesti do promjene režima u Havani. Upozorio je, međutim, na potencijalno opasan presedan koji bi američki predsjednik Donald Trump mogao iskoristiti i u odnosi",
       "link": "https://www.tportal.hr/vijesti/clanak/vojni-analiticar-pojavila-se-jos-jedna-opasnost-koja-je-mnogima-promakla-foto-20261228",
@@ -87,7 +711,7 @@
       "image": "https://www.tportal.hr/media/thumbnail/500x300/2849628.png?cropId=4397741"
     },
     {
-      "id": "večernji-list-2",
+      "id": "večernji-list-17",
       "title": "Po jahtu u Hrvatsku prvo bez optužnice, a sada s direktivom EU",
       "summary": "Ukrajinci traže pomoć međunarodnih pravnih savjetnika za preuzimanje Royal Romance",
       "link": "https://www.vecernji.hr/vijesti/po-jahtu-u-hrvatsku-prvo-bez-optuznice-a-sada-s-direktivom-eu-2026114",
@@ -123,7 +747,7 @@
       "image": "https://www.tportal.hr/media/thumbnail/500x300/2849625.jpeg?cropId=0"
     },
     {
-      "id": "dnevnik.hr-0",
+      "id": "dnevnik.hr-7",
       "title": "Putin priznao da je ruski projektil zalutao u Finsku i otkrio još jedan upad, ali za dron u Poljskoj tvrdi suprotno",
       "summary": "Ruski predsjednik Vladimir Putin je priznao da je ruska raketa ušla u finski zračni prostor.]]>",
       "link": "https://dnevnik.hr/vijesti/svijet/putin-priznao-da-je-ruski-projektil-zalutao-u-finsku-i-otkrio-jos-jedan-upad-ali-za-dron-u-poljskoj-tvrdi-suprotno---1023583.html",
@@ -147,6 +771,18 @@
       "image": "https://www.tportal.hr/media/thumbnail/500x300/2849624.jpeg?cropId=0"
     },
     {
+      "id": "večernji-list-18",
+      "title": "Stanovi po 1900 eura za kvadrat i kamate od dva posto? Bačić otkrio što Vlada priprema",
+      "summary": "Ministar Branko Bačić najavio je pregovore s bankama o stambenim kreditima uz kamatu od oko dva posto, rok otplate do 35 godina i povrat 55 posto plaćenog PDV-a. Otkrio je i da Vlada do kraja 2027. planira useliti 1200 obitelji u stanove dostupne po priuštivim uvjetima kupnje ili najma",
+      "link": "https://www.vecernji.hr/vijesti/stanovi-po-1900-eura-za-kvadrat-i-kamate-od-dva-posto-bacic-otkrio-sto-vlada-priprema-2026448",
+      "published": "2026-12-28T20:34:00.000Z",
+      "source": "Večernji list",
+      "category": "politika",
+      "xml_category": "",
+      "tags": [],
+      "image": "https://www.vecernji.hr/media/img/4d/9c/c6e301a0aef8a29078f9.jpeg"
+    },
+    {
       "id": "tportal-6",
       "title": "Političarka koja pomiče granice: U bikiniju želi zainteresirati građane za politiku",
       "summary": "Japanska političarka Kana Shindo pronašla je prilično nekonvencionalan način privlačenja pozornosti javnosti. Ova 33-godišnja vijećnica tokijskog okruga Minato pozirala je u kupaćem kostimu za popularni japanski časopis, a svoj potez opravdala je željom da lokalnu politiku približi građanima koje on",
@@ -157,18 +793,6 @@
       "xml_category": "showtime",
       "tags": [],
       "image": "https://www.tportal.hr/media/thumbnail/500x300/2849623.png?cropId=0"
-    },
-    {
-      "id": "večernji-list-3",
-      "title": "Stanovi po 1900 eura za kvadrat i kamate od dva posto? Bačić otkrio što Vlada priprema",
-      "summary": "Ministar Branko Bačić najavio je pregovore s bankama o stambenim kreditima uz kamatu od oko dva posto, rok otplate do 35 godina i povrat 55 posto plaćenog PDV-a. Otkrio je i da Vlada do kraja 2027. planira useliti 1200 obitelji u stanove dostupne po priuštivim uvjetima kupnje ili najma",
-      "link": "https://www.vecernji.hr/vijesti/stanovi-po-1900-eura-za-kvadrat-i-kamate-od-dva-posto-bacic-otkrio-sto-vlada-priprema-2026448",
-      "published": "2026-12-28T20:34:00.000Z",
-      "source": "Večernji list",
-      "category": "politika",
-      "xml_category": "",
-      "tags": [],
-      "image": "https://www.vecernji.hr/media/img/4d/9c/c6e301a0aef8a29078f9.jpeg"
     },
     {
       "id": "tportal-7",
@@ -183,19 +807,19 @@
       "image": "https://www.tportal.hr/media/thumbnail/500x300/2848528.jpeg?cropId=0"
     },
     {
-      "id": "index-0",
-      "title": "Ministar: Do stana ili kuće moći ćete uz kamatu od 2% i povrat 55% PDV-a",
+      "id": "index-3",
+      "title": "Bačić najavio posebne stambene kredite s kamatom od oko 2%",
       "summary": "MINISTAR Bačić najavio je stambene kredite na 35 godina uz kamatu od oko dva posto i povrat 55 posto plaćenog PDV-a",
       "link": "https://www.index.hr/vijesti/clanak/ministar-do-stana-ili-kuce-moci-cete-uz-kamatu-od-2-i-povrat-55-pdva/2873695.aspx",
       "published": "2026-12-28T20:32:00.000Z",
       "source": "Index",
-      "category": "politika",
+      "category": "general",
       "xml_category": "vijesti",
       "tags": [],
       "image": null
     },
     {
-      "id": "večernji-list-4",
+      "id": "večernji-list-19",
       "title": "Slavonci osvojili Kilimanjaro, na vrhu su potekle suze radosnice",
       "summary": "Pripreme su bile ozbiljne, a izazov još ozbiljniji. Odabrali su rutu Machame, jednu od najljepših, ali i zahtjevnijih na Kilimanjaru. Sedam dana proveli su na planini, postupno se uspinjući kroz pet klimatskih zona – od sparne i kišne prašume do kamenitih visoravni, vulkanskog terena i ledenog svije",
       "link": "https://www.vecernji.hr/vijesti/slavonci-osvojili-kilimanjaro-na-vrhu-su-potekle-suze-radosnice-2026404",
@@ -231,6 +855,18 @@
       "image": "https://www.vecernji.hr/media/img/0c/8b/5b80ad21ebb9de8c9d31.jpeg"
     },
     {
+      "id": "dnevnik.hr-8",
+      "title": "Dramatično uozorenje: Sprema se masovni udar na Ukrajinu, a obećani američki presretači kasne",
+      "summary": "Kijev je naložio pregovaračima da s SAD-om razgovaraju o ruskim pripremama, dok istodobno kasne obećani američki presretači za protuzračnu obranu.]]>",
+      "link": "https://dnevnik.hr/vijesti/svijet/dramaticno-uozorenje-sprema-se-masovni-udar-na-ukrajinu-a-obecani-americki-presretaci-kasne---1023581.html",
+      "published": "2026-12-28T20:30:00.000Z",
+      "source": "Dnevnik.hr",
+      "category": "general",
+      "xml_category": "<![cdata[svijet]]>>",
+      "tags": [],
+      "image": null
+    },
+    {
       "id": "tportal-8",
       "title": "Bačić najavio stambene kredite na 35 godina uz kamatu od dva posto. Evo za koga",
       "summary": "Građani koji se odluče na gradnju obiteljske kuće ili kupnju stana u novogradnji mogli bi u sklopu Vladinih programa dobiti kredit na 35 godina uz kamatnu stopu od oko dva posto. Najavio je to ministar graditeljstva Branko Bačić, koji će o uvjetima kreditiranja s bankama pregovarati odmah nakon Nove",
@@ -241,18 +877,6 @@
       "xml_category": "biznis",
       "tags": [],
       "image": "https://www.tportal.hr/media/thumbnail/500x300/2846963.jpeg?cropId=0"
-    },
-    {
-      "id": "dnevnik.hr-1",
-      "title": "Dramatično uozorenje: Sprema se masovni udar na Ukrajinu, a obećani američki presretači kasne",
-      "summary": "Kijev je naložio pregovaračima da s SAD-om razgovaraju o ruskim pripremama, dok istodobno kasne obećani američki presretači za protuzračnu obranu.]]>",
-      "link": "https://dnevnik.hr/vijesti/svijet/dramaticno-uozorenje-sprema-se-masovni-udar-na-ukrajinu-a-obecani-americki-presretaci-kasne---1023581.html",
-      "published": "2026-12-28T20:30:00.000Z",
-      "source": "Dnevnik.hr",
-      "category": "general",
-      "xml_category": "<![cdata[svijet]]>>",
-      "tags": [],
-      "image": null
     },
     {
       "id": "večernji-list-7",
@@ -267,7 +891,7 @@
       "image": "https://www.vecernji.hr/media/img/08/62/a070eb0d40e29fcf57f6.jpeg"
     },
     {
-      "id": "24sata-1",
+      "id": "24sata-3",
       "title": "VRIJEME ZA NOVU Evo što nas čeka na zadnji dan godine: Bit će toplo, ali i kišovito...",
       "summary": "Doček Nove godine mogao bi biti kišan: DHMZ najavljuje kišu i jako jugo na Jadranu, dok yr.no za Rijeku prognozira i do 49 mm oborine na Silvestrovo. Suho bi moglo ostati samo u dijelovima istočne Hrvatske",
       "link": "https://www.24sata.hr/news/u-utorak-sunce-a-na-silvestrovo-stizu-obilna-kisa-i-jako-jugo-1178804",
@@ -291,7 +915,7 @@
       "image": "https://www.vecernji.hr/media/img/a9/48/cdd938335b7687bd3198.jpeg"
     },
     {
-      "id": "index-0",
+      "id": "index-2",
       "title": "FOTO Cisterna sletjela s ceste u Zagrebu i udarila u stup",
       "summary": "CISTERNA je sletjela s Radničke ceste u Zagrebu i udarila u stup.",
       "link": "https://www.index.hr/vijesti/clanak/foto-cisterna-sletjela-s-ceste-u-zagrebu-i-udarila-u-stup/2873655.aspx",
@@ -315,7 +939,7 @@
       "image": "https://www.tportal.hr/media/thumbnail/500x300/2848457.png?cropId=0"
     },
     {
-      "id": "tportal-2",
+      "id": "tportal-15",
       "title": "Trump žestoko uzvratio Macronu zbog Kube",
       "summary": "Američki predsjednik Donald Trump obrušio se na francuskog kolegu Emmanuela Macrona nakon što je ovaj osudio američki napad na Kubu, ocijenivši ga kršenjem međunarodnog prava",
       "link": "https://www.tportal.hr/vijesti/clanak/trump-zestoko-uzvratio-macronu-zbog-kube-20261228",
@@ -327,7 +951,7 @@
       "image": "https://www.tportal.hr/media/thumbnail/500x300/2419474.jpeg?cropId=0"
     },
     {
-      "id": "index-1",
+      "id": "index-4",
       "title": "Vidmarović o napadu na Kubu: Kao da je neki zli arhitekt odlučio sve dizajnirati",
       "summary": "AMERIČKI vojni napad na Kubu i dominacija velikih država nad međunarodnim pravom obilježili su kraj godine, kaže Branimir Vidmarović.",
       "link": "https://www.index.hr/vijesti/clanak/vidmarovic-o-napadu-na-kubu-kao-da-je-neki-zli-arhitekt-odlucio-sve-dizajnirati/2873693.aspx",
@@ -339,7 +963,7 @@
       "image": null
     },
     {
-      "id": "n1-info-3",
+      "id": "n1-info-7",
       "title": "Policija poslala upozorenje građanima zbog petardi: \"To nije vrijedno ljudskih života\"",
       "summary": "Ministarstvo unutarnjih poslova (MUP) pozvalo je građane da Novu godinu dočekaju bez pirotehnike, upozorivši da je tijekom provedbe akcije \"Mir i dobr",
       "link": "https://n1info.hr/vijesti/policija-poslala-upozorenje-gradjanima-zbog-petardi-to-nije-vrijedno-ljudskih-zivota/",
@@ -363,7 +987,7 @@
       "image": "https://www.tportal.hr/media/thumbnail/500x300/2849622.jpeg?cropId=4397712"
     },
     {
-      "id": "tportal-3",
+      "id": "tportal-16",
       "title": "Čupić o tragediji u Bariču: &#039;Imam informacije koje ljudima širom Srbije nisu toliko poznate&#039;",
       "summary": "Tužiteljstvo je sve bliže istini o uzroku eksplozije u tvornici Prva iskra u Bariču, ali javnost još nije, izjavio je Aleksandar Čupić, predsjednik srbijanskog parlamenta i vršitelj dužnosti predsjednika Srbije. Upozorio je da bi nagađanja o uzrocima tragedije mogla biti vrlo opasna te najavio da će",
       "link": "https://www.tportal.hr/vijesti/clanak/cupic-o-tragediji-u-baricu-imam-informacije-koje-ljudima-sirom-srbije-nisu-toliko-poznate-20261228",
@@ -423,7 +1047,7 @@
       "image": "https://www.tportal.hr/media/thumbnail/500x300/2849619.jpeg?cropId=4397685"
     },
     {
-      "id": "tportal-4",
+      "id": "tportal-17",
       "title": "Kuba je samo dio puno veće igre: Putin i Xi sada imaju razloga za strah",
       "summary": "Američki napad na Kubu ima geopolitičku težinu koja daleko nadilazi sukob Washingtona i Havane. Karipski otok desetljećima je jedno od najvažnijih ruskih uporišta na zapadnoj hemisferi, dok Kina ondje širi gospodarski, tehnološki i obavještajni utjecaj. Slabljenje kubanskog režima moglo bi ozbiljno ",
       "link": "https://www.tportal.hr/vijesti/clanak/kuba-je-samo-dio-puno-vece-igre-putin-i-xi-sada-imaju-razloga-za-strah-foto-20261228",
@@ -435,7 +1059,7 @@
       "image": "https://www.tportal.hr/media/thumbnail/500x300/2849404.jpeg?cropId=0"
     },
     {
-      "id": "24sata-2",
+      "id": "24sata-4",
       "title": "Gledajte '240 sekundi 24sata': Amerikanci su napali Kubu!",
       "summary": "Svakog dana u 21 sat na kanalu CMC-ja te na portalima i društvenim mrežama 24sata i Večernjeg lista gledajte najnovije vijesti dana u '240 sekundi 24sata'. Danas u vijestima Laure Šiprak: SAD je napao rano jutros Kubu, Trump se osjećao ugroženim pa je morao reagirati, digli optužnicu protiv Josipa Š",
       "link": "https://www.24sata.hr/news/gledajte-240-sekundi-24sata-amerikanci-su-napali-kubu-1178797",
@@ -483,7 +1107,7 @@
       "image": "https://www.vecernji.hr/media/img/48/05/3e03c580648dfe0a2864.jpeg"
     },
     {
-      "id": "tportal-5",
+      "id": "tportal-18",
       "title": "Što se zna o misterioznom pogonu koji je Trump bombardirao?",
       "summary": "Kada je kubanski predsjednik Miguel Díaz-Canel u travnju posjetio vojno-industrijsko postrojenje na sjevernoj obali luke Havana, visoki časnici prikazali su radove na popravku motora za vlakove, proizvodnji kućanskih aparata i modernizaciji ribarskih plovila, piše agencija Reuters",
       "link": "https://www.tportal.hr/vijesti/clanak/sto-se-zna-o-misterioznom-pogonu-na-kubi-koji-je-trump-bombardirao-20261228",
@@ -507,7 +1131,7 @@
       "image": "https://www.vecernji.hr/media/img/42/47/55e4a8df26c85fc9aac6.jpeg"
     },
     {
-      "id": "tportal-6",
+      "id": "tportal-19",
       "title": "Nakon Vučićeva odlaska Zelenski se obratio novom predsjedniku Srbije",
       "summary": "Ukrajinski predsjednik Volodimir Zelenski čestitao je u ponedjeljak Radomiru Saičiću na pobjedi na predsjedničkim izborima u Srbiji i poručio da je Kijev spreman dodatno ojačati suradnju s Beogradom. Istaknuo je važnost srbijanske potpore suverenitetu i neovisnosti Ukrajine",
       "link": "https://www.tportal.hr/vijesti/clanak/nakon-vuciceva-odlaska-zelenski-se-obratio-novom-predsjedniku-srbije-20261228",
@@ -531,7 +1155,7 @@
       "image": "https://www.tportal.hr/media/thumbnail/500x300/2848887.jpeg?cropId=0"
     },
     {
-      "id": "index-1",
+      "id": "index-3",
       "title": "Kažnjen sa 660 eura zbog petardi. Kaže da je njima tjerao ptice sa svojih usjeva",
       "summary": "MUŠKARAC kod Koprivnice kažnjen je zbog posjedovanja pirotehnike kojom je tjerao ptice.",
       "link": "https://www.index.hr/vijesti/clanak/kod-koprivnice-kupio-petarde-da-tjera-ptice-s-usjeva-kazna-660-eura/2873684.aspx",
@@ -555,7 +1179,7 @@
       "image": "https://www.tportal.hr/media/thumbnail/500x300/2827333.jpeg?cropId=0"
     },
     {
-      "id": "index-2",
+      "id": "index-5",
       "title": "Što se to događa s napadima na hrvatske banke?",
       "summary": "PROTEKLIH dana zabilježeni su ozbiljni problemi u radu više hrvatskih banaka.",
       "link": "https://www.index.hr/vijesti/clanak/sto-se-to-dogadja-s-napadima-na-hrvatske-banke/2873412.aspx",
@@ -567,8 +1191,8 @@
       "image": null
     },
     {
-      "id": "dnevnik.hr-5",
-      "title": "Oštar pad narudžbi iz trećih zemalja: Evo koliko je Carina naplatila u pet mjeseci",
+      "id": "dnevnik.hr-2",
+      "title": "Veliki pad! Prepolovila se dostava pošiljki malih kineskih paketa u Hrvatsku: \"Nestaje ona čarlija, onaj dopamin...\"",
       "summary": "Zabilježeno je 45 posto manje malih pošiljki iz trećih zemalja u odnosu na prošlu godinu.]]>",
       "link": "https://dnevnik.hr/vijesti/hrvatska/ostar-pad-narudzbi-iz-trecih-zemalja-evo-koliko-je-carina-naplatila-u-pet-mjeseci---1023578.html",
       "published": "2026-12-28T19:41:00.000Z",
@@ -591,18 +1215,6 @@
       "image": "https://www.vecernji.hr/media/img/03/ef/1fbe20084e8d8bd98dcc.jpeg"
     },
     {
-      "id": "tportal-7",
-      "title": "Kubanski predsjednik: Žele nas istrijebiti!",
-      "summary": "Kubanski predsjednik Miguel Diaz-Canel je u ponedjeljak rekao da američka vlada nastoji \"istrijebiti\" njegovu zemlju te da je kubansko rukovodstvo neće prestati braniti",
-      "link": "https://www.tportal.hr/vijesti/clanak/kubanski-predsjednik-zele-nas-istrijebiti-20261228",
-      "published": "2026-12-28T19:40:00.000Z",
-      "source": "Tportal",
-      "category": "politika",
-      "xml_category": "vijesti",
-      "tags": [],
-      "image": "https://www.tportal.hr/media/thumbnail/500x300/2849314.jpeg?cropId=0"
-    },
-    {
       "id": "dnevnik.hr-6",
       "title": "Gripa ne popušta, a hara i niz drugih virusa: Liječnici objasnili što stoji iza upornog kašlja i negativnih testova",
       "summary": "U Klinici za infektivne bolesti gotovo su u potpunosti popunjeni kapaciteti, a uz gripu i koronu cirkuliraju i drugi respiratorni virusi te RSV kod najmlađih.]]>",
@@ -613,6 +1225,18 @@
       "xml_category": "<![cdata[hrvatska]]>>",
       "tags": [],
       "image": null
+    },
+    {
+      "id": "tportal-7",
+      "title": "Kubanski predsjednik: Žele nas istrijebiti!",
+      "summary": "Kubanski predsjednik Miguel Diaz-Canel je u ponedjeljak rekao da američka vlada nastoji \"istrijebiti\" njegovu zemlju te da je kubansko rukovodstvo neće prestati braniti",
+      "link": "https://www.tportal.hr/vijesti/clanak/kubanski-predsjednik-zele-nas-istrijebiti-20261228",
+      "published": "2026-12-28T19:40:00.000Z",
+      "source": "Tportal",
+      "category": "politika",
+      "xml_category": "vijesti",
+      "tags": [],
+      "image": "https://www.tportal.hr/media/thumbnail/500x300/2849314.jpeg?cropId=0"
     },
     {
       "id": "tportal-6",
@@ -759,7 +1383,7 @@
       "image": null
     },
     {
-      "id": "index-2",
+      "id": "index-4",
       "title": "Četvero okrivljenih u slučaju Periš neće biti pod nadzorom jer nema nijedne nanogice",
       "summary": "ZA ČETVERO okrivljenih za smrt pacijenta u Jankomiru nema raspoloživih nanogica. Obrana traži boravak kod kuće bez nadzora.",
       "link": "https://www.index.hr/vijesti/clanak/cetvero-okrivljenih-u-slucaju-peris-nece-biti-pod-nadzorom-jer-nema-nijedne-nanogice/2873674.aspx",
@@ -795,8 +1419,8 @@
       "image": null
     },
     {
-      "id": "dnevnik.hr-7",
-      "title": "Otvoren muzej vrijedan gotovo 20 milijuna eura: Ako do 15. veljače ne otvore hotel i restoran, moguć je povrat novca",
+      "id": "dnevnik.hr-3",
+      "title": "VIDEO Zavirite u prvi hrvatski brod-muzej u kojeg je uloženo 20 milijuna eura: Uključuje Titov apartman",
       "summary": "Razgledavanje broda Galeb besplatno je do kraja siječnja.]]>",
       "link": "https://dnevnik.hr/vijesti/hrvatska/otvoren-muzej-vrijedan-gotovo-20-milijuna-eura-ako-do-15-veljace-ne-otvore-hotel-i-restoran-moguc-je-povrat-novca---1023574.html",
       "published": "2026-12-28T19:17:00.000Z",
@@ -867,7 +1491,7 @@
       "image": "https://www.vecernji.hr/media/img/68/80/2a861603e1b5446a4eaf.jpg"
     },
     {
-      "id": "jutarnji-0",
+      "id": "jutarnji-3",
       "title": "Ako ste mislili Novu godinu čekati na otvorenom, kiša će vam biti najmanji problem",
       "summary": "Nakon mirnog i većinom sunčanog utorka Hrvatsku od srijede očekuje osjetno pogoršanje vremena uz porast temperatura, kišu i jako jugo. Sve će kulminirati vjetrovitim i kišovitim dočekom Nove godine, pokazuju prognoze Državnog hidrometeorološkog zavoda (DHMZ) i meteorologa. Već za srijedu navečer, 30",
       "link": "https://www.jutarnji.hr/vijesti/hrvatska/ako-ste-mislili-novu-godinu-cekati-na-otvorenom-kisa-ce-vam-biti-najmanji-problem-15778685",
@@ -876,7 +1500,7 @@
       "category": "general",
       "xml_category": "hrvatska",
       "tags": [],
-      "image": "https://media.jutarnji.hr/images/slike/2026/12/28/f_40183035_1280.jpg?1798487707"
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/28/f_40183035_1280.jpg?1798496152"
     },
     {
       "id": "dnevnik.hr-3",
@@ -915,7 +1539,7 @@
       "image": "https://www.vecernji.hr/media/img/0c/16/76d6b7dcf852af9dc5c4.jpeg"
     },
     {
-      "id": "index-4",
+      "id": "index-7",
       "title": "HDZ je jako uznemiren zbog Možemo, pogledajte što su sad poslali medijima",
       "summary": "ZAGREBAČKI HDZ tvrdi da zapravo Možemo i SDP nisu podržali zakonske izmjene za zaštitu djece od seksualnog nasilja.",
       "link": "https://www.index.hr/vijesti/clanak/hdz-je-jako-uznemiren-zbog-mozemo-pogledajte-sto-su-sad-poslali-medijima/2873659.aspx",
@@ -925,6 +1549,18 @@
       "xml_category": "vijesti",
       "tags": [],
       "image": null
+    },
+    {
+      "id": "24sata-5",
+      "title": "Stručnjaci nakon kibernetičkih napada: ’U gotovini treba imati prosječnu mjesečnu potrošnju’",
+      "summary": "I hrvatske banke meta su hakerskih napada. Dok su online transakcije u prekidu, spas je ‘keš’. Pitali smo stručnjake koliko ga je dovoljno imati",
+      "link": "https://www.24sata.hr/news/strucnjaci-nakon-kibernetickih-napada-u-gotovini-treba-imati-prosjecnu-mjesecnu-potrosnju-1178765",
+      "published": "2026-12-28T19:00:00.000Z",
+      "source": "24sata",
+      "category": "general",
+      "xml_category": "vijesti",
+      "tags": [],
+      "image": "https://img.24sata.hr/pZNAjQsSkFmlNH48Ex2RJP-27z0=/800x450/smart/media/images/2026-52/pxl-010325-129083062_wAdOMwc.jpg"
     },
     {
       "id": "tportal-10",
@@ -937,18 +1573,6 @@
       "xml_category": "vijesti",
       "tags": [],
       "image": "https://www.tportal.hr/media/thumbnail/500x300/2849595.jpeg?cropId=0"
-    },
-    {
-      "id": "24sata-3",
-      "title": "Stručnjaci nakon kibernetičkih napada: ’U gotovini treba imati prosječnu mjesečnu potrošnju’",
-      "summary": "I hrvatske banke meta su hakerskih napada. Dok su online transakcije u prekidu, spas je ‘keš’. Pitali smo stručnjake koliko ga je dovoljno imati",
-      "link": "https://www.24sata.hr/news/strucnjaci-nakon-kibernetickih-napada-u-gotovini-treba-imati-prosjecnu-mjesecnu-potrosnju-1178765",
-      "published": "2026-12-28T19:00:00.000Z",
-      "source": "24sata",
-      "category": "general",
-      "xml_category": "vijesti",
-      "tags": [],
-      "image": "https://img.24sata.hr/pZNAjQsSkFmlNH48Ex2RJP-27z0=/800x450/smart/media/images/2026-52/pxl-010325-129083062_wAdOMwc.jpg"
     },
     {
       "id": "večernji-list-10",
@@ -987,7 +1611,7 @@
       "image": "https://www.vecernji.hr/media/img/fe/24/e3a5984839659fd34a60.jpeg"
     },
     {
-      "id": "dnevnik.hr-2",
+      "id": "dnevnik.hr-9",
       "title": "Vozač gradskog prijevoza o divljanju vozača: \"Padnu nam putnici i mi imamo problema, to je strašno\"",
       "summary": "Policija je uhitila 20-godišnjaka koji je u Velebitskoj ulici zbog prebrze vožnje sletio s ceste]]>",
       "link": "https://dnevnik.hr/vijesti/hrvatska/vozac-prometa-o-divljanju-u-splitu-padnu-nam-putnici-i-mi-imamo-problema-to-je-strasno---1023570.html",
@@ -1191,7 +1815,7 @@
       "image": "https://www.tportal.hr/media/thumbnail/500x300/2823356.jpeg?cropId=0"
     },
     {
-      "id": "jutarnji-1",
+      "id": "jutarnji-4",
       "title": "Petrinja je samo jedan korak udaljena od toga da bude neprepoznatljiva, u Glini potpuno druga priča",
       "summary": "Kaže premijer Andrej Plenković da će za deset sekundi potresa trebati deset godina za sanaciju štete. Njegov se protokol danas pobrinuo za još jednu desetku - kao da je i sam ganjao neke rekorde, pa je u povodu šeste godišnjice velikog petrinjskog potresa u samo četiri sata i četrdeset minuta nagura",
       "link": "https://www.jutarnji.hr/vijesti/hrvatska/petrinja-je-samo-jedan-korak-udaljena-od-toga-da-bude-neprepoznatljiva-u-glini-potpuno-druga-prica-15778676",
@@ -1200,7 +1824,7 @@
       "category": "general",
       "xml_category": "hrvatska",
       "tags": [],
-      "image": "https://media.jutarnji.hr/images/slike/2026/12/28/f_40181517_1280.jpg?1798487707"
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/28/f_40181517_1280.jpg?1798496152"
     },
     {
       "id": "večernji-list-16",
@@ -1227,7 +1851,7 @@
       "image": "https://www.tportal.hr/media/thumbnail/500x300/2848723.jpeg?cropId=4395490"
     },
     {
-      "id": "24sata-4",
+      "id": "24sata-6",
       "title": "VIDEO Bivši potpredsjednik Srbije: 'Vučić je sada politički gotov, ide u beznačajnost...'",
       "summary": "U razgovoru za 24 sata bivši potpredsjednik Vlade Srbije Žarko Korać komentira rezultate predsjedničkih izbora u Srbiji i pobjedu Radomira Saičića, kojeg opisuje kao čovjeka bez političkog iskustva koji se tek uči što smije reći kao predsjednik svih građana",
       "link": "https://www.24sata.hr/news/video-bivsi-potpredsjednik-srbije-vucic-je-sada-politicki-gotov-ide-u-beznacajnost-1178791",
@@ -1251,7 +1875,7 @@
       "image": null
     },
     {
-      "id": "index-3",
+      "id": "index-5",
       "title": "Kako se zapravo Pripuzova firma izvukla iz optužnice za otpad u Lici?",
       "summary": "USKOK tvrdi da je zbog svrsishodnosti postupka dao CE-ZA-R-u mogućnost da sanira odlagalište u Benkovcu i ne bude osuđen.",
       "link": "https://www.index.hr/vijesti/clanak/kako-se-zapravo-pripuzova-firma-izvukla-iz-optuznice-za-otpad-u-lici/2873585.aspx",
@@ -1323,7 +1947,7 @@
       "image": "https://www.vecernji.hr/media/img/c0/4b/717564d58d0df0c1570b.jpeg"
     },
     {
-      "id": "n1-info-10",
+      "id": "n1-info-13",
       "title": "Vidmarović za N1: Godina je počela s Venezuelom, a završava s Kubom. Kao da je neki zli arhitekt to dizajnirao",
       "summary": "Gost Hanan Nanić u Novom danu N1 televizije bio je stručnjak za međunarodne odnose Branimir Vidmarović koji se s voditeljicom osvrnuo na događaje u sv",
       "link": "https://n1info.hr/vijesti/vidmarovic-za-n1-godina-je-pocela-s-venezuelom-a-zavrsava-s-kubom-kao-da-je-neki-zli-arhitekt-to-dizajnirao/",
@@ -1335,7 +1959,7 @@
       "image": "https://n1info.hr/media/images/1798481942_2026-12-28T080843Z_972905323_RC2D2JAJKKQ7_RTRMADP_3_.width-1200.JPG"
     },
     {
-      "id": "24sata-5",
+      "id": "24sata-7",
       "title": "Prevrnula se cisterna u ZG-u na Radničkoj: Ima i ozlijeđenih",
       "summary": "Očevid je u tijeku, a zbog nesreće je promet preusmjeren na pravac Radnička – Pokupska. Vozačima se savjetuje oprez i praćenje privremene prometne regulacije",
       "link": "https://www.24sata.hr/news/prevrnula-se-cisterna-na-radnickoj-cesti-jedna-osoba-ozlijedena-preusmjeren-promet-1178786",
@@ -1419,7 +2043,7 @@
       "image": "https://www.tportal.hr/media/thumbnail/500x300/2848502.jpeg?cropId=0"
     },
     {
-      "id": "n1-info-11",
+      "id": "n1-info-14",
       "title": "HDZ napao Možemo: \"Zaštita djece nije sredstvo za PR kampanje i prikupljanje političkih bodova!\"",
       "summary": "Glavni tajnik HDZ-a i saborski zastupnik Krunoslav Katičić reagirao je na povlačenje prijedloga izmjena Kaznenog zakona kojim je Možemo! tražio ukidan",
       "link": "https://n1info.hr/vijesti/hdz-napao-mozemo-zastita-djece-nije-sredstvo-za-pr-kampanje-i-prikupljanje-politickih-bodova/",
@@ -1599,7 +2223,7 @@
       "image": "https://www.tportal.hr/media/thumbnail/500x300/2849569.png?cropId=0"
     },
     {
-      "id": "24sata-6",
+      "id": "24sata-8",
       "title": "Most: Kazneni postupak mora obuhvatiti cijeli lanac odgovornosti za nelegalni otpad",
       "summary": "Saborski zastupnik Mosta Zvonimir Troskot istaknuo je da podizanje optužnice protiv 19 osoba i šest tvrtki ne zatvara pitanje kako je takav sustav mogao godinama funkcionirati",
       "link": "https://www.24sata.hr/news/most-kazneni-postupak-mora-obuhvatiti-cijeli-lanac-odgovornosti-za-nelegalni-otpad-1178783",
@@ -1815,7 +2439,7 @@
       "image": "https://www.tportal.hr/media/thumbnail/500x300/2733725.jpeg?cropId=0"
     },
     {
-      "id": "index-4",
+      "id": "index-6",
       "title": "Po Zagrebu vozio s 3,72 promila i bez vozačke. Završio u zatvoru",
       "summary": "U DUBRAVI je zaustavljen 59-godišnji vozač s 3,72 promila alkohola.",
       "link": "https://www.index.hr/vijesti/clanak/po-zagrebu-vozio-s-372-promila-i-bez-vozacke-zavrsio-u-zatvoru/2873624.aspx",
@@ -1911,7 +2535,7 @@
       "image": "https://www.vecernji.hr/media/img/69/46/57eb570321392239d2dc.jpeg"
     },
     {
-      "id": "index-0",
+      "id": "index-9",
       "title": "Nadbiskup Uzinić osudio američki napad na Kubu",
       "summary": "RIJEČKI nadbiskup Mate Uzinić osudio je američki napad na Kubu i poručio da kršćani ne smiju imati različita mjerila za nasilje",
       "link": "https://www.index.hr/vijesti/clanak/nadbiskup-uzinic-osudio-americki-napad-na-kubu/2873622.aspx",
@@ -2019,7 +2643,7 @@
       "image": "https://www.tportal.hr/media/thumbnail/500x300/2849552.jpeg?cropId=4397385"
     },
     {
-      "id": "index-7",
+      "id": "index-10",
       "title": "Troskot: Ličani ne mogu čekati kraj suđenja da bi saznali što je u njihovoj vodi",
       "summary": "MOST traži da istraga o nezakonitom odlaganju otpada u Lici obuhvati cijeli lanac odgovornosti.",
       "link": "https://www.index.hr/vijesti/clanak/troskot-licani-ne-mogu-cekati-kraj-sudjenja-da-bi-saznali-sto-je-u-njihovoj-vodi/2873613.aspx",
@@ -2031,7 +2655,7 @@
       "image": null
     },
     {
-      "id": "24sata-7",
+      "id": "24sata-9",
       "title": "AZOP istražuje moguće curenje podataka iz banaka i IKEA-e! Građani pozvani na oprez",
       "summary": "Još nije poznato jesu li podaci klijenata banaka doista izneseni iz njihovih sustava. AZOP ističe da do utvrđivanja svih relevantnih okolnosti ne može komentirati pojedinačne incidente",
       "link": "https://www.24sata.hr/news/azop-istrazuje-moguce-curenje-podataka-iz-banaka-i-ikea-e-gradani-pozvani-na-oprez-1178768",
@@ -2067,7 +2691,7 @@
       "image": "https://www.tportal.hr/media/thumbnail/500x300/2835903.jpeg?cropId=0"
     },
     {
-      "id": "24sata-8",
+      "id": "24sata-10",
       "title": "DOZNAJEMO Pripuzova tvrtka mora donirati 300 tisuća eura u  tri dječje bolnice",
       "summary": "Imaju šest mjeseci da očiste oko 6.300 tona otpada s lokacije u Benkovcu, moraju platiti 70 tisuća eura troškova kaznenog postupka i još donirati 300 tisuća eura",
       "link": "https://www.24sata.hr/news/doznajemo-pripuzova-tvrtka-mora-donirati-300-tisuca-eura-u-tri-djecje-bolnice-1178770",
@@ -2103,7 +2727,7 @@
       "image": "https://www.tportal.hr/media/thumbnail/500x300/2848278.jpeg?cropId=0"
     },
     {
-      "id": "index-8",
+      "id": "index-11",
       "title": "Sud određuje kućni pritvor, država nema narukvica. Sindikat: Tko će odgovarati?",
       "summary": "LJUDI kojima je određen kućni pritvor ostaju u zatvoru jer Ministarstvo pravosuđa nema dovoljno narukvica za elektronički nadzor",
       "link": "https://www.index.hr/vijesti/clanak/sud-odredjuje-kucni-pritvor-drzava-nema-narukvica-sindikat-tko-ce-odgovarati/2873612.aspx",
@@ -2139,7 +2763,7 @@
       "image": null
     },
     {
-      "id": "n1-info-12",
+      "id": "n1-info-15",
       "title": "Troskot: Optužnica je podignuta, ali tko odgovara za institucije koje su dopuštale trovanje Like?",
       "summary": "Most je u povodu podizanja optužnice zbog nezakonitog odlaganja otpada poručio da kazneni postupak mora obuhvatiti cijeli lanac odgovornosti te da ost",
       "link": "https://n1info.hr/vijesti/troskot-optuznica-za-je-podignuta-ali-tko-odgovara-za-institucije-koje-su-dopustale-trovanje-like/",
@@ -2247,7 +2871,7 @@
       "image": "https://www.tportal.hr/media/thumbnail/500x300/2839983.jpeg?cropId=0"
     },
     {
-      "id": "n1-info-13",
+      "id": "n1-info-16",
       "title": "Mate Uzinić o napadu na Kubu: \"Ne želim da i moja šutnja pridonese prihvaćanju rata kao uobičajenoga\"",
       "summary": "Previše Boga u zaraćenom svijetu može značiti i premalo čovječnosti u njemu, komentirao je riječki nadbiskup Mate Uzinić povodom napada Sjedinjenih Am",
       "link": "https://n1info.hr/vijesti/mate-uzinic-o-napadu-na-kubu-ne-zelim-da-i-moja-sutnja-pridonese-prihvacanju-rata-kao-uobicajenoga/",
@@ -2451,7 +3075,7 @@
       "image": "https://www.vecernji.hr/media/img/a0/ce/c1272339ea49a58f24d1.jpeg"
     },
     {
-      "id": "index-5",
+      "id": "index-7",
       "title": "Uoči Nove godine pirotehnikom ozlijeđeno 15 djece",
       "summary": "UOČI dočeka Nove godine pirotehnikom je ozlijeđeno 15 djece.",
       "link": "https://www.index.hr/vijesti/clanak/uoci-nove-godine-pirotehnikom-ozlijedjeno-15-djece/2873589.aspx",
@@ -2604,10 +3228,10 @@
       "category": "general",
       "xml_category": "zagreb",
       "tags": [],
-      "image": "https://media.jutarnji.hr/images/slike/2026/12/28/f_37891758_1280.jpg?1798490636"
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/28/f_37891758_1280.jpg?1798497281"
     },
     {
-      "id": "index-6",
+      "id": "index-8",
       "title": "USKOK podigao optužnicu za otpad: Optuženo 19 osoba, među njima Šincek i zlatar Dodić",
       "summary": "USKOK je zbog ilegalnog odlaganja otpada optužio 19 osoba i šest tvrtki, a među njima je i zlatar Paško Dodić",
       "link": "https://www.index.hr/vijesti/clanak/uskok-podigao-optuznicu-za-otpad-optuzeno-19-osoba-medju-njima-sincek-i-zlatar-dodic/2873581.aspx",
@@ -2679,7 +3303,7 @@
       "image": "https://www.tportal.hr/media/thumbnail/500x300/2849509.jpeg?cropId=4397202"
     },
     {
-      "id": "index-7",
+      "id": "index-9",
       "title": "Slovenac na Božić jurio 217 km/h na A3. Kazna 660 eura",
       "summary": "SLOVENSKI državljanin kažnjen je sa 660 eura jer je na Božić vozio 217 km/h na autocesti A3 kod Bošnjaka.",
       "link": "https://www.index.hr/vijesti/clanak/slovenac-na-bozic-jurio-217-kmh-na-a3-kazna-660-eura/2873572.aspx",
@@ -2715,7 +3339,7 @@
       "image": "https://www.tportal.hr/media/thumbnail/500x300/2849532.jpeg?cropId=4397249"
     },
     {
-      "id": "n1-info-15",
+      "id": "n1-info-18",
       "title": "Povlači se biljni čaj: Provjerite imate li ga kod kuće",
       "summary": "Državni inspektorat Republike Hrvatske obavijestio je potrošače da se iz predostrožnosti opoziva biljni čaj Fitne Herbal Infusion Green tea Flavored.",
       "link": "https://n1info.hr/vijesti/povlaci-se-biljni-caj-provjerite-imate-li-ga-kod-kuce/",
@@ -2748,7 +3372,7 @@
       "category": "general",
       "xml_category": "zagreb",
       "tags": [],
-      "image": "https://media.jutarnji.hr/images/slike/2026/12/28/f_40178466_1280.jpg?1798490636"
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/28/f_40178466_1280.jpg?1798497281"
     },
     {
       "id": "večernji-list-18",
@@ -2883,7 +3507,7 @@
       "image": "https://www.tportal.hr/media/thumbnail/500x300/2849521.jpeg?cropId=0"
     },
     {
-      "id": "n1-info-16",
+      "id": "n1-info-19",
       "title": "Novi zaplet u slučaju Jankomir: Četvero okrivljenih trebali izaći iz Remetinca, ali pojavio se problem",
       "summary": "Iako se činilo da je puštanje četvero okrivljenih u slučaju Jankomir iz istražnog zatvora u Remetincu samo formalnost, pojavio se novi problem. Minist",
       "link": "https://n1info.hr/vijesti/novi-zaplet-u-slucaju-jankomir-cetvero-okrivljenih-trebali-izaci-iz-remetinca-ali-pojavio-se-problem/",
@@ -2907,7 +3531,7 @@
       "image": "https://n1info.hr/media/images/2025/4/1744110589-4fd73bf4-d888-4b41-a68b-40410e5329b9.width-1200.jpg"
     },
     {
-      "id": "index-8",
+      "id": "index-10",
       "title": "Mladić kod Vinkovaca izvadio osigurač iz bombe, policajac spriječio eksploziju",
       "summary": "POLICAJAC u Privlaci spriječio je eksploziju ručne bombe iz koje je 25-godišnjak izvukao osigurač.",
       "link": "https://www.index.hr/vijesti/clanak/mladic-kod-vinkovaca-izvadio-osigurac-iz-bombe-policajac-sprijecio-eksploziju/2873567.aspx",
@@ -2943,7 +3567,7 @@
       "image": null
     },
     {
-      "id": "24sata-9",
+      "id": "24sata-11",
       "title": "Nakon 17 godina otvorili Galeb: 'Protivila sam se projektu, ali morali smo ga završiti'",
       "summary": "Gradonačelnica Rijeke Iva Rinčić rekla je na konferenciji za medije povodom otvorenja Galeba da ukupan iznos troškova obnove i prenamjene, uključujući petogodišnju obvezu Grada Rijeke da podmiruje troškove održavanja i posade broda na vezu što će dosezati milijun eura godišnje, iznosi oko 20 milijun",
       "link": "https://www.24sata.hr/news/nkon-17-godina-otvorili-galeb-protivila-sam-se-projektu-ali-morali-smo-ga-zavrsiti-1178747",
@@ -2967,7 +3591,7 @@
       "image": null
     },
     {
-      "id": "index-10",
+      "id": "index-13",
       "title": "U Titovu olupinu ulupali su 20 milijuna eura javnog novca. Napokon je otvorena",
       "summary": "PRVI hrvatski brod-muzej Galeb otvoren je u Rijeci nakon 17 godina obnove i 20 milijuna eura ulaganja.",
       "link": "https://www.index.hr/vijesti/clanak/nakon-17-godina-obnove-i-20-milijuna-eura-u-rijeci-otvoren-brod-galeb/2873561.aspx",
@@ -3063,7 +3687,7 @@
       "image": "https://www.vecernji.hr/media/img/17/e3/f1d5f1157c9db136e89f.jpeg"
     },
     {
-      "id": "index-11",
+      "id": "index-14",
       "title": "Pitali smo mlade bi li tražili roditelje da im budu jamci za kredit. \"To je apsurdno\"",
       "summary": "GRAĐANE smo pitali što misle o izjavi guvernera Hrvatske narodne banke (HNB) Ante Žigmana, koji je jučer savjetovao mladima da nađu stariju osobu koja će im jamčiti za kredit ako već nisu u mogućnosti podići dovoljan iznos.",
       "link": "https://www.index.hr/vijesti/clanak/pitali-smo-mlade-bi-li-trazili-roditelje-da-im-budu-jamci-za-kredit-to-je-apsurdno/2873475.aspx",
@@ -3183,7 +3807,7 @@
       "image": null
     },
     {
-      "id": "jutarnji-2",
+      "id": "jutarnji-5",
       "title": "Ispravak članka: ‘On u zatvoru, ona šefica sigurnosti u ZG Holdingu. Otkrivamo šokantnu pozadinu njihovog taxi biznisa: ‘A znao sam cijelu priču o njemu...‘‘",
       "summary": "Povodom članka pod naslovom \"On u zatvoru, ona šefica sigurnosti u ZG Holdingu. Otkrivamo šokantnu pozadinu njihovog taxi biznisa: ‘A znao sam cijelu priču o njemu...’\" objavljenog 6. prosinca 2026. na portalu Jutarnji.hr, Tajana Babić, zastupana po punomoćniku odvjetniku Ivanu Gržiću, objavljuje sl",
       "link": "https://www.jutarnji.hr/vijesti/hrvatska/ispravak-clanka-on-u-zatvoru-ona-sefica-sigurnosti-u-zg-holdingu-otkrivamo-sokantnu-pozadinu-njihovog-taxi-biznisa-a-znao-sam-cijelu-pricu-o-njemu-15778628",
@@ -3192,7 +3816,7 @@
       "category": "general",
       "xml_category": "hrvatska",
       "tags": [],
-      "image": "https://media.jutarnji.hr/images/slike/2026/12/28/f_40083073_1280.gif?1798487707"
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/28/f_40083073_1280.gif?1798496152"
     },
     {
       "id": "n1-info-18",
@@ -3255,7 +3879,7 @@
       "image": null
     },
     {
-      "id": "index-12",
+      "id": "index-15",
       "title": "U 12:19 tog dana zatresla se cijela Hrvatska. Posljedice su bile strašne",
       "summary": "GRADONAČELNIK Petrinje Darinko Dumbović davao je izjavu okupljenim novinarima kada se tlo pod njihovim nogama počelo snažno tresti. Kamere su zabilježile trenutke panike, zvuk urušavanja zgrada i golemi oblak prašine koji se nadvio nad gradom.",
       "link": "https://www.index.hr/vijesti/clanak/u-1219-tog-dana-zatresla-se-cijela-hrvatska-posljedice-su-bile-strasne/2873548.aspx",
@@ -3336,10 +3960,10 @@
       "category": "general",
       "xml_category": "zagreb",
       "tags": [],
-      "image": "https://media.jutarnji.hr/images/slike/2026/12/28/f_40181590_1280.png?1798490636"
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/28/f_40181590_1280.png?1798497281"
     },
     {
-      "id": "index-13",
+      "id": "index-16",
       "title": "Radnička fronta o napadu na Kubu: Sramimo se Vlade, u UN-u imamo klimavce",
       "summary": "RADNIČKA fronta osudila američki napad na Kubu, traži da se oglasi hrvatska Vlada",
       "link": "https://www.index.hr/vijesti/clanak/radnicka-fronta-o-napadu-na-kubu-sramimo-se-vlade-u-unu-imamo-klimavce/2873545.aspx",
@@ -3363,7 +3987,7 @@
       "image": "https://media.jutarnji.hr/images/slike/2026/12/21/f_40178466_1280.jpg?1798467154"
     },
     {
-      "id": "jutarnji-3",
+      "id": "jutarnji-6",
       "title": "Ispravak članka: ‘Radeta pokazivao ozljede od ‘napada sedam osoba‘. Erlić uzvratio: ‘On manipulira, sve je snimljeno!‘‘",
       "summary": "Povodom članka pod naslovom \"Radeta pokazivao ozljede od ‘napada sedam osoba‘. Erlić uzvratio: ‘On manipulira, sve je snimljeno!‘\" objavljenog 13. studenoga 2026. na portalu Jutarnji.hr, MEDITERAN SECURITY d.o.o., zastupano po punomoćniku odvjetniku Mislavu Vukini, objavljuje sljedeći ispravak: U od",
       "link": "https://www.jutarnji.hr/vijesti/hrvatska/ispravak-clanka-radeta-pokazivao-ozljede-od-napada-sedam-osoba-erlic-uzvratio-on-manipulira-sve-je-snimljeno-15778620",
@@ -3372,7 +3996,7 @@
       "category": "general",
       "xml_category": "hrvatska",
       "tags": [],
-      "image": "https://media.jutarnji.hr/images/slike/2026/12/28/f_39957470_1280.jpg?1798487707"
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/28/f_39957470_1280.jpg?1798496152"
     },
     {
       "id": "večernji-list-15",
@@ -3543,7 +4167,7 @@
       "image": "https://www.tportal.hr/media/thumbnail/500x300/2849376.jpeg?cropId=4397002"
     },
     {
-      "id": "index-14",
+      "id": "index-17",
       "title": "Za Hrvate u Mađarskoj odobreno gotovo 190.000 eura potpore",
       "summary": "HRVATSKA je odobrila 188.450 eura potpore za projekte očuvanja jezika, kulture i baštine hrvatske zajednice u Mađarskoj.",
       "link": "https://www.index.hr/vijesti/clanak/za-hrvate-u-madjarskoj-odobreno-gotovo-190000-eura-potpore/2873534.aspx",
@@ -3603,7 +4227,7 @@
       "image": "https://www.tportal.hr/media/thumbnail/500x300/2849372.jpeg?cropId=0"
     },
     {
-      "id": "index-15",
+      "id": "index-18",
       "title": "Plenković: Za obnovu Zagreba i Banije osigurali smo više od 5,3 milijarde eura",
       "summary": "U OBNOVU Sisačko-moslavačke županije uloženo je 2,2 milijarde eura.",
       "link": "https://www.index.hr/vijesti/clanak/plenkovic-za-obnovu-zagreba-i-banije-osigurali-smo-vise-od-53-milijarde-eura/2873524.aspx",
@@ -3867,7 +4491,7 @@
       "image": "https://www.vecernji.hr/media/img/3f/db/df0f93e75da4e46455a9.jpeg"
     },
     {
-      "id": "index-16",
+      "id": "index-19",
       "title": "Plenković napao Kekin zbog peticije: Neka ode u Buje i nastavi glumiti",
       "summary": "PLENKOVIĆ je ocijenio američki napad na Kubu kršenjem međunarodnog prava te poručio Ivani Kekin da je njezina peticija samo gluma",
       "link": "https://www.index.hr/vijesti/clanak/plenkovic-o-napadu-na-kubu-formalno-je-rijec-o-krsenju-medjunarodnog-prava/2873512.aspx",
@@ -3903,7 +4527,7 @@
       "image": "https://www.vecernji.hr/media/img/ba/4d/6bdd4b534ae7c0bb5eb3.jpeg"
     },
     {
-      "id": "index-9",
+      "id": "index-11",
       "title": "Tijekom blagdanskog vikenda na cestama 3267 prekršaja. Jedna osoba poginula",
       "summary": "TIJEKOM blagdanskog vikenda na cestama je utvrđeno 3267 prekršaja, a jedna je osoba poginula.",
       "link": "https://www.index.hr/vijesti/clanak/tijekom-blagdanskog-vikenda-na-cestama-3267-prekrsaja-jedna-osoba-poginula/2873517.aspx",
@@ -4095,7 +4719,7 @@
       "image": "https://www.tportal.hr/media/thumbnail/500x300/2849223.jpeg?cropId=0"
     },
     {
-      "id": "jutarnji-4",
+      "id": "jutarnji-7",
       "title": "Kekin se obrušila na Vladu zbog prijedloga koji je izazvao kaos: ‘Kažnjavanje zlostavljača djece svodite na PR!‘",
       "summary": "Zastupnica Možemo! Ivana Kekin oštro je odgovorila premijeru Andreju Plenkoviću i ministru pravosuđa Damiru Habijanu nakon što je saborska većina odbila prijedlog o potpunom ukidanju zastare za sva kaznena djela spolnog zlostavljanja djece, prenosi N1. Kekin je premijeru zamjerila da borbu za kažnja",
       "link": "https://www.jutarnji.hr/vijesti/hrvatska/kekin-se-obrusila-na-vladu-zbog-prijedloga-koji-je-izazvao-kaos-kaznjavanje-zlostavljaca-djece-svodite-na-pr-15778584",
@@ -4104,10 +4728,10 @@
       "category": "general",
       "xml_category": "hrvatska",
       "tags": [],
-      "image": "https://media.jutarnji.hr/images/slike/2026/12/28/f_40181674_1280.jpg?1798487707"
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/28/f_40181674_1280.jpg?1798496152"
     },
     {
-      "id": "24sata-10",
+      "id": "24sata-12",
       "title": "Danas je misa za zločinca Antu Pavelića: Crkva se ogradila, organizator ne odustaje",
       "summary": "Andrej Šebalj, koji se predstavlja kao predsjednik Hrvatskog oslobodilačkog pokreta, zatražio je misu na 67. godišnjicu Pavelićeve smrti. Isusovci su se ogradili od javne najave i odbili javno služenje mise...",
       "link": "https://www.24sata.hr/news/danas-je-misa-za-zlocinca-antu-pavelica-tko-je-organizator-1178725",
@@ -4191,7 +4815,7 @@
       "image": "https://www.tportal.hr/media/thumbnail/500x300/2849103.jpeg?cropId=0"
     },
     {
-      "id": "jutarnji-5",
+      "id": "jutarnji-8",
       "title": "Plenković žestoko napao Možemo! i SDP: ‘To je PR! Neka Kekin ode u Buje i tamo glumi...‘",
       "summary": "U prigodi šeste obljetnice petrinjskog potresa premijer Andrej Plenković obišao je lokacije poslijepotresne obnove u Glini, Petrinji i Sisku, a susreo se i sa sisačkim biskupom mons. Vladom Košićem. U izjavi za medije Plenković je pobrojao sve što je dosad napravljeno te je zahvalio svima koji sudje",
       "link": "https://www.jutarnji.hr/vijesti/hrvatska/plenkovic-zestoko-napao-mozemo-i-sdp-to-je-pr-neka-kekin-ode-u-buje-i-tamo-glumi-koliko-kostaju-nekretnine-15778582",
@@ -4200,7 +4824,7 @@
       "category": "general",
       "xml_category": "hrvatska",
       "tags": [],
-      "image": "https://media.jutarnji.hr/images/slike/2026/12/28/f_40181511_1280.jpg?1798487707"
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/28/f_40181511_1280.jpg?1798496152"
     },
     {
       "id": "tportal-17",
@@ -4359,7 +4983,7 @@
       "image": "https://www.tportal.hr/media/thumbnail/500x300/2849392.png?cropId=4397074"
     },
     {
-      "id": "index-10",
+      "id": "index-12",
       "title": "Vozio nadrogiran na Krku pa odbio testiranje. Dobio 2000 eura kazne",
       "summary": "NA KRKU je 20-godišnjak kažnjen s gotovo 2000 eura i šest mjeseci bez vozačke jer je vozio pod utjecajem droge i odbio testiranje",
       "link": "https://www.index.hr/vijesti/clanak/vozio-nadrogiran-na-krku-pa-odbio-testiranje-dobio-2000-eura-kazne/2873478.aspx",
@@ -4491,7 +5115,7 @@
       "image": "https://www.tportal.hr/media/thumbnail/500x300/2849382.jpeg?cropId=4397020"
     },
     {
-      "id": "24sata-11",
+      "id": "24sata-13",
       "title": "Novi napad: Hakeri srušili stranicu Zračne luke Dubrovnik",
       "summary": "Web stranica Zračne luke Ruđer Bošković trenutno nije u funkciji uslijed kibernetičkog napada na infrastrukturu vanjskog poslužitelja, stoji u objavi na službenom Instagramu",
       "link": "https://www.24sata.hr/news/novi-napad-hakeri-srusili-stranicu-zracne-luke-dubrovnik-1178714",
@@ -4515,7 +5139,7 @@
       "image": "https://www.vecernji.hr/media/img/0e/3e/298872dbbf8c0d21e46b.jpeg"
     },
     {
-      "id": "24sata-12",
+      "id": "24sata-14",
       "title": "FOTO Grbin otvorio nogometno igralište u Puli: Uložili gotovo 800.000 eura u projekt",
       "summary": "Na Velom Vrhu postavljeno je 8100 četvornih metara umjetne trave, a igralište će prvenstveno koristiti NK Veli Vrh i mlađe nogometne kategorije...",
       "link": "https://www.24sata.hr/news/foto-grbin-otvorio-nogometno-igraliste-u-puli-ulozili-gotovo-800-000-eura-u-projekt-1178711",
@@ -4623,7 +5247,7 @@
       "image": "https://n1info.hr/media/images/2026/12/28/1798459948_PXL_220726_155619422.width-1200.jpg"
     },
     {
-      "id": "index-11",
+      "id": "index-13",
       "title": "Stranica dubrovačke zračne luke nedostupna zbog hakerskog napada",
       "summary": "SLUŽBENA internetska stranica Zračne luke Ruđer Bošković nije dostupna zbog kibernetičkog napada na vanjski poslužitelj. Zračni promet odvija se neometano.",
       "link": "https://www.index.hr/vijesti/clanak/stranica-dubrovacke-zracne-luke-nedostupna-zbog-kibernetickog-napada/2873447.aspx",
@@ -4743,7 +5367,7 @@
       "image": null
     },
     {
-      "id": "24sata-13",
+      "id": "24sata-15",
       "title": "Igrača iz Kostrene jedan broj dijelio je od 68 milijuna eura!",
       "summary": "Igrač iz Kostrene uplatio je Eurojackpot i pogodio zasigurno najgoru kombinaciju. 4+2 pogodak, koji je samo jedan broj od dobitka, donio mu je tek 5885 eura.",
       "link": "https://www.24sata.hr/news/igraca-iz-kostrene-jedan-broj-dijelio-je-od-68-milijuna-eura-1178710",
@@ -4911,7 +5535,7 @@
       "image": null
     },
     {
-      "id": "index-12",
+      "id": "index-14",
       "title": "U Dalmaciji u 3 dana petero djece ozlijeđeno pirotehnikom. Dvoje ima teže ozljede",
       "summary": "U SPLITSKO-DALMATINSKOJ županiji petero je djece ozlijeđeno petardama, a policija je uz stotine zapljena kaznila i neodgovorne roditelje.",
       "link": "https://www.index.hr/vijesti/clanak/u-dalmaciji-u-3-dana-petero-djece-ozlijedjeno-pirotehnikom-dvoje-ima-teze-ozljede/2873432.aspx",
@@ -4983,7 +5607,7 @@
       "image": "https://www.tportal.hr/media/thumbnail/500x300/2849311.jpeg?cropId=0"
     },
     {
-      "id": "index-13",
+      "id": "index-15",
       "title": "Vozio bez vozačke, u autu imao gotovo pola kilograma marihuane. Uzeli mu auto",
       "summary": "U SPLITU i Vrgorcu uhićena trojica muškaraca zbog preprodaje droge; vozaču bez dozvole s pola kilograma marihuane privremeno je oduzet i automobil.",
       "link": "https://www.index.hr/vijesti/clanak/vozio-bez-vozacke-u-autu-imao-gotovo-pola-kilograma-marihuane-uzeli-mu-auto/2873441.aspx",
@@ -5052,7 +5676,7 @@
       "category": "general",
       "xml_category": "zagreb",
       "tags": [],
-      "image": "https://media.jutarnji.hr/images/slike/2026/12/23/f_40181301_1280.jpg?1798490636"
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/23/f_40181301_1280.jpg?1798497281"
     },
     {
       "id": "tportal-11",
@@ -5187,7 +5811,7 @@
       "image": "https://www.tportal.hr/media/thumbnail/500x300/2841396.jpeg?cropId=0"
     },
     {
-      "id": "24sata-14",
+      "id": "24sata-16",
       "title": "FASCINANTNE FOTKE Otvoren Titov brod 'Galeb'! Zavirite u odaje, tu je i Jovankina haljina",
       "summary": "Nekadašnja ploveća rezidencija Josipa Broza Tita, brod Galeb, napokon je otvorila vrata posjetiteljima. Trajno privezan uz riječki lukobran, obnovljeni brod pretvoren je u muzej koji posjetiteljima donosi priču o njegovoj burnoj povijesti, ali i životu nekadašnje jugoslavenske političke elite...",
       "link": "https://www.24sata.hr/news/fascinantne-fotke-otvoren-titov-brod-galeb-zavirite-u-odaje-tu-je-i-jovankina-haljina-1178696",
@@ -5283,7 +5907,7 @@
       "image": "https://www.vecernji.hr/media/img/f8/b5/d0b3d74cbc160b02f689.jpeg"
     },
     {
-      "id": "index-14",
+      "id": "index-16",
       "title": "U Istri 18-godišnjak vozio s 1.25 promila i završio u zidu trgovačkog centra",
       "summary": "PIJANI 18-godišnjak zabio se u zid trgovačkog centra u Istri, za što je kažnjen s 1050 eura i dvomjesečnom zabranom upravljanja vozilom.",
       "link": "https://www.index.hr/vijesti/clanak/u-istri-18godisnjak-vozio-s-125-promila-i-zavrsio-u-zidu-trgovackog-centra/2873419.aspx",
@@ -5307,7 +5931,7 @@
       "image": "https://media.jutarnji.hr/images/slike/2026/12/28/f_39983174_1280.jpg?1798483920"
     },
     {
-      "id": "24sata-15",
+      "id": "24sata-17",
       "title": "Od 1. siječnja nova pravila za poduzetnike i obrtnike: Kazne se penju i iznad 66.000 eura",
       "summary": "Nova obveza odnosi se na poslovanje s drugim poduzetnicima i javnim sektorom u Hrvatskoj. Za poslovanje s inozemnim klijentima nema promjena, dok se računi prema građanima nastavljaju fiskalizirati neovisno o načinu plaćanja",
       "link": "https://www.24sata.hr/news/od-1-sijecnja-nova-pravila-za-poduzetnike-i-obrtnike-kazne-se-penju-i-iznad-66-000-eura-1178683",
@@ -5391,7 +6015,7 @@
       "image": "https://www.tportal.hr/media/thumbnail/500x300/2849252.jpeg?cropId=0"
     },
     {
-      "id": "index-15",
+      "id": "index-17",
       "title": "FOTO Policija u Poreču kaznila Ukrajinca zbog zabranjene pirotehnike",
       "summary": "POREČKA policija kaznila je muškarca sa 660 eura zbog 74 komada zabranjenih petardi te upozorila na opasnosti pirotehnike za ljude i životinje.",
       "link": "https://www.index.hr/vijesti/clanak/foto-policija-u-porecu-kaznila-ukrajinca-zbog-zabranjene-pirotehnike/2873410.aspx",
@@ -5523,7 +6147,7 @@
       "image": "https://www.tportal.hr/media/thumbnail/500x300/2849233.jpeg?cropId=0"
     },
     {
-      "id": "index-16",
+      "id": "index-18",
       "title": "Našao petardu kraj kuće pa je zapalio. Dječak u Istri završio u bolnici",
       "summary": "DJEČAK u Banjolama lakše je ozlijeđen nakon aktivacije pronađene petarde, zbog čega policija upozorava na strogu zabranu pirotehnike za djecu.",
       "link": "https://www.index.hr/vijesti/clanak/nasao-petardu-kraj-kuce-pa-je-zapalio-djecak-u-istri-zavrsio-u-bolnici/2873406.aspx",
@@ -5571,7 +6195,7 @@
       "image": "https://www.vecernji.hr/media/img/4e/d8/96a5a301d993da22ad6f.jpeg"
     },
     {
-      "id": "index-17",
+      "id": "index-19",
       "title": "Vozač na Badnjak skrivao 11.800 eura pa dobio kaznu od 3.500 eura",
       "summary": "HRVATSKI državljanin kažnjen je s 3.500 eura jer na graničnom prijelazu Batina nije prijavio 11.800 eura gotovine koje je na Badnjak pokušao unijeti u EU.",
       "link": "https://www.index.hr/vijesti/clanak/vozac-na-badnjak-skrivao-11800-eura-pa-dobio-kaznu-od-3500-eura/2873407.aspx",
@@ -5595,7 +6219,7 @@
       "image": "https://www.vecernji.hr/media/img/03/af/73b37534a64c6f7c4143.jpeg"
     },
     {
-      "id": "jutarnji-6",
+      "id": "jutarnji-9",
       "title": "Ovo su nove cijene goriva",
       "summary": "U odnosu na prethodno sedmodnevno razdoblje, visina premija i trošarina zadržana je na istoj razini. Prema Uredbi o utvrđivanju najviših maloprodajnih cijena naftnih derivata najviše maloprodajne cijene se računaju po formuli prema osnovnoj cijeni fosilnog goriva u prethodnom sedmodnevnom razdoblju,",
       "link": "https://www.jutarnji.hr/vijesti/hrvatska/ovo-su-nove-cijene-goriva-15778522",
@@ -5604,7 +6228,7 @@
       "category": "general",
       "xml_category": "hrvatska",
       "tags": [],
-      "image": "https://media.jutarnji.hr/images/slike/2026/12/28/f_39934794_1280.jpg?1798487707"
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/28/f_39934794_1280.jpg?1798496152"
     },
     {
       "id": "dnevnik.hr-5",
@@ -5727,7 +6351,7 @@
       "image": "https://www.tportal.hr/media/thumbnail/500x300/2735785.jpeg?cropId=0"
     },
     {
-      "id": "jutarnji-7",
+      "id": "jutarnji-10",
       "title": "FOTO Nakon godina problema i velikih ulaganja otvoren Titov Galeb, pogledajte kako izgleda",
       "summary": "Nakon višegodišnje obnove, brojnih problema i probijanja rokova, poskupljenja, pa i ovogodišnje havarije na samom vezu koja je dodatno prolongirala njegovo otvorenje, brod-muzej Galeb konačno je otvorio vrata. Obilazak stalnog muzejskog postava za novinare je organiziran danas, dok će od utorka neka",
       "link": "https://www.jutarnji.hr/vijesti/hrvatska/nakon-godina-problema-i-velikih-ulaganja-otvoren-titov-galeb-pogledajte-kako-izgleda-15778513",
@@ -5736,7 +6360,7 @@
       "category": "general",
       "xml_category": "hrvatska",
       "tags": [],
-      "image": "https://media.jutarnji.hr/images/slike/2026/12/28/f_40181148_1280.jpg?1798487707"
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/28/f_40181148_1280.jpg?1798496152"
     },
     {
       "id": "n1-info-15",
@@ -5772,7 +6396,7 @@
       "category": "general",
       "xml_category": "zagreb",
       "tags": [],
-      "image": "https://media.jutarnji.hr/images/slike/2026/12/28/f_40181075_1280.png?1798490636"
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/28/f_40181075_1280.png?1798497281"
     },
     {
       "id": "dnevnik.hr-7",
@@ -6087,7 +6711,7 @@
       "image": "https://www.vecernji.hr/media/img/99/99/55904414a95cd7e5231f.jpeg"
     },
     {
-      "id": "24sata-17",
+      "id": "24sata-19",
       "title": "JOŠ TRI DANA Branitelji mogu podići novac koji im pripada, evo koliko mogu dobiti i gdje",
       "summary": "Za isplatu dividende osigurano je gotovo 1,96 milijuna eura. Ovisno o broju udjela, članovi Fonda mogu dobiti i nekoliko stotina eura, a nepodignuti novac nakon isteka roka pretvorit će se u dodatne udjele...",
       "link": "https://www.24sata.hr/news/jos-tri-dana-branitelji-mogu-podici-novac-koji-im-pripada-evo-koliko-mogu-dobiti-i-gdje-1178675",
@@ -6396,7 +7020,7 @@
       "category": "general",
       "xml_category": "zagreb",
       "tags": [],
-      "image": "https://media.jutarnji.hr/images/slike/2026/12/23/f_39908353_1280.jpg?1798490636"
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/23/f_39908353_1280.jpg?1798497281"
     },
     {
       "id": "tportal-12",
@@ -7863,7 +8487,7 @@
       "image": "https://www.vecernji.hr/media/img/d4/e0/3c05edc041fb0c605a2f.jpeg"
     },
     {
-      "id": "jutarnji-8",
+      "id": "jutarnji-11",
       "title": "Prihodi korisnika slobodnih zona u Hrvatskoj lani iznosili 193,6 milijuna eura",
       "summary": "Tijekom prošle godine u Hrvatskoj je bilo aktivno svih šest slobodnih zona u kojima su poslovala 53 korisnika koji su zapošljavali 1.431 radnika, ukupni prihodi svih korisnika slobodnih zona iznosili su 193,6 milijuna eura, dok je dobit iznosila 48,8 milijuna eura. Prema Izvješću o poslovanju slobod",
       "link": "https://www.jutarnji.hr/vijesti/hrvatska/prihodi-korisnika-slobodnih-zona-u-hrvatskoj-lani-iznosili-193-6-milijuna-eura-15778462",
@@ -7872,7 +8496,7 @@
       "category": "general",
       "xml_category": "hrvatska",
       "tags": [],
-      "image": "https://media.jutarnji.hr/images/slike/2026/12/28/f_39825482_1280.jpg?1798487707"
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/28/f_39825482_1280.jpg?1798496152"
     },
     {
       "id": "n1-info-15",
@@ -8055,7 +8679,7 @@
       "image": "https://media.jutarnji.hr/images/slike/2026/12/28/f_40180797_1280.jpg?1798483920"
     },
     {
-      "id": "jutarnji-9",
+      "id": "jutarnji-12",
       "title": "HAK: Kolnici vlažni i skliski, ponegdje pod maglom",
       "summary": "Kolnici su mjestimice vlažni i skliski, a ponegdje ima i magle. Mogući su i odroni, osobito na cestama u gorju i duž Jadranske magistrale (DC8), izvijestio je u ponedjeljak ujutro Hrvatski autoklub (HAK). Vozačima se savjetuje da prilagode brzinu i način vožnje uvjetima na cestama, održavaju sigurno",
       "link": "https://www.jutarnji.hr/vijesti/hrvatska/hak-kolnici-vlazni-i-skliski-ponegdje-pod-maglom-15778456",
@@ -8064,7 +8688,7 @@
       "category": "general",
       "xml_category": "hrvatska",
       "tags": [],
-      "image": "https://media.jutarnji.hr/images/slike/2026/12/28/f_38644968_1280.jpg?1798487707"
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/28/f_38644968_1280.jpg?1798496152"
     },
     {
       "id": "tportal-1",
@@ -8223,7 +8847,7 @@
       "image": "https://www.tportal.hr/media/thumbnail/500x300/2849108.jpeg?cropId=0"
     },
     {
-      "id": "jutarnji-10",
+      "id": "jutarnji-13",
       "title": "DHMZ: Na Jadranu djelomice sunčano, u nizinskim predjelima promjenljivo",
       "summary": "Na Jadranu i u predjelima uz njega djelomice sunčano s promjenljivom naoblakom. U nizinskim predjelima promjenljivo, ponegdje i pretežno oblačno, lokalno uz malo kiše, prognozira za ponedjeljak Državni hidrometeorološki zavod (DHMZ). Ujutro u unutrašnjosti ponegdje magla. Vjetar slab do umjeren jugo",
       "link": "https://www.jutarnji.hr/vijesti/hrvatska/dhmz-na-jadranu-djelomice-suncano-u-nizinskim-predjelima-promjenljivo-15778452",
@@ -8232,7 +8856,7 @@
       "category": "general",
       "xml_category": "hrvatska",
       "tags": [],
-      "image": "https://media.jutarnji.hr/images/slike/2026/12/28/f_40147836_1280.jpg?1798487707"
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/28/f_40147836_1280.jpg?1798496152"
     },
     {
       "id": "tportal-11",
@@ -8271,7 +8895,7 @@
       "image": null
     },
     {
-      "id": "jutarnji-11",
+      "id": "jutarnji-14",
       "title": "Hrvatska ima 1.828 postelja manje nego 2019., a u jednoj županiji akutni su kapaciteti gotovo puni",
       "summary": "Hrvatske bolnice prošle su godine imale oko 1.800 postelja manje nego 2019., pacijenti u njima u prosjeku provedu manje od osam dana, a iskorištenost postelja među županijama razlikuje se i dvostruko, pokazuju podaci Hrvatskog zavoda za javno zdravstvo (HZJZ) o radu bolnica u 2025. U stacionarnim zd",
       "link": "https://www.jutarnji.hr/vijesti/hrvatska/hrvatska-ima-1-828-postelja-manje-nego-2019-a-u-jednoj-zupaniji-akutni-su-kapaciteti-gotovo-puni-15778450",
@@ -8280,7 +8904,7 @@
       "category": "general",
       "xml_category": "hrvatska",
       "tags": [],
-      "image": "https://media.jutarnji.hr/images/slike/2026/12/28/f_39618385_1280.jpg?1798487707"
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/28/f_39618385_1280.jpg?1798496152"
     },
     {
       "id": "tportal-12",
@@ -8751,7 +9375,7 @@
       "image": "https://www.vecernji.hr/media/img/0d/32/e978035a826c53ff9ffc.jpeg"
     },
     {
-      "id": "jutarnji-12",
+      "id": "jutarnji-15",
       "title": "Neke usluge plaćat ćete i 200% više! Država im dala 35 milijuna €, oni preko noći podigli brojne naknade",
       "summary": "Badava sve sidrene cijene ovog svijeta ispisane ispod štruca kruha i punomasnog mlijeka kad neki i dalje sve svoje naknade mijenjaju potiho, a zauzvrat onda još dobivaju izdašnu potporu države. To je poprilično razljutilo jednog našeg čitatelja koji je poželio napraviti neke izmjene na avionskoj kar",
       "link": "https://www.jutarnji.hr/vijesti/hrvatska/neke-usluge-placat-cete-i-200-vise-drzava-im-nedavno-dala-35-milijuna-oni-preko-noci-poskupili-brojne-naknade-15778441",
@@ -8760,7 +9384,7 @@
       "category": "general",
       "xml_category": "hrvatska",
       "tags": [],
-      "image": "https://media.jutarnji.hr/images/slike/2026/12/23/f_40005513_1280.jpg?1798487707"
+      "image": "https://media.jutarnji.hr/images/slike/2026/12/23/f_40005513_1280.jpg?1798496152"
     },
     {
       "id": "večernji-list-16",
@@ -8881,450 +9505,6 @@
       "xml_category": "vijesti",
       "tags": [],
       "image": "https://www.tportal.hr/media/thumbnail/500x300/2849090.jpeg?cropId=0"
-    },
-    {
-      "id": "tportal-14",
-      "title": "Moldavci prosvjeduju zbog ruskih dronova: &#039;Prekinite s tim&#039;",
-      "summary": "Moldavsko ministarstvo vanjskih poslova uputilo je prosvjed zbog ponovljenih upada ruskih borbenih dronova u moldavski zračni prostor, a najnoviji takav incident dogodio se u nedjelju ujutro",
-      "link": "https://www.tportal.hr/vijesti/clanak/moldavci-prosvjeduju-zbog-ruskih-dronova-prekinite-s-tim-20261227",
-      "published": "2026-12-28T00:00:00.000Z",
-      "source": "Tportal",
-      "category": "general",
-      "xml_category": "vijesti",
-      "tags": [],
-      "image": "https://www.tportal.hr/media/thumbnail/500x300/2804873.png?cropId=4288214"
-    },
-    {
-      "id": "index-19",
-      "title": "Auto se zabio u autobusnu stanicu u Splitu, ozlijeđena maloljetnica",
-      "summary": "U NEDJELJU navečer u Splitu je vozač osobnog automobila izgubio nadzor nad vozilom i udario u autobusnu stanicu na raskrižju Velebitske i Zagorskog puta. Jedna je osoba ozlijeđena.",
-      "link": "https://www.index.hr/vijesti/clanak/auto-se-zabio-u-autobusnu-stanicu-u-splitu-ozlijedjena-maloljetnica/2873248.aspx",
-      "published": "2026-12-27T22:47:00.000Z",
-      "source": "Index",
-      "category": "general",
-      "xml_category": "vijesti",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "index-2",
-      "title": "Požar u zagrebačkim Mlinovima: Izgorjeli auti i motor, nema ozlijeđenih",
-      "summary": "U ZAGREBAČKOM naselju Mlinovi večeras oko 20 sati izbio je požar na obiteljskoj kući.",
-      "link": "https://www.index.hr/vijesti/clanak/pozar-u-zagrebackim-mlinovima-izgorjeli-auti-i-motor-nema-ozlijedjenih/2873247.aspx",
-      "published": "2026-12-27T22:42:00.000Z",
-      "source": "Index",
-      "category": "general",
-      "xml_category": "vijesti",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "večernji-list-17",
-      "title": "Migrante navukli obećanjima o lakoj zaradi: Mislili su da idu po posao i državljanstvo, a onda je počelo mučenje",
-      "summary": "Mladići iz afričkih zemalja otišli su u Rusiju vjerujući da ih čeka posao, a mnogi su, prema iskazima preživjelih, završili na prvoj crti bojišnice u Ukrajini.",
-      "link": "https://www.vecernji.hr/vijesti/migrante-navukli-obecanjima-o-lakoj-zaradi-mislili-su-da-idu-po-posao-i-drzavljanstvo-a-onda-je-pocelo-mucenje-2026172",
-      "published": "2026-12-27T22:42:00.000Z",
-      "source": "Večernji list",
-      "category": "general",
-      "xml_category": "",
-      "tags": [],
-      "image": "https://www.vecernji.hr/media/img/2f/18/d5683a47d5f784fe5358.jpeg"
-    },
-    {
-      "id": "večernji-list-18",
-      "title": "Preminula ruska trenerica umjetničkog klizanja Tarasova",
-      "summary": "Tatjana Tarasova preminula je u nedjelju u Moskvi u dobi od 79 godina, izvijestili su ruski mediji. Njezini su klizači osvojili osam olimpijskih zlata.",
-      "link": "https://www.vecernji.hr/sport/preminula-ruska-trenerica-umjetnickog-klizanja-tarasova-2026170",
-      "published": "2026-12-27T22:25:00.000Z",
-      "source": "Večernji list",
-      "category": "general",
-      "xml_category": "",
-      "tags": [],
-      "image": "https://www.vecernji.hr/media/img/f4/74/4ef1119636cd748ac9f3.jpeg"
-    },
-    {
-      "id": "večernji-list-19",
-      "title": "FOTO Pogledajte Vučića nakon sloma u Srbiji i noćni delirij ljudi koji su mu uzeli državu. Ovi su kadrovi obilježili izbore",
-      "summary": "Aleksandar Vučić čestitao je Radomiru Saičiću na pobjedi na predsjedničkim izborima u Srbiji, ali je izlaznost procijenio na oko 34 posto i doveo u pitanje legitimitet izbora.",
-      "link": "https://www.vecernji.hr/vijesti/foto-pogledajte-vucica-nakon-sloma-u-srbiji-i-nocni-delirij-ljudi-koji-su-mu-uzeli-drzavu-ovi-su-kadrovi-obiljezili-izbore-2026171",
-      "published": "2026-12-27T22:21:00.000Z",
-      "source": "Večernji list",
-      "category": "general",
-      "xml_category": "",
-      "tags": [],
-      "image": "https://www.vecernji.hr/media/img/e0/bf/54fe304bb3ab760c71cb.jpeg"
-    },
-    {
-      "id": "dnevnik.hr-4",
-      "title": "Trumpov potpredsjednik poslao poruku Iranu, ostavio im i broj WhatsAppa",
-      "summary": "Washington pokušava izbjeći obnovu sukoba na Bliskom istoku i izravno predstaviti novi plan, no Teheran još šuti.]]>",
-      "link": "https://dnevnik.hr/vijesti/svijet/trumpov-potpredsjednik-poslao-poruku-iranu-ostavio-im-i-broj-whatsappa---1023382.html",
-      "published": "2026-12-27T22:16:00.000Z",
-      "source": "Dnevnik.hr",
-      "category": "tech",
-      "xml_category": "<![cdata[svijet]]>>",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "tportal-15",
-      "title": "Ugledni profesor nakon raspleta izbora u Srbiji: &#039;Očekujem da će uhititi Aleksandra Vučića&#039;",
-      "summary": "Jovo Bakić s beogradskog Filozofskog fakulteta istaknuo je da SNS mora postati svjestan političkih okolnosti koji trenutno vladaju u Srbiji",
-      "link": "https://www.tportal.hr/vijesti/clanak/ugledni-profesor-nakon-raspleta-izbora-u-srbiji-ocekujem-da-ce-uhititi-aleksandra-vucica-20261227",
-      "published": "2026-12-27T22:04:00.000Z",
-      "source": "Tportal",
-      "category": "general",
-      "xml_category": "vijesti",
-      "tags": [],
-      "image": "https://www.tportal.hr/media/thumbnail/500x300/2837565.jpeg?cropId=0"
-    },
-    {
-      "id": "tportal-16",
-      "title": "New York Times o Srbiji nakon Vučića: Jedan događaj mogao bi iz temelja promijeniti odnose s Rusijom",
-      "summary": "Politička era Aleksandra Vučića bliži se kraju, no nova vlast u Srbiji već se suočava s jednim od najosjetljivijih vanjskopolitičkih pitanja u posljednjih nekoliko desetljeća.",
-      "link": "https://www.tportal.hr/vijesti/clanak/new-york-times-o-srbiji-nakon-vucica-jedan-dogadaj-mogao-bi-iz-temelja-promijeniti-odnose-s-rusijom-20261227",
-      "published": "2026-12-27T22:01:00.000Z",
-      "source": "Tportal",
-      "category": "general",
-      "xml_category": "vijesti",
-      "tags": [],
-      "image": "https://www.tportal.hr/media/thumbnail/500x300/2842041.jpeg?cropId=0"
-    },
-    {
-      "id": "tportal-2",
-      "title": "Kad vas suhi kašalj probudi usred noći, sjetite se začina koji već imate u kuhinji",
-      "summary": "Najčešće ga ubacujemo u variva, nezaobilazan je u brojnim tradicionalnim jelima, a prije posluživanja uglavnom ga vadimo iz lonca. No ovaj mediteranski začin ima još jednu manje poznatu primjenu koja bi vam mogla biti zanimljiva tijekom zime.",
-      "link": "https://www.tportal.hr/lifestyle/clanak/kad-vas-suhi-kasalj-probudi-usred-noci-sjetite-se-zacina-koji-vec-imate-u-kuhinji-20261227",
-      "published": "2026-12-27T21:58:00.000Z",
-      "source": "Tportal",
-      "category": "general",
-      "xml_category": "lifestyle",
-      "tags": [],
-      "image": "https://www.tportal.hr/media/thumbnail/500x300/2663490.jpeg?cropId=3919449"
-    },
-    {
-      "id": "tportal-3",
-      "title": "Futsal Dinamo ispao na otvaranju novog natjecanja: Rijeka je bila bolja",
-      "summary": "Malonogometaši Rijeke izborili su plasman u polufinale premijernog izdanja Liga kupa nakon što su pred 1300 gledatelja u zagrebačkom Draženovom domu svladali Futsal Dinamo 4:1. Bio je to ujedno i prvi susret u povijesti novog natjecanja koje je Hrvatski nogometni savez pokrenuo ove sezone.",
-      "link": "https://www.tportal.hr/sport/clanak/futsal-dinamo-ispao-na-otvaranju-novog-natjecanja-rijeka-je-bila-bolja-20261227",
-      "published": "2026-12-27T21:55:00.000Z",
-      "source": "Tportal",
-      "category": "sport",
-      "xml_category": "sport",
-      "tags": [],
-      "image": "https://www.tportal.hr/media/thumbnail/500x300/2849086.jpeg?cropId=4396474"
-    },
-    {
-      "id": "tportal-4",
-      "title": "Šveđani pronašli neobičan način grijanja stanova za 0 eura. Pogledajte kako!",
-      "summary": "Dok se mnogi pitaju kako smanjiti račune za grijanje, u švedskoj prijestolnici već godinama iskorištavaju izvor energije koji bi malo tko povezao s toplim radijatorima. U cijeloj priči važnu ulogu imaju čak i zamrzivači u supermarketima.",
-      "link": "https://www.tportal.hr/lifestyle/clanak/svedani-pronasli-neobican-nacin-grijanja-stanova-za-0-eura-pogledajte-kako-20261227",
-      "published": "2026-12-27T21:51:00.000Z",
-      "source": "Tportal",
-      "category": "general",
-      "xml_category": "lifestyle",
-      "tags": [],
-      "image": "https://www.tportal.hr/media/thumbnail/500x300/2831459.jpeg?cropId=0"
-    },
-    {
-      "id": "večernji-list-15",
-      "title": "Kremlj pod svaku cijenu skriva ovo, FSB čak dežura na grobljima: 'Da Rusi vide podatke, nitko više ne bi potpisao ugovor'",
-      "summary": "U posljednjih nekoliko mjeseci ruske vlasti pojačale su pritisak na ljude koji fotografiraju vojna groblja. Objavljivana su upozorenja da bi takvo postupanje moglo rezultirati čak i doživotnim zatvorom, a pripadnici ruske Federalne sigurnosne službe (FSB) počeli su nadzirati groblja i tražiti osobe ",
-      "link": "https://www.vecernji.hr/vijesti/kremlj-pod-svaku-cijenu-skriva-ovo-fsb-cak-dezura-na-grobljima-da-rusi-vide-podatke-nitko-vise-ne-bi-potpisao-ugovor-2026149",
-      "published": "2026-12-27T21:47:00.000Z",
-      "source": "Večernji list",
-      "category": "general",
-      "xml_category": "",
-      "tags": [],
-      "image": "https://www.vecernji.hr/media/img/3c/78/dd8295b3f18d2f102f2e.jpeg"
-    },
-    {
-      "id": "tportal-17",
-      "title": "Stigle prve reakcije najjačih svjetskih medija na Saičićevu pobjedu: Izdvajaju neobičnu situaciju",
-      "summary": "Uvjerljiva pobjeda Radomira Saičića na predsjedničkim izborima u Srbiji odjeknula je u velikim svjetskim medijima. Britanski Reuters, američki Associated Press, njemački Die Welt i španjolski El País objavili su prve izvještaje nakon zatvaranja birališta, a osim velikog izbornog uspjeha kandidata st",
-      "link": "https://www.tportal.hr/vijesti/clanak/stigle-prve-reakcije-najjacih-svjetskih-medija-na-saicicevu-pobjedu-izdvajaju-neobicnu-situaciju-20261227",
-      "published": "2026-12-27T21:46:00.000Z",
-      "source": "Tportal",
-      "category": "ai",
-      "xml_category": "vijesti",
-      "tags": [],
-      "image": "https://www.tportal.hr/media/thumbnail/500x300/2849088.jpeg?cropId=0"
-    },
-    {
-      "id": "večernji-list-16",
-      "title": "Stigli rezultati izbora u Srbiji, Saičić premoćno pobijedio: 'Susjednim državama poručujem...'",
-      "summary": "Večernjakov reporter Hrvoje Zovko u Beogradu prati izbornu noć, gdje je u stožeru Radomira Saičića proglašena pobjeda s osvojenih 86,6 posto glasova, prema podacima njegova stožera. Aleksandar Vučić upozorio je na nisku izlaznost, dok je Ivica Dačić čestitao pobjedniku i najavio promjene u svojoj st",
-      "link": "https://www.vecernji.hr/vijesti/je-li-vucicev-poziv-na-bojkot-uspio-povijesno-niska-izlaznost-na-izborima-u-srbiji-2026109",
-      "published": "2026-12-27T21:46:00.000Z",
-      "source": "Večernji list",
-      "category": "ai",
-      "xml_category": "",
-      "tags": [],
-      "image": "https://www.vecernji.hr/media/img/b5/1b/652a374ffa13713ac641.jpeg"
-    },
-    {
-      "id": "večernji-list-17",
-      "title": "Arsenal poveo kontroverznim golom pa ga šokirala posljednja momčad Premiershipa",
-      "summary": "Axel Disasi u 80. minuti domaćem je Crystal Palaceu donio bod protiv Arsenala, koji je nakon remija 1:1 ostao na vrhu s četiri boda prednosti pred Manchester Cityjem.",
-      "link": "https://www.vecernji.hr/sport/arsenal-poveo-kontroverznim-golom-pa-ga-sokirala-posljednja-momcad-premiershipa-2026169",
-      "published": "2026-12-27T21:43:00.000Z",
-      "source": "Večernji list",
-      "category": "general",
-      "xml_category": "",
-      "tags": [],
-      "image": "https://www.vecernji.hr/media/img/8b/0a/f59e857f0e763bd1ff00.jpeg"
-    },
-    {
-      "id": "tportal-6",
-      "title": "Stižu novosti u iznajmljivanju apartmana: Bez jedne stvari to više neće biti moguće",
-      "summary": "Ako će nastaviti turistima nuditi apartmane i vikendice bez regstarskog broja, iznajmljivačima bi na vrata mogli pokucati inspektori, komunalni redari pa čak i carinici",
-      "link": "https://www.tportal.hr/biznis/clanak/stizu-novosti-u-iznajmljivanju-apartmana-bez-jedne-stvari-to-vise-nece-biti-moguce-20261227",
-      "published": "2026-12-27T21:42:00.000Z",
-      "source": "Tportal",
-      "category": "general",
-      "xml_category": "biznis",
-      "tags": [],
-      "image": "https://www.tportal.hr/media/thumbnail/500x300/2835805.jpeg?cropId=0"
-    },
-    {
-      "id": "večernji-list-18",
-      "title": "VIDEO Večernjakov reporter na ulicama Beograda: Potpuna euforija nakon pobjede profesora, odjekuju trube i pjesma",
-      "summary": "Kako javlja Večernjakov reporter iz Beograda, pjesma, skandiranje i zvukovi automobilskih truba obilježili su izbornu večer u srbijanskoj prijestolnici nakon što je proglašena uvjerljiva pobjeda profesora Radomira Saičića, koji je, prema podacima svojeg stožera, osvojio 86,6 posto glasova",
-      "link": "https://www.vecernji.hr/vijesti/video-potpuna-euforija-na-ulicama-beograda-nakon-uvjerljive-pobjede-profesora-odjekuju-trube-i-pjesma-2026168",
-      "published": "2026-12-27T21:41:00.000Z",
-      "source": "Večernji list",
-      "category": "general",
-      "xml_category": "",
-      "tags": [],
-      "image": "https://www.vecernji.hr/media/img/b3/eb/8078e6e3d12d7f6cbb34.jpg"
-    },
-    {
-      "id": "večernji-list-19",
-      "title": "Jovo Bakić za Večernji o odnosima s Hrvatskom: 'Za stolni tenis morate imati i nekoga s druge strane stola'",
-      "summary": "Sociolog Jovo Bakić rekao je za Večernji list da očekuje uhićenje bivšeg srpskog predsjednika Aleksandra Vučića, a pohvalio je poruke koje je Radomir Saičić uputio susjednim državama.",
-      "link": "https://www.vecernji.hr/vijesti/jovo-bakic-za-vecernji-o-odnosima-s-hrvatskom-za-stolni-tenis-morate-imati-i-nekoga-s-druge-strane-stola-2026167",
-      "published": "2026-12-27T21:40:00.000Z",
-      "source": "Večernji list",
-      "category": "general",
-      "xml_category": "",
-      "tags": [],
-      "image": "https://www.vecernji.hr/media/img/48/90/cb1eb0a1e6b0f98191aa.jpeg"
-    },
-    {
-      "id": "dnevnik.hr-5",
-      "title": "Američki ratni brod snimljen na udaljenosti od 12 kilometara: \"Možemo li, molim vas, ne započinjati novi rat?\"",
-      "summary": "Usred američkih vojnih vježbi na Karibima i pojave ratnog broda u blizini otoka, u Washingtonu upozoravaju da bi intervencija bez odobrenja Kongresa bila nezakonita.]]>",
-      "link": "https://dnevnik.hr/vijesti/svijet/americki-ratni-brod-snimljen-na-udaljenosti-od-12-kilometara-mozemo-li-molim-vas-ne-zapocinjati-novi-rat---1023381.html",
-      "published": "2026-12-27T21:39:00.000Z",
-      "source": "Dnevnik.hr",
-      "category": "general",
-      "xml_category": "<![cdata[svijet]]>>",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "večernji-list-7",
-      "title": "Seksualni fetiš koji može dovesti do ekstremnog debljanja, a voli ga svaka peta osoba",
-      "summary": "Rijetko tko bi pomislio da seksualni život može rezultirati nakupljanjem kilograma, no neobičan fetiš zvan feederizam sve je popularniji.",
-      "link": "https://www.vecernji.hr/lifestyle/seksualni-fetis-koji-moze-dovesti-do-ekstremnog-debljanja-a-voli-ga-svaka-peta-osoba-2025288",
-      "published": "2026-12-27T21:38:00.000Z",
-      "source": "Večernji list",
-      "category": "general",
-      "xml_category": "",
-      "tags": [],
-      "image": "https://www.vecernji.hr/media/img/6e/0b/ca0d458fe9cd9d72b0a0.jpeg"
-    },
-    {
-      "id": "večernji-list-8",
-      "title": "Orgazam nije samo izvor užitka: Iznenadit ćete se što se sve tijekom seksualnog vrhunca događa u vašem tijelu",
-      "summary": "Orgazam ne donosi samo užitak, već i niz zdravstvenih prednosti, uključujući povećanu toleranciju na bol i bolji san.",
-      "link": "https://www.vecernji.hr/lifestyle/orgazam-nije-samo-izvor-uzitka-iznenadit-cete-se-sto-se-sve-tijekom-seksualnog-vrhunca-dogada-u-vasem-tijelu-2025294",
-      "published": "2026-12-27T21:38:00.000Z",
-      "source": "Večernji list",
-      "category": "general",
-      "xml_category": "",
-      "tags": [],
-      "image": "https://www.vecernji.hr/media/img/61/23/e465c0a2506d00c60142.jpeg"
-    },
-    {
-      "id": "tportal-18",
-      "title": "Stigla je i prva poruka predsjednika Skupštine Srbije hrvatskim medijima nakon izbora: Evo što je poručio",
-      "summary": "Radomir Saičić u prvom obraćanju nakon proglašenja pobjede na predsjedničkim izborima u Srbiji posebnu je poruku uputio susjednim državama, poručivši da će u Beogradu imati sugovornika spremnog razgovarati i o najtežim otvorenim pitanjima. Neposredno nakon proglašenja pobjede za Večernji list eksklu",
-      "link": "https://www.tportal.hr/vijesti/clanak/stigla-je-i-prva-poruka-predsjednika-skupstine-srbije-hrvatskim-medijima-nakon-izbora-evo-sto-je-porucio-20261227",
-      "published": "2026-12-27T21:36:00.000Z",
-      "source": "Tportal",
-      "category": "politika",
-      "xml_category": "vijesti",
-      "tags": [],
-      "image": "https://www.tportal.hr/media/thumbnail/500x300/2849087.jpeg?cropId=0"
-    },
-    {
-      "id": "večernji-list-9",
-      "title": "Auror knjige o Banksyju: 'U umjetnosti pokušava biti ono što su u glazbi Taylor Swift ili Freddie Mercury'",
-      "summary": "Povjesničar umjetnosti Ulrich Blanché, jedan od vodećih stručnjaka za street art, na gotovo 250 stranica istražuje kako je nastao fenomen 'Banksy' i na koji su se način njegovo stvaralaštvo, anonimnost i javna slika isprepleli u jednu od najzanimljivijih priča suvremene umjetnosti",
-      "link": "https://www.vecernji.hr/showbiz/auror-knjige-o-banksyju-u-umjetnosti-pokusava-biti-ono-sto-su-u-glazbi-taylor-swift-ili-freddie-mercury-2026091",
-      "published": "2026-12-27T21:30:00.000Z",
-      "source": "Večernji list",
-      "category": "general",
-      "xml_category": "",
-      "tags": [],
-      "image": "https://www.vecernji.hr/media/img/fb/27/b176d3330698e83bc96f.jpg"
-    },
-    {
-      "id": "tportal-8",
-      "title": "Jednako uvjerljivo osvaja srca i ledi krv u žilama: U ovom je znaku rođen i markantni Britanac",
-      "summary": "Na prvi pogled djeluju ozbiljno, odmjereno i pomalo nedostupno, no iza njihove suzdržanosti često se kriju snažne emocije, velika strast i neočekivana nježnost. Pripadnici ovog horoskopskog znaka poznati su po samokontroli, odlučnosti i sposobnosti da ostave snažan dojam bez suvišnih riječi, a među ",
-      "link": "https://www.tportal.hr/lifestyle/clanak/jednako-uvjerljivo-osvaja-srca-i-ledi-krv-u-zilama-u-ovom-je-znaku-roden-i-markantni-britanac-foto-20261227",
-      "published": "2026-12-27T21:27:00.000Z",
-      "source": "Tportal",
-      "category": "general",
-      "xml_category": "lifestyle",
-      "tags": [],
-      "image": "https://www.tportal.hr/media/thumbnail/500x300/2847056.jpeg?cropId=4390981"
-    },
-    {
-      "id": "tportal-9",
-      "title": "U mirovini je željela putovati svijetom, a sada joj se život mijenja iz temelja. Tko je supruga novog predsjednika Srbije?",
-      "summary": "Kada je posljednjeg dana 2024. godine otišla u mirovinu, Biljana Saičić zamišljala je kako će slobodno vrijeme provoditi planinareći i putujući svijetom. Dvije godine poslije njezin je suprug Radomir Saičić pobijedio na predsjedničkim izborima u Srbiji, a pred njom je životna uloga o kojoj donedavno",
-      "link": "https://www.tportal.hr/showtime/clanak/u-mirovini-je-zeljela-putovati-svijetom-a-sada-joj-se-zivot-mijenja-iz-temelja-tko-je-supruga-novog-predsjednika-srbije-20261227",
-      "published": "2026-12-27T21:23:00.000Z",
-      "source": "Tportal",
-      "category": "politika",
-      "xml_category": "showtime",
-      "tags": [],
-      "image": "https://www.tportal.hr/media/thumbnail/500x300/2849084.jpeg?cropId=0"
-    },
-    {
-      "id": "tportal-10",
-      "title": "Livaković na vrhu La Lige: Pogledajte impresivnu statistiku sjajnog Hrvata",
-      "summary": "Dominik Livaković od dolaska u Barcelonu upisao je tek dva nastupa, no hrvatskom reprezentativnom golmanu i to je bilo dovoljno da se nađe u elitnom društvu. Španjolski As objavio je zanimljivu statistiku prema kojoj je Livaković drugi najuspješniji golman La Lige po postotku obrana.",
-      "link": "https://www.tportal.hr/sport/clanak/livakovic-na-vrhu-la-lige-pogledajte-impresivnu-statistiku-sjajnog-hrvata-20261227",
-      "published": "2026-12-27T21:23:00.000Z",
-      "source": "Tportal",
-      "category": "general",
-      "xml_category": "sport",
-      "tags": [],
-      "image": "https://www.tportal.hr/media/thumbnail/500x300/2849081.jpeg?cropId=4396462"
-    },
-    {
-      "id": "tportal-19",
-      "title": "Zanimljiv komentar Talijana na izbore u Srbiji: &#039;Ostaje gorak okus&#039;",
-      "summary": "Radomir Saičić prema prvim je procjenama osvojio gotovo 84 posto glasova na predsjedničkim izborima u Srbiji, no talijanska nacionalna novinska agencija ANSA u svojem večerašnjem izvještaju upozorava na drugu stranu njegove uvjerljive pobjede.",
-      "link": "https://www.tportal.hr/vijesti/clanak/zanimljiv-komentar-talijana-na-izbore-u-srbiji-ostaje-gorak-okus-20261227",
-      "published": "2026-12-27T21:21:00.000Z",
-      "source": "Tportal",
-      "category": "general",
-      "xml_category": "vijesti",
-      "tags": [],
-      "image": "https://www.tportal.hr/media/thumbnail/500x300/2849083.jpeg?cropId=0"
-    },
-    {
-      "id": "dnevnik.hr-6",
-      "title": "Čelnik RS-a čestitao Saičiću: \"Naše veze starije su od bilo kojeg mandata\"",
-      "summary": "Milorad Dodik oglasio se objavom na platformi X.]]>",
-      "link": "https://dnevnik.hr/vijesti/svijet/dodik-cestitao-saicicu-nase-veze-starije-su-od-bilo-kojeg-mandata---1023380.html",
-      "published": "2026-12-27T21:18:00.000Z",
-      "source": "Dnevnik.hr",
-      "category": "ai",
-      "xml_category": "<![cdata[svijet]]>>",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "tportal-12",
-      "title": "Pljušte čestitke novom predsjedniku Srbije: Oglasili se SAD i Von der Leyen, Hrvatska zasad šuti",
-      "summary": "Nakon uvjerljive pobjede akademika Radomira Saičića u prvom krugu predsjedničkih izbora u Srbiji stižu prve čestitke iz inozemstva, regije i domaće političke scene. Dok američko veleposlanstvo gleda u budućnost &#039;s optimizmom&#039;, crnogorski predsjednik poziva na otvaranje novog poglavlja, a i",
-      "link": "https://www.tportal.hr/vijesti/clanak/pljuste-cestitke-novom-predsjedniku-srbije-oglasili-se-sad-milatovic-tadic-i-vrh-rs-a-iz-bruxellesa-zasad-tisina-20261227",
-      "published": "2026-12-27T21:14:00.000Z",
-      "source": "Tportal",
-      "category": "politika",
-      "xml_category": "vijesti",
-      "tags": [],
-      "image": "https://www.tportal.hr/media/thumbnail/500x300/2849068.jpeg?cropId=0"
-    },
-    {
-      "id": "tportal-13",
-      "title": "Stigla prva reakcija iz Crne Gore na Saičićevu pobjedu: Evo kakvu su poruku poslali Beogradu",
-      "summary": "Nakon objave prvih procjena rezultata predsjedničkih izbora u Srbiji stigla je i čestitka iz crnogorske vlade. Potpredsjednik vlade Momo Koprivica čestitao je Radomiru Saičiću, a posebnu je pozornost posvetio budućim odnosima Beograda i Podgorice.",
-      "link": "https://www.tportal.hr/vijesti/clanak/stigla-prva-reakcija-iz-crne-gore-na-saicicevu-pobjedu-evo-kakvu-su-poruku-poslali-beogradu-20261227",
-      "published": "2026-12-27T21:14:00.000Z",
-      "source": "Tportal",
-      "category": "ai",
-      "xml_category": "vijesti",
-      "tags": [],
-      "image": "https://www.tportal.hr/media/thumbnail/500x300/2849082.jpeg?cropId=0"
-    },
-    {
-      "id": "večernji-list-10",
-      "title": "Novi srbijanski šef države još nije odgovorio gdje je bio '91.",
-      "summary": "Političar koji želi biti ozbiljan faktor i najavljuje drukčije odnose sa susjedima ne bi smio olako iznositi neprovjerene podatke bez konkretnih izvora",
-      "link": "https://www.vecernji.hr/vijesti/novi-srbijanski-sef-drzave-jos-nije-odgovorio-gdje-je-bio-91-2026127",
-      "published": "2026-12-27T21:11:00.000Z",
-      "source": "Večernji list",
-      "category": "general",
-      "xml_category": "",
-      "tags": [],
-      "image": "https://www.vecernji.hr/media/img/c6/a0/cd3adb2241ce720ef977.jpeg"
-    },
-    {
-      "id": "večernji-list-11",
-      "title": "Smiljana Leinert Novosel: 'Most ne bi puno profitirao s DP-ovcima'",
-      "summary": "Brojnost glasova pri prihvaćanju državnog proračuna bila je znak da postoji šira podrška na koju premijer može računati. Primiren je i Dabro, on će sad uistinu paziti što radi jer je svjestan kakvu ulogu ima kao jedan od članova većine",
-      "link": "https://www.vecernji.hr/vijesti/smiljana-leinert-novosel-most-ne-bi-puno-profitirao-s-dp-ovcima-2025956",
-      "published": "2026-12-27T21:10:00.000Z",
-      "source": "Večernji list",
-      "category": "general",
-      "xml_category": "",
-      "tags": [],
-      "image": "https://www.vecernji.hr/media/img/4d/63/2add53e8adeb9bec9647.jpeg"
-    },
-    {
-      "id": "večernji-list-12",
-      "title": "Zadužuju se zbog vrtića, škola, stanova, kuća i cesta",
-      "summary": "Osječko-baranjska županija podići će 74,5 milijuna eura u Europskoj investicijskoj banci",
-      "link": "https://www.vecernji.hr/vijesti/zaduzuju-se-zbog-vrtica-skola-stanova-kuca-i-cesta-2026103",
-      "published": "2026-12-27T21:09:00.000Z",
-      "source": "Večernji list",
-      "category": "general",
-      "xml_category": "",
-      "tags": [],
-      "image": "https://www.vecernji.hr/media/img/52/25/ae6a10ac2d311439819c.jpeg"
-    },
-    {
-      "id": "dnevnik.hr-9",
-      "title": "Dačić nakon izbora u Srbiji: \"Ja sam se žrtvovao, ovo je uskrsnuće SPS-a\"",
-      "summary": "Predsjednički kandidat Socijalističke partije Srbije tvrdi da je prema njihovim podacima osvojio oko 10 posto, odnosno oko 200.000 glasova.]]>",
-      "link": "https://dnevnik.hr/vijesti/svijet/dacic-nakon-izbora-u-srbiji-ja-sam-se-zrtvovao-ovo-je-uskrsnuce-sps-a---1023378.html",
-      "published": "2026-12-27T21:04:00.000Z",
-      "source": "Dnevnik.hr",
-      "category": "general",
-      "xml_category": "<![cdata[svijet]]>>",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "tportal-14",
-      "title": "Jedna sezona ove serije skupila je čak 131 tjedan među najgledanijima u Hrvatskoj. Biste li pogodili o kojoj je riječ?",
-      "summary": "Dok se na vrhu Netflixove ljestvice u Hrvatskoj izmjenjuju kriminalističke serije, skupe produkcije i ekranizacije svjetskih književnih klasika, jedan naslov uporno pronalazi put do hrvatskih gledatelja. A za njegovu popularnost vjerojatno su najzaslužniji oni najmlađi.",
-      "link": "https://www.tportal.hr/showtime/clanak/jedna-sezona-ove-serije-skupila-je-cak-131-tjedan-medu-najgledanijima-u-hrvatskoj-biste-li-pogodili-o-kojoj-je-rijec-20261227",
-      "published": "2026-12-27T21:04:00.000Z",
-      "source": "Tportal",
-      "category": "general",
-      "xml_category": "showtime",
-      "tags": [],
-      "image": "https://www.tportal.hr/media/thumbnail/500x300/2731798.jpeg?cropId=0"
-    },
-    {
-      "id": "tportal-15",
-      "title": "Prije dva mjeseca podržavao Vučića, evo što je Dodik sada poručio novom predsjedniku Srbije",
-      "summary": "Milorad Dodik, dugogodišnji politički saveznik Aleksandra Vučića, čestitao je Radomiru Saičiću na pobjedi na predsjedničkim izborima u Srbiji. Predsjednik Saveza nezavisnih socijaldemokrata (SNSD) u objavi na društvenoj mreži X izrazio je želju za nastavkom suradnje i jačanjem odnosa Srbije i Republ",
-      "link": "https://www.tportal.hr/vijesti/clanak/prije-dva-mjeseca-podrzavao-vucica-evo-sto-je-dodik-sada-porucio-novom-predsjedniku-srbije-20261227",
-      "published": "2026-12-27T21:03:00.000Z",
-      "source": "Tportal",
-      "category": "politika",
-      "xml_category": "vijesti",
-      "tags": [],
-      "image": "https://www.tportal.hr/media/thumbnail/500x300/2849080.jpeg?cropId=0"
     }
   ]
 }
