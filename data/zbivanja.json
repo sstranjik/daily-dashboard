@@ -1,9 +1,25 @@
 {
-  "generated_at": "2026-12-29T00:03:06.567Z",
+  "generated_at": "2026-12-29T06:01:33.051Z",
   "stats": {
+    "Mochvara": {
+      "ok": true,
+      "count": 0
+    },
+    "Pogon": {
+      "ok": true,
+      "count": 0
+    },
     "muzika.hr": {
       "ok": true,
       "count": 25
+    },
+    "ZeKaeM": {
+      "ok": true,
+      "count": 0
+    },
+    "Kerempuh": {
+      "ok": true,
+      "count": 0
     },
     "Lisinski": {
       "ok": true,
@@ -13,37 +29,21 @@
       "ok": true,
       "count": 1
     },
-    "Mochvara": {
-      "ok": true,
-      "count": 14
-    },
     "Gavella": {
       "ok": true,
       "count": 43
     },
-    "ZeKaeM": {
-      "ok": true,
-      "count": 1
-    },
     "Komedija": {
-      "ok": true,
-      "count": 0
-    },
-    "HNK Zagreb": {
-      "ok": true,
-      "count": 113
-    },
-    "Pogon": {
-      "ok": true,
-      "count": 0
-    },
-    "Kerempuh": {
       "ok": true,
       "count": 0
     },
     "Trešnja": {
       "ok": true,
       "count": 0
+    },
+    "HNK Zagreb": {
+      "ok": true,
+      "count": 113
     }
   },
   "concerts": [
@@ -2881,7 +2881,7 @@
       "time": "19:30",
       "link": "https://hnk.hr/hr/drama/predstave/raseljene/#15.01.19.30",
       "source": "HNK Zagreb",
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-29T00:03:06.567Z"
     },
     {
@@ -2956,7 +2956,7 @@
       "time": "18:00",
       "link": "https://hnk.hr/hr/drama/predstave/maria-stuart/#16.01.18.00",
       "source": "HNK Zagreb",
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-29T00:03:06.567Z"
     },
     {
@@ -4081,7 +4081,7 @@
       "time": "19:30",
       "link": "https://hnk.hr/hr/drama/predstave/maria-stuart/#16.06.19.30",
       "source": "HNK Zagreb",
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-29T00:03:06.567Z"
     },
     {
@@ -4111,7 +4111,7 @@
       "time": "19:30",
       "link": "https://hnk.hr/hr/drama/predstave/maria-stuart/#17.06.19.30",
       "source": "HNK Zagreb",
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-29T00:03:06.567Z"
     },
     {
@@ -4252,5 +4252,5 @@
       "first_seen": "2026-12-19T22:46:21.619Z"
     }
   ],
-  "new_count": 7
+  "new_count": 3
 }
