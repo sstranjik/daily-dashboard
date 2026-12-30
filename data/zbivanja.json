@@ -1,49 +1,49 @@
 {
-  "generated_at": "2026-12-30T17:01:24.697Z",
+  "generated_at": "2026-12-30T18:01:40.591Z",
   "stats": {
-    "Lisinski": {
+    "Mochvara": {
       "ok": true,
       "count": 0
     },
-    "Mochvara": {
+    "Lisinski": {
       "ok": true,
-      "count": 14
-    },
-    "Gavella": {
-      "ok": true,
-      "count": 42
+      "count": 0
     },
     "Tvornica": {
       "ok": true,
       "count": 1
     },
-    "muzika.hr": {
+    "Gavella": {
       "ok": true,
-      "count": 25
-    },
-    "ZeKaeM": {
-      "ok": true,
-      "count": 1
+      "count": 42
     },
     "Komedija": {
       "ok": true,
       "count": 0
     },
-    "Kerempuh": {
+    "muzika.hr": {
       "ok": true,
-      "count": 0
+      "count": 25
     },
     "HNK Zagreb": {
       "ok": true,
-      "count": 130
+      "count": 134
     },
     "Trešnja": {
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "error": "fetch failed"
+    },
+    "Kerempuh": {
+      "ok": false,
+      "error": "fetch failed"
     },
     "Pogon": {
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "error": "fetch failed"
+    },
+    "ZeKaeM": {
+      "ok": false,
+      "error": "fetch failed"
     }
   },
   "concerts": [
@@ -2264,7 +2264,7 @@
       "time": "19:30",
       "link": "https://hnk.hr/hr/balet/predstave/bajadera-makarova/#09.04.19.30",
       "source": "HNK Zagreb",
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-30T17:01:24.697Z"
     },
     {
@@ -2279,7 +2279,7 @@
       "time": "18:00",
       "link": "https://hnk.hr/hr/balet/predstave/bajadera-makarova/#10.04.18.00",
       "source": "HNK Zagreb",
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-30T17:01:24.697Z"
     },
     {
@@ -2309,7 +2309,7 @@
       "time": "19:30",
       "link": "https://hnk.hr/hr/balet/predstave/bajadera-makarova/#12.04.19.30",
       "source": "HNK Zagreb",
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-30T17:01:24.697Z"
     },
     {
@@ -2324,7 +2324,7 @@
       "time": "19:30",
       "link": "https://hnk.hr/hr/balet/predstave/bajadera-makarova/#13.04.19.30",
       "source": "HNK Zagreb",
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-30T17:01:24.697Z"
     },
     {
@@ -2339,7 +2339,7 @@
       "time": "19:30",
       "link": "https://hnk.hr/hr/balet/predstave/bajadera-makarova/#14.04.19.30",
       "source": "HNK Zagreb",
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-30T17:01:24.697Z"
     },
     {
@@ -2354,7 +2354,7 @@
       "time": "18:00",
       "link": "https://hnk.hr/hr/opera/predstave/seviljski-brija%C4%8D/#17.04.18.00",
       "source": "HNK Zagreb",
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-30T17:01:24.697Z"
     },
     {
@@ -2369,7 +2369,7 @@
       "time": "19:30",
       "link": "https://hnk.hr/hr/opera/predstave/seviljski-brija%C4%8D/#19.04.19.30",
       "source": "HNK Zagreb",
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-30T17:01:24.697Z"
     },
     {
@@ -2384,7 +2384,7 @@
       "time": "19:30",
       "link": "https://hnk.hr/hr/balet/predstave/bajadera-makarova/#20.04.19.30",
       "source": "HNK Zagreb",
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-30T17:01:24.697Z"
     },
     {
@@ -2399,7 +2399,7 @@
       "time": "19:30",
       "link": "https://hnk.hr/hr/balet/predstave/bajadera-makarova/#21.04.19.30",
       "source": "HNK Zagreb",
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-30T17:01:24.697Z"
     },
     {
@@ -2414,7 +2414,7 @@
       "time": "19:30",
       "link": "https://hnk.hr/hr/opera/predstave/seviljski-brija%C4%8D/#22.04.19.30",
       "source": "HNK Zagreb",
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-30T17:01:24.697Z"
     },
     {
@@ -2429,7 +2429,7 @@
       "time": "19:30",
       "link": "https://hnk.hr/hr/balet/predstave/bajadera-makarova/#23.04.19.30",
       "source": "HNK Zagreb",
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-30T17:01:24.697Z"
     },
     {
@@ -2444,7 +2444,7 @@
       "time": "18:00",
       "link": "https://hnk.hr/hr/opera/predstave/seviljski-brija%C4%8D/#24.04.18.00",
       "source": "HNK Zagreb",
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-30T17:01:24.697Z"
     },
     {
@@ -2459,7 +2459,7 @@
       "time": "11:00",
       "link": "https://hnk.hr/hr/opera/predstave/klasika-nedjeljom-6/#25.04.11.00",
       "source": "HNK Zagreb",
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-30T17:01:24.697Z"
     },
     {
@@ -2489,8 +2489,23 @@
       "time": "19:30",
       "link": "https://hnk.hr/hr/balet/predstave/carmen-arle%C5%BEanka/#29.04.19.30",
       "source": "HNK Zagreb",
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-30T17:01:24.697Z"
+    },
+    {
+      "id": "ebc513ecf6",
+      "title": "Georges Bizet — Roland Petit L’Arlésienne / Carmen",
+      "venue": "HNK Zagreb",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "concert",
+      "date_iso": "2027-04-30T19:30:00",
+      "date_display": "pet, 30. 04. 2027.",
+      "time": "19:30",
+      "link": "https://hnk.hr/hr/balet/predstave/carmen-arle%C5%BEanka/#30.04.19.30",
+      "source": "HNK Zagreb",
+      "is_new": true,
+      "first_seen": "2026-12-30T18:01:40.591Z"
     },
     {
       "id": "6546fe288f",
@@ -4216,7 +4231,7 @@
       "time": "18:00",
       "link": "https://hnk.hr/hr/drama/predstave/trilogija-o-agamemnonu-20/#03.04.18.00",
       "source": "HNK Zagreb",
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-30T17:01:24.697Z"
     },
     {
@@ -4231,7 +4246,7 @@
       "time": "19:30",
       "link": "https://hnk.hr/hr/drama/predstave/pi%C4%8Dman/#04.04.19.30",
       "source": "HNK Zagreb",
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-30T17:01:24.697Z"
     },
     {
@@ -4246,7 +4261,7 @@
       "time": "19:30",
       "link": "https://hnk.hr/hr/drama/predstave/ciganin-ali-najljep%C5%A1i/#18.04.19.30",
       "source": "HNK Zagreb",
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-30T17:01:24.697Z"
     },
     {
@@ -4261,8 +4276,53 @@
       "time": "19:30",
       "link": "https://hnk.hr/hr/drama/predstave/ciganin-ali-najljep%C5%A1i/#22.04.19.30",
       "source": "HNK Zagreb",
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-30T17:01:24.697Z"
+    },
+    {
+      "id": "6d7581f449",
+      "title": "Radovan Ivšić Kralj Gordogan",
+      "venue": "HNK Zagreb",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "theater",
+      "date_iso": "2027-04-27T19:30:00",
+      "date_display": "uto, 27. 04. 2027.",
+      "time": "19:30",
+      "link": "https://hnk.hr/hr/drama/predstave/kralj-gordogan/#27.04.19.30",
+      "source": "HNK Zagreb",
+      "is_new": true,
+      "first_seen": "2026-12-30T18:01:40.591Z"
+    },
+    {
+      "id": "b826aa346a",
+      "title": "Radovan Ivšić Kralj Gordogan",
+      "venue": "HNK Zagreb",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "theater",
+      "date_iso": "2027-04-28T19:30:00",
+      "date_display": "sri, 28. 04. 2027.",
+      "time": "19:30",
+      "link": "https://hnk.hr/hr/drama/predstave/kralj-gordogan/#28.04.19.30",
+      "source": "HNK Zagreb",
+      "is_new": true,
+      "first_seen": "2026-12-30T18:01:40.591Z"
+    },
+    {
+      "id": "eff45216ee",
+      "title": "Autorski projekt Bobe Jelčića Sorry",
+      "venue": "HNK Zagreb",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "theater",
+      "date_iso": "2027-04-30T19:30:00",
+      "date_display": "pet, 30. 04. 2027.",
+      "time": "19:30",
+      "link": "https://hnk.hr/hr/drama/predstave/sorry/#30.04.19.30",
+      "source": "HNK Zagreb",
+      "is_new": true,
+      "first_seen": "2026-12-30T18:01:40.591Z"
     },
     {
       "id": "e4260dee69",
@@ -4492,5 +4552,5 @@
       "first_seen": "2026-12-19T22:46:21.619Z"
     }
   ],
-  "new_count": 20
+  "new_count": 6
 }
