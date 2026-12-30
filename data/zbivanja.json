@@ -1,29 +1,25 @@
 {
-  "generated_at": "2026-12-30T12:29:18.870Z",
+  "generated_at": "2026-12-30T13:01:28.422Z",
   "stats": {
     "Mochvara": {
       "ok": true,
-      "count": 14
-    },
-    "Lisinski": {
-      "ok": true,
       "count": 0
-    },
-    "Gavella": {
-      "ok": true,
-      "count": 42
-    },
-    "Tvornica": {
-      "ok": true,
-      "count": 1
     },
     "muzika.hr": {
       "ok": true,
       "count": 25
     },
-    "ZeKaeM": {
+    "Lisinski": {
+      "ok": true,
+      "count": 0
+    },
+    "Tvornica": {
       "ok": true,
       "count": 1
+    },
+    "Gavella": {
+      "ok": true,
+      "count": 42
     },
     "Komedija": {
       "ok": true,
@@ -33,17 +29,21 @@
       "ok": true,
       "count": 112
     },
-    "Pogon": {
-      "ok": true,
-      "count": 0
-    },
     "Kerempuh": {
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "error": "fetch failed"
     },
     "Trešnja": {
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "error": "fetch failed"
+    },
+    "Pogon": {
+      "ok": false,
+      "error": "fetch failed"
+    },
+    "ZeKaeM": {
+      "ok": false,
+      "error": "fetch failed"
     }
   },
   "concerts": [
