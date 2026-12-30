@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "date": "2026-12-29",
-  "generated_at": "2026-12-29T13:16:24.254Z",
-  "date_hr": "Utorak, 29. prosinca 2026.",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T06:02:26.827Z",
+  "date_hr": "Srijeda, 30. prosinca 2026.",
   "weather": {
     "icon": "🌫️",
     "summary": "0–9°C, magla",
     "alerts": []
   },
   "fuel": {
-    "current_date": "29.12.2026",
+    "current_date": "30.12.2026",
     "eurodiesel": [
       {
         "company": "Coral Croatia",
@@ -63,16 +63,26 @@
     "upcoming_premium": null
   },
   "market": {
-    "updated_at": "2026-12-29T13:16:24.254Z",
-    "btc_usd": 48275,
-    "btc_eur": 45277,
-    "btc_change_24h": -0.02,
-    "usd_eur": 0.9364
+    "updated_at": "2026-12-30T06:02:26.827Z",
+    "btc_usd": 48636,
+    "btc_eur": 45765,
+    "btc_change_24h": -0.75,
+    "usd_eur": 0.9389
   },
   "ai_news": [
     {
-      "title": "EleutherAI expects to swap Claude for Gemini, The Information reports",
-      "link": "https://thenextweb.com/news/eleutherai-claude-gemini-anthropic-research-limits",
+      "title": "Musk, Altman, and Zuckerberg agree to testify on AI safety, NYT reports",
+      "link": "https://thenextweb.com/news/ai-ceos-testify-congress-february-9-musk-altman-zuckerberg",
+      "source": "The Next Web"
+    },
+    {
+      "title": "Google says an attacker stole code from two Gemini AI models",
+      "link": "https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach",
+      "source": "The Next Web"
+    },
+    {
+      "title": "Researchers say OpenAI and Anthropic lowered safety standards, filings show",
+      "link": "https://thenextweb.com/news/openai-anthropic-researchers-safety-declarations",
       "source": "The Next Web"
     },
     {
@@ -81,28 +91,18 @@
       "source": "The Verge"
     },
     {
-      "title": "OpenAI’s Codex can now preview iPhone apps in a browser, no Xcode needed",
-      "link": "https://thenextweb.com/news/openai-codex-cloud-iphone-apps-without-xcode",
-      "source": "The Next Web"
-    },
-    {
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-      "source": "TechCrunch AI"
-    },
-    {
-      "title": "AWS details its Codex-powered OpenAI agents, free during preview",
-      "link": "https://thenextweb.com/news/aws-bedrock-managed-agents-openai-codex-preview",
-      "source": "The Next Web"
+      "title": "Web-preglednici više nisu samo za surfanje: novi Bug otkriva što sve mogu AI agenti u browserima",
+      "link": "https://www.bug.hr/izdavastvo/web-preglednici-vise-nisu-samo-za-surfanje-novi-bug-otkriva-sto-sve-mogu-ai-65565",
+      "source": "Bug.hr"
     }
   ],
   "micro_tips": {
     "vscode": {
-      "tip": "Quick Fix i Code Actions na trenutnoj poziciji",
-      "keys": "Ctrl+."
+      "tip": "Toggle integrirani terminal",
+      "keys": "Ctrl+`"
     },
-    "sql": "Window funkcije (ROW_NUMBER, LAG, LEAD) umjesto self-join za redosljed i razlike",
-    "oracle": "/*+ RESULT_CACHE */ cache-ira rezultat funkcije u SGA za ponovljene pozive",
-    "regex": ".+? lazy quantifier: stane na prvom mogućem podudaranju, ne zadnjem"
+    "sql": "EXPLAIN ANALYZE prikazuje stvarne vs procijenjene redove — ključno za tuning",
+    "oracle": "CONNECT BY LEVEL <= n generira broj redova bez pomoćne tablice",
+    "regex": "[^\\n]* svaki znak osim newline — dohvati cijelu liniju bez dotall flaga"
   }
 }
