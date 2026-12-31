@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30T12:30:22.581Z",
-  "date_hr": "Srijeda, 30. prosinca 2026.",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T06:02:33.117Z",
+  "date_hr": "Četvrtak, 31. prosinca 2026.",
   "weather": {
-    "icon": "🌫️",
-    "summary": "0–10°C, magla",
+    "icon": "🌧️",
+    "summary": "9–15°C, lagana kiša · 1.6 mm",
     "alerts": []
   },
   "fuel": {
-    "current_date": "30.12.2026",
+    "current_date": "31.12.2026",
     "eurodiesel": [
       {
         "company": "Coral Croatia",
@@ -63,46 +63,46 @@
     "upcoming_premium": null
   },
   "market": {
-    "updated_at": "2026-12-30T12:30:22.581Z",
-    "btc_usd": 48674,
-    "btc_eur": 45888,
-    "btc_change_24h": 0.68,
-    "usd_eur": 0.9389
+    "updated_at": "2026-12-31T06:02:33.117Z",
+    "btc_usd": 51358,
+    "btc_eur": 48491,
+    "btc_change_24h": 5.51,
+    "usd_eur": 0.9431
   },
   "ai_news": [
+    {
+      "title": "Anthropic limits zero data retention on Opus 5.6, angering some customers",
+      "link": "https://thenextweb.com/news/anthropic-opus-5-6-data-retention-business-customers",
+      "source": "The Next Web"
+    },
+    {
+      "title": "Musk disputes report on SpaceX’s use of Claude to train Grok",
+      "link": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation",
+      "source": "The Next Web"
+    },
     {
       "title": "Broadcom to lend Oracle $15.7B for OpenAI’s chips, The Information reports",
       "link": "https://thenextweb.com/news/oracle-broadcom-loan-openai-jalapeno-chips",
       "source": "The Next Web"
     },
     {
-      "title": "Musk, Altman, and Zuckerberg agree to testify on AI safety, NYT reports",
-      "link": "https://thenextweb.com/news/ai-ceos-testify-congress-february-9-musk-altman-zuckerberg",
-      "source": "The Next Web"
+      "title": "Vedrana Pribičević: Tko kontrolira AI agente koji potajno upravljaju svjetskim kapitalom?",
+      "link": "https://mreza.bug.hr/video/vedrana-pribicevic-tko-kontrolira-ai-agente-koji-potajno-upravljaju-svjetskim-65566",
+      "source": "Bug.hr"
     },
     {
-      "title": "Google says an attacker stole code from two Gemini AI models",
-      "link": "https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach",
+      "title": "Five tech giants may outspend the rest of the S&P 500 in 2027, FT reports",
+      "link": "https://thenextweb.com/news/big-tech-capex-2027-outspend-sp-500",
       "source": "The Next Web"
-    },
-    {
-      "title": "Researchers say OpenAI and Anthropic lowered safety standards, filings show",
-      "link": "https://thenextweb.com/news/openai-anthropic-researchers-safety-declarations",
-      "source": "The Next Web"
-    },
-    {
-      "title": "Hakeri ukrali Googleu kod najnaprednijeg AI modela, u istragu se uključio FBI",
-      "link": "https://www.tportal.hr/tehno/clanak/hakeri-ukrali-googleu-kod-najnaprednijeg-ai-modela-u-istragu-se-ukljucio-fbi-20261230",
-      "source": "Tportal"
     }
   ],
   "micro_tips": {
     "vscode": {
-      "tip": "Toggle integrirani terminal",
-      "keys": "Ctrl+`"
+      "tip": "Selektiraj sva pojavljivanja trenutne riječi",
+      "keys": "Ctrl+Shift+L"
     },
-    "sql": "EXPLAIN ANALYZE prikazuje stvarne vs procijenjene redove — ključno za tuning",
-    "oracle": "CONNECT BY LEVEL <= n generira broj redova bez pomoćne tablice",
-    "regex": "[^\\n]* svaki znak osim newline — dohvati cijelu liniju bez dotall flaga"
+    "sql": "Partial index s WHERE klauzulom smanjuje veličinu i ubrzava specifična filtriranja",
+    "oracle": "LISTAGG(col, ',') WITHIN GROUP (ORDER BY col) konkatenira u jedan string",
+    "regex": "(?<ime>\\d{4}) named group — referenciraj s \\k<ime> ili $<ime> u replace"
   }
 }
