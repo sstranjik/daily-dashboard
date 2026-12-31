@@ -1,49 +1,49 @@
 {
-  "generated_at": "2026-12-31T11:01:30.729Z",
+  "generated_at": "2026-12-31T12:01:21.501Z",
   "stats": {
     "muzika.hr": {
       "ok": true,
       "count": 25
     },
-    "Tvornica": {
+    "Mochvara": {
       "ok": true,
-      "count": 1
-    },
-    "Gavella": {
-      "ok": true,
-      "count": 41
+      "count": 13
     },
     "Lisinski": {
       "ok": true,
       "count": 0
     },
-    "Mochvara": {
+    "Gavella": {
       "ok": true,
-      "count": 13
+      "count": 41
     },
-    "Komedija": {
+    "Tvornica": {
       "ok": true,
-      "count": 0
+      "count": 1
     },
     "ZeKaeM": {
       "ok": true,
       "count": 1
     },
-    "Pogon": {
+    "Komedija": {
       "ok": true,
       "count": 0
     },
-    "HNK Zagreb": {
-      "ok": true,
-      "count": 132
-    },
     "Kerempuh": {
+      "ok": true,
+      "count": 0
+    },
+    "Pogon": {
       "ok": true,
       "count": 0
     },
     "Trešnja": {
       "ok": true,
       "count": 0
+    },
+    "HNK Zagreb": {
+      "ok": true,
+      "count": 132
     }
   },
   "concerts": [
@@ -1184,7 +1184,7 @@
       "time": "22:00",
       "link": "https://mochvara.hr/event-detail/6b363209256b02254ddb7f50/",
       "source": "Mochvara",
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-31T11:01:30.729Z"
     },
     {
@@ -1216,6 +1216,21 @@
       "source": "HNK Zagreb",
       "is_new": false,
       "first_seen": "2026-11-03T12:33:37.704Z"
+    },
+    {
+      "id": "1b31f2cb6a",
+      "title": "Grudanje ledom: Mučin, Koridor",
+      "venue": "Mochvara",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "concert",
+      "date_iso": "2027-01-19T20:00:00",
+      "date_display": "uto, 19. 01. 2027.",
+      "time": "20:00",
+      "link": "https://mochvara.hr/event-detail/6b34f86c7036e7fac810f027/",
+      "source": "Mochvara",
+      "is_new": true,
+      "first_seen": "2026-12-31T12:01:21.501Z"
     },
     {
       "id": "03a34fc344",
