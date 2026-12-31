@@ -1,9 +1,17 @@
 {
-  "generated_at": "2026-12-31T10:01:28.691Z",
+  "generated_at": "2026-12-31T11:01:30.729Z",
   "stats": {
     "muzika.hr": {
       "ok": true,
       "count": 25
+    },
+    "Tvornica": {
+      "ok": true,
+      "count": 1
+    },
+    "Gavella": {
+      "ok": true,
+      "count": 41
     },
     "Lisinski": {
       "ok": true,
@@ -13,23 +21,15 @@
       "ok": true,
       "count": 13
     },
-    "Gavella": {
+    "Komedija": {
       "ok": true,
-      "count": 41
-    },
-    "Tvornica": {
-      "ok": true,
-      "count": 1
+      "count": 0
     },
     "ZeKaeM": {
       "ok": true,
       "count": 1
     },
-    "Komedija": {
-      "ok": true,
-      "count": 0
-    },
-    "Kerempuh": {
+    "Pogon": {
       "ok": true,
       "count": 0
     },
@@ -37,7 +37,7 @@
       "ok": true,
       "count": 132
     },
-    "Pogon": {
+    "Kerempuh": {
       "ok": true,
       "count": 0
     },
@@ -1171,6 +1171,21 @@
       "source": "HNK Zagreb",
       "is_new": false,
       "first_seen": "2026-10-22T09:01:28.413Z"
+    },
+    {
+      "id": "e64d629e4b",
+      "title": "Dirty Dancing – 80’s party",
+      "venue": "Mochvara",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "concert",
+      "date_iso": "2027-01-16T22:00:00",
+      "date_display": "sub, 16. 01. 2027.",
+      "time": "22:00",
+      "link": "https://mochvara.hr/event-detail/6b363209256b02254ddb7f50/",
+      "source": "Mochvara",
+      "is_new": true,
+      "first_seen": "2026-12-31T11:01:30.729Z"
     },
     {
       "id": "b202eb240e",
@@ -4507,5 +4522,5 @@
       "first_seen": "2026-12-19T22:46:21.619Z"
     }
   ],
-  "new_count": 2
+  "new_count": 3
 }
