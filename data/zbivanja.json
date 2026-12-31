@@ -1,35 +1,31 @@
 {
-  "generated_at": "2026-12-31T20:43:44.538Z",
+  "generated_at": "2026-12-31T21:01:23.318Z",
   "stats": {
-    "muzika.hr": {
+    "Lisinski": {
       "ok": true,
-      "count": 25
+      "count": 0
+    },
+    "Gavella": {
+      "ok": true,
+      "count": 41
     },
     "Mochvara": {
       "ok": true,
       "count": 13
     },
-    "Lisinski": {
-      "ok": true,
-      "count": 0
-    },
     "Tvornica": {
       "ok": true,
       "count": 1
     },
-    "Gavella": {
+    "muzika.hr": {
       "ok": true,
-      "count": 41
+      "count": 25
     },
     "ZeKaeM": {
       "ok": true,
       "count": 1
     },
     "Komedija": {
-      "ok": true,
-      "count": 0
-    },
-    "Pogon": {
       "ok": true,
       "count": 0
     },
@@ -44,24 +40,13 @@
     "Trešnja": {
       "ok": true,
       "count": 0
+    },
+    "Pogon": {
+      "ok": false,
+      "error": "The operation was aborted due to timeout"
     }
   },
   "concerts": [
-    {
-      "id": "13fe9ec4f6",
-      "title": "Kries",
-      "venue": "Vintage Industrial Bar Savska ulica 160",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "concert",
-      "date_iso": "2026-12-16T21:00:00",
-      "date_display": "sri, 16. 12. 2026.",
-      "time": "21:00",
-      "link": "https://www.muzika.hr/event/kries-zagreb-2026/",
-      "source": "muzika.hr",
-      "is_new": false,
-      "first_seen": "2026-12-09T10:01:21.375Z"
-    },
     {
       "id": "5d9e8be306",
       "title": "Avatar",
