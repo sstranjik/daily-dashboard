@@ -1,13 +1,21 @@
 {
-  "generated_at": "2026-12-30T21:01:35.979Z",
+  "generated_at": "2026-12-31T06:01:26.457Z",
   "stats": {
-    "Mochvara": {
+    "Lisinski": {
       "ok": true,
       "count": 0
     },
-    "Pogon": {
+    "Mochvara": {
       "ok": true,
-      "count": 0
+      "count": 13
+    },
+    "Gavella": {
+      "ok": true,
+      "count": 41
+    },
+    "Tvornica": {
+      "ok": true,
+      "count": 1
     },
     "muzika.hr": {
       "ok": true,
@@ -15,27 +23,7 @@
     },
     "ZeKaeM": {
       "ok": true,
-      "count": 0
-    },
-    "Kerempuh": {
-      "ok": true,
-      "count": 0
-    },
-    "Trešnja": {
-      "ok": true,
-      "count": 0
-    },
-    "Lisinski": {
-      "ok": true,
-      "count": 0
-    },
-    "Tvornica": {
-      "ok": true,
       "count": 1
-    },
-    "Gavella": {
-      "ok": true,
-      "count": 41
     },
     "Komedija": {
       "ok": true,
@@ -43,7 +31,19 @@
     },
     "HNK Zagreb": {
       "ok": true,
-      "count": 134
+      "count": 132
+    },
+    "Kerempuh": {
+      "ok": true,
+      "count": 0
+    },
+    "Pogon": {
+      "ok": true,
+      "count": 0
+    },
+    "Trešnja": {
+      "ok": true,
+      "count": 0
     }
   },
   "concerts": [
@@ -1336,6 +1336,21 @@
       "source": "HNK Zagreb",
       "is_new": false,
       "first_seen": "2026-11-03T12:33:37.704Z"
+    },
+    {
+      "id": "e4b3f9edf6",
+      "title": "Benefit za DHP: AK-47, Loš Primjer, Ponor, Kriva Istina, FNC Diverzant",
+      "venue": "Mochvara",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "concert",
+      "date_iso": "2027-01-23T20:00:00",
+      "date_display": "sub, 23. 01. 2027.",
+      "time": "20:00",
+      "link": "https://mochvara.hr/event-detail/6b2d6cb6953e640170f3f522/",
+      "source": "Mochvara",
+      "is_new": true,
+      "first_seen": "2026-12-31T06:01:26.457Z"
     },
     {
       "id": "ea57113f4c",
@@ -4492,5 +4507,5 @@
       "first_seen": "2026-12-19T22:46:21.619Z"
     }
   ],
-  "new_count": 2
+  "new_count": 3
 }
