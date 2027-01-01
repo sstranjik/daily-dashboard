@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-31T21:01:23.318Z",
+  "generated_at": "2027-01-01T06:01:20.501Z",
   "stats": {
-    "Lisinski": {
+    "muzika.hr": {
       "ok": true,
-      "count": 0
-    },
-    "Gavella": {
-      "ok": true,
-      "count": 41
+      "count": 25
     },
     "Mochvara": {
       "ok": true,
-      "count": 13
+      "count": 12
+    },
+    "Lisinski": {
+      "ok": true,
+      "count": 0
     },
     "Tvornica": {
       "ok": true,
       "count": 1
     },
-    "muzika.hr": {
+    "Gavella": {
       "ok": true,
-      "count": 25
+      "count": 41
     },
     "ZeKaeM": {
       "ok": true,
@@ -29,39 +29,24 @@
       "ok": true,
       "count": 0
     },
+    "Pogon": {
+      "ok": true,
+      "count": 0
+    },
     "Kerempuh": {
       "ok": true,
       "count": 0
     },
     "HNK Zagreb": {
       "ok": true,
-      "count": 132
+      "count": 131
     },
     "Trešnja": {
       "ok": true,
       "count": 0
-    },
-    "Pogon": {
-      "ok": false,
-      "error": "The operation was aborted due to timeout"
     }
   },
   "concerts": [
-    {
-      "id": "5d9e8be306",
-      "title": "Avatar",
-      "venue": "Grada Vukovara 68",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "concert",
-      "date_iso": "2026-12-17T00:00:00",
-      "date_display": "čet, 17. 12. 2026.",
-      "time": null,
-      "link": "https://www.muzika.hr/event/avatar/",
-      "source": "muzika.hr",
-      "is_new": false,
-      "first_seen": "2026-11-24T03:05:14.109Z"
-    },
     {
       "id": "ce1487c474",
       "title": "Lika Kolorado",
@@ -2253,6 +2238,21 @@
       "first_seen": "2026-12-30T17:01:24.697Z"
     },
     {
+      "id": "15144c22a2",
+      "title": "Luky u Tvornici kulture 25 godina albuma Ararita",
+      "venue": "Ararita Tvornica kulture Šubićeva 2",
+      "city": "Zagreb",
+      "country": "HR",
+      "category": "concert",
+      "date_iso": "2027-04-10T20:00:00",
+      "date_display": "sub, 10. 04. 2027.",
+      "time": "20:00",
+      "link": "https://www.muzika.hr/event/luky-u-tvornici-kulture-25-godina-albuma-ararita/",
+      "source": "muzika.hr",
+      "is_new": true,
+      "first_seen": "2027-01-01T06:01:20.501Z"
+    },
+    {
       "id": "3b23e0a273",
       "title": "Agriculture Ponedjeljak 12.4.2027.",
       "venue": "Mochvara",
@@ -2554,21 +2554,6 @@
     }
   ],
   "theater": [
-    {
-      "id": "b214a0d46e",
-      "title": "Kockar",
-      "venue": "Gavella",
-      "city": "Zagreb",
-      "country": "HR",
-      "category": "theater",
-      "date_iso": "2026-12-17T00:00:00",
-      "date_display": "čet, 17. 12. 2026.",
-      "time": null,
-      "link": "https://www.gavella.hr/predstave/aktualne-predstave/kockar",
-      "source": "Gavella",
-      "is_new": false,
-      "first_seen": "2026-10-21T12:01:27.419Z"
-    },
     {
       "id": "193a2d3664",
       "title": "Kockar",
@@ -4507,5 +4492,5 @@
       "first_seen": "2026-12-19T22:46:21.619Z"
     }
   ],
-  "new_count": 2
+  "new_count": 3
 }
