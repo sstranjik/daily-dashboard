@@ -1,22 +1,22 @@
 {
   "version": 2,
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T12:51:39.654Z",
-  "date_hr": "Četvrtak, 31. prosinca 2026.",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T06:02:24.539Z",
+  "date_hr": "Petak, 1. siječnja 2027.",
   "weather": {
     "icon": "🌦️",
-    "summary": "9–15°C, pljuskovi",
+    "summary": "5–11°C, pljuskovi · 2.4 mm",
     "alerts": []
   },
   "fuel": {
-    "current_date": "31.12.2026",
+    "current_date": "01.01.2027",
     "eurodiesel": [
       {
-        "company": "Coral Croatia",
-        "price": 1.67
+        "company": "Adria Oil",
+        "price": 1.69
       },
       {
-        "company": "Adria Oil",
+        "company": "Coral Croatia",
         "price": 1.69
       },
       {
@@ -63,46 +63,46 @@
     "upcoming_premium": null
   },
   "market": {
-    "updated_at": "2026-12-31T12:51:39.654Z",
-    "btc_usd": 50949,
-    "btc_eur": 48139,
-    "btc_change_24h": 4.71,
-    "usd_eur": 0.9431
+    "updated_at": "2027-01-01T06:02:24.539Z",
+    "btc_usd": 49117,
+    "btc_eur": 46578,
+    "btc_change_24h": -4.37,
+    "usd_eur": 0.9459
   },
   "ai_news": [
     {
-      "title": "Anthropic limits zero data retention on Opus 5.6, angering some customers",
-      "link": "https://thenextweb.com/news/anthropic-opus-5-6-data-retention-business-customers",
-      "source": "The Next Web"
+      "title": "The AI graveyard: a running list of projects and startups that didn&#8217;t make it",
+      "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "source": "TechCrunch AI"
     },
     {
-      "title": "Musk disputes report on SpaceX’s use of Claude to train Grok",
-      "link": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation",
-      "source": "The Next Web"
-    },
-    {
-      "title": "Why AI agents need real-time data",
-      "link": "https://thenextweb.com/news/why-ai-agents-need-real-time-data",
-      "source": "The Next Web"
-    },
-    {
-      "title": "Novi udar na AI industriju: Nakon krađe Googleova koda, otkriveni napadi na Anthropic",
-      "link": "https://www.tportal.hr/tehno/clanak/novi-udar-na-ai-industriju-nakon-krade-googleova-koda-otkriveni-napadi-na-anthropic-20261231",
-      "source": "Tportal"
-    },
-    {
-      "title": "Vedrana Pribičević: Tko kontrolira AI agente koji potajno upravljaju svjetskim kapitalom?",
-      "link": "https://mreza.bug.hr/video/vedrana-pribicevic-tko-kontrolira-ai-agente-koji-potajno-upravljaju-svjetskim-65566",
+      "title": "Europske tvrtke okreću leđa Amerikancima, francuski Mistral profitira",
+      "link": "https://mreza.bug.hr/umjetna-inteligencija/europske-tvrtke-okrecu-ledja-amerikancima-francuski-mistral-profitira-65560",
       "source": "Bug.hr"
+    },
+    {
+      "title": "AI agents find a 26-year-old Linux flaw that gives any user full control",
+      "link": "https://thenextweb.com/news/glibc-flaw-ai-agents-linux-wakefield",
+      "source": "The Next Web"
+    },
+    {
+      "title": "The SEC kept asking Anthropic about its AI computing deals before the IPO",
+      "link": "https://thenextweb.com/news/anthropic-computing-deals-sec-six-letters-ipo",
+      "source": "The Next Web"
+    },
+    {
+      "title": "Claude’s Mac app sent chat titles to an outside firm, researcher says",
+      "link": "https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy",
+      "source": "The Next Web"
     }
   ],
   "micro_tips": {
     "vscode": {
-      "tip": "Selektiraj sva pojavljivanja trenutne riječi",
-      "keys": "Ctrl+Shift+L"
+      "tip": "Command Palette: brzi pristup svim komandama",
+      "keys": "Ctrl+Shift+P"
     },
-    "sql": "Partial index s WHERE klauzulom smanjuje veličinu i ubrzava specifična filtriranja",
-    "oracle": "LISTAGG(col, ',') WITHIN GROUP (ORDER BY col) konkatenira u jedan string",
-    "regex": "(?<ime>\\d{4}) named group — referenciraj s \\k<ime> ili $<ime> u replace"
+    "sql": "Nikad SELECT * u produkciji — navedi kolone, manji I/O i bolji cache plan",
+    "oracle": "/*+ PARALLEL(t 4) */ paralelno izvršavanje querija na N thread-ova",
+    "regex": "(?:group) non-capturing group: grupiraj bez pamćenja za veće performanse"
   }
 }
