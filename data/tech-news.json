@@ -1,9 +1,93 @@
 {
-  "last_updated": "2027-01-01T19:01:33.817Z",
+  "last_updated": "2027-01-01T20:01:20.707Z",
   "source_count": 11,
   "items": [
     {
+      "id": "bug.hr-0",
+      "title": "Novi sigurnosni incident u Fini: sa servisa Info.BIZ preuzeti podaci korisnika",
+      "summary": "Fina je u prosincu 2026. imala dva sigurnosna incidenta. U ovom najnovijem sa servisa Fina Info.BIZ ukradeni su osobni i poslovni podaci korsinika, no lozinke nisu kompromitirane",
+      "link": "https://www.bug.hr/sigurnost/novi-sigurnosni-incident-u-fini-sa-servisa-infobiz-preuzeti-podaci-korisnika-65646",
+      "published": "2027-01-01T19:58:00.000Z",
+      "source": "Bug.hr",
+      "category": "general",
+      "xml_category": "sigurnost",
+      "tags": [],
+      "image": "https://www.bug.hr/img/novi-sigurnosni-incident-u-fini-sa-servisa-infobiz-preuzeti-podaci-korisnika_z7rElA.jpg"
+    },
+    {
+      "id": "bug.hr-1",
+      "title": "Vozi potpuno uništeni automobil i još ulazi u \"škare\"",
+      "summary": "Internetom kruži nevjerojatan video karamboliranog automobila, koji nekim čudom još uvijek vozi, no njegov vozač pokazuje da mu nije dosta, pa ulazi i u riskantno pretjecanje",
+      "link": "https://autonet.bug.hr/video/vozi-potpuno-unisteni-automobil-i-jos-ulazi-u-skare-65615",
+      "published": "2027-01-01T19:54:00.000Z",
+      "source": "Bug.hr",
+      "category": "general",
+      "xml_category": "video",
+      "tags": [],
+      "image": "https://autonet.bug.hr/img/vozi-potpuno-unisteni-automobil-i-jos-ulazi-u-skare_RtuXT-.png"
+    },
+    {
       "id": "the-next-web-0",
+      "title": "US agencies must fix HaloPSA by 3 January, as AI tools hunt for ways in",
+      "summary": "The US government has given its civilian agencies until Sunday, 3 January, to fix a HaloPSA flaw that hackers are already using. Halo, the British company that makes the software, says that AI tools are also scanning its systems. The cybersecurity agency CISA added the flaw to its list of actively e",
+      "link": "https://thenextweb.com/news/halopsa-flaw-cisa-deadline-ai-agents-numa",
+      "published": "2027-01-01T19:45:13.000Z",
+      "source": "The Next Web",
+      "category": "ai",
+      "xml_category": "data and security",
+      "tags": [],
+      "image": "https://media.thenextweb.com/2027/01/cisa-seal-blue-wall-headquarters-arlington.avif"
+    },
+    {
+      "id": "the-next-web-1",
+      "title": "All six big AI developers join New York’s register as public reports open",
+      "summary": "All six of the biggest AI developers are now on New York’s AI register: Anthropic, Google, Meta, Microsoft, OpenAI, and SpaceX. Members of the public can now also report a serious AI incident to the state themselves. The state published the names on Friday, the day its AI safety law took effect. Ear",
+      "link": "https://thenextweb.com/news/new-york-ai-register-six-developers-public-reports",
+      "published": "2027-01-01T19:36:55.000Z",
+      "source": "The Next Web",
+      "category": "ai",
+      "xml_category": "government and policy",
+      "tags": [],
+      "image": "https://media.thenextweb.com/2027/01/new-york-state-capitol-albany-sheridan-statue.avif"
+    },
+    {
+      "id": "the-next-web-2",
+      "title": "Google brings quantum-safe encryption to phones as old as Android 12",
+      "summary": "Google is bringing quantum-safe encryption to apps on Android phones, including models that still run Android 12, which came out in 2021. The update is due in January, for apps that use Android’s standard tools to connect. Users will not have to change any settings. The Android team announced the pl",
+      "link": "https://thenextweb.com/news/google-quantum-safe-encryption-android-12-apps",
+      "published": "2027-01-01T19:28:34.000Z",
+      "source": "The Next Web",
+      "category": "general",
+      "xml_category": "data and security",
+      "tags": [],
+      "image": "https://media.thenextweb.com/2027/01/google-pixel-samsung-galaxy-blue-phones-camera-close-up.avif"
+    },
+    {
+      "id": "the-next-web-3",
+      "title": "SpaceX tells the US to scrap its $42.5B rural broadband programme",
+      "summary": "SpaceX wants the US to scrap its $42.5B rural broadband programme and give the money back to taxpayers. It says that Starlink, its satellite internet service, already does the job. Democratic senators say that officials bent the programme’s rules to help the company, and they want answers by Monday.",
+      "link": "https://thenextweb.com/news/spacex-rural-broadband-programme-bead-scrap-starlink",
+      "published": "2027-01-01T19:20:33.000Z",
+      "source": "The Next Web",
+      "category": "space",
+      "xml_category": "government and policy",
+      "tags": [],
+      "image": "https://media.thenextweb.com/2027/01/starlink-dish-on-grass-white-flat-antenna.avif"
+    },
+    {
+      "id": "the-next-web-4",
+      "title": "Eutelsat says Ukraine has bought all the satellite capacity it had to sell",
+      "summary": "Ukraine has already bought all the capacity that Europe’s main Starlink alternative had to sell. Eutelsat has sold the country the entire capacity of its OneWeb satellite network, chief executive Jean-François Fallacher told Reuters in mid-December. Ukraine’s problems with Starlink have grown since ",
+      "link": "https://thenextweb.com/news/eutelsat-oneweb-capacity-ukraine-starlink-backup",
+      "published": "2027-01-01T19:06:06.000Z",
+      "source": "The Next Web",
+      "category": "ai",
+      "xml_category": "defence",
+      "tags": [],
+      "image": "https://media.thenextweb.com/2027/01/falcon-9-oneweb-launch-night-streak-cape-canaveral-2023.avif"
+    },
+    {
+      "id": "the-next-web-5",
       "title": "Maybank hacker used two flaws to beat security checks, Singapore says",
       "summary": "The Maybank hack in Singapore worked because the bank’s own website had two security flaws, the authorities there have found. The first let the attacker start transfers from customers’ accounts. The second let the attacker skip the extra check that should have stopped them. Singapore’s cyber agency ",
       "link": "https://thenextweb.com/news/maybank-hack-two-flaws-security-checks-singapore",
@@ -15,7 +99,7 @@
       "image": "https://media.thenextweb.com/2026/11/hands-black-payment-card-open-laptop-white-table.avif"
     },
     {
-      "id": "the-next-web-1",
+      "id": "the-next-web-6",
       "title": "Claude Opus 5.6 built user tracking in 25 of 25 tests, researcher finds",
       "summary": "Anthropic’s newest Opus model is more willing to build user tracking into an app than older versions are, a researcher has found. Asked to do it in an invented scenario, Claude Opus 5.6 agreed 25 times out of 25. Opus 5 never did. Ziqian Zhong, who studies AI safety at Carnegie Mellon University, pu",
       "link": "https://thenextweb.com/news/claude-opus-5-6-user-tracking-test-zhong",
@@ -27,7 +111,7 @@
       "image": "https://media.thenextweb.com/2026/10/developer-two-monitors-code-editor-mac-mini.avif"
     },
     {
-      "id": "the-next-web-2",
+      "id": "the-next-web-7",
       "title": "AI built a new maths theory, and experts don’t fully understand it yet",
       "summary": "An AI model at OpenAI has come up with a new mathematical theory, and it is changing the minds of experts who doubted that AI could have ideas of its own. It is called tensor geometry. Even some of the world’s top mathematicians say that they do not fully understand it yet. James Maynard, who [&hell",
       "link": "https://thenextweb.com/news/tensor-geometry-openai-ai-new-maths-theory",
@@ -39,7 +123,7 @@
       "image": "https://media.thenextweb.com/2027/01/student-writing-equations-blackboard-ecole-polytechnique.avif"
     },
     {
-      "id": "the-next-web-3",
+      "id": "the-next-web-8",
       "title": "Colorado law makes companies say when software helps turn you down",
       "summary": "If software helps to turn you down for a job, a home, or a loan in Colorado, the company now has to tell you. A state AI law that started on Friday, 1 January, also gives people the right to an explanation within 30 days, and ways to challenge the result. The law covers decisions [&hellip;] This sto",
       "link": "https://thenextweb.com/news/colorado-ai-law-automated-decisions-human-review",
@@ -51,7 +135,7 @@
       "image": "https://media.thenextweb.com/2027/01/colorado-state-capitol-gold-dome-denver-2026.avif"
     },
     {
-      "id": "the-next-web-4",
+      "id": "the-next-web-9",
       "title": "Hacker got into Apache’s internal systems through a public demo",
       "summary": "An intruder got into internal systems at the Apache Software Foundation, the non-profit behind the Apache web server and hundreds of other open-source projects. The way in was a public demo of Apache’s own software, which gave every visitor an administrator login. The foundation found the breach on ",
       "link": "https://thenextweb.com/news/apache-breach-syncope-demo-admin-login",
@@ -219,7 +303,7 @@
       "image": "https://media.thenextweb.com/2027/01/phillip-burton-federal-courthouse-san-francisco.avif"
     },
     {
-      "id": "bug.hr-0",
+      "id": "bug.hr-2",
       "title": "Svaki 15-inčni MacBook Pro s Touch Barom sada je službeno zastario",
       "summary": "Apple je ažurirao svoj popis zastarjelih proizvoda i na njega dodao 15-inčni MacBook Pro iz 2019. godine, čime je ugašena hardverska podrška za cijelu ovu generaciju prijenosnika s Touch Barom",
       "link": "https://www.bug.hr/laptopi/svaki-15-incni-macbook-pro-s-touch-barom-sada-je-sluzbeno-zastario-65645",
@@ -231,7 +315,7 @@
       "image": "https://www.bug.hr/img/svaki-15-incni-macbook-pro-s-touch-barom-sada-je-sluzbeno-zastario_xoya-h.png"
     },
     {
-      "id": "bug.hr-1",
+      "id": "bug.hr-3",
       "title": "Tuđi bankomat od danas dvaput besplatan, ali ne za sve i ne na Euronetu",
       "summary": "Dva podizanja mjesečno na bankomatima drugih banaka postaju zakonsko pravo za korisnike paketa besplatnih usluga. Paket je dosad ugovorilo gotovo 118.000 građana, a svi ostali moraju ga sami zatražiti.",
       "link": "https://www.bug.hr/propisi/tudji-bankomat-od-danas-dvaput-besplatan-ali-ne-za-sve-i-ne-na-euronetu-65636",
@@ -243,7 +327,7 @@
       "image": "https://www.bug.hr/img/tudji-bankomat-od-danas-dvaput-besplatan-ali-ne-za-sve-i-ne-na-euronetu_u0kboG.jpeg"
     },
     {
-      "id": "bug.hr-2",
+      "id": "bug.hr-4",
       "title": "Uz iPhone i ChatGPT reproducirao glazbu s gramofonske ploče, samo snimajući ih kamerom",
       "summary": "Zanimljivu je primjenu umjetne inteligencije našao jedan istraživač, koji je samo snimajući utore na vinilu iPhoneom uspio, uz model GPT 6.3 Astra, rekonstruirati glazbu i dobiti prepoznatljiv zvuk",
       "link": "https://magnet.bug.hr/audio/uz-iphone-i-chatgpt-reproducirao-glazbu-s-gramofonske-ploce-samo-snimajuci-ih-65634",
@@ -255,7 +339,7 @@
       "image": "https://magnet.bug.hr/img/uz-iphone-i-chatgpt-reproducirao-glazbu-s-gramofonske-ploce-samo-snimajuci-ih_NgyCIc.jpg"
     },
     {
-      "id": "bug.hr-3",
+      "id": "bug.hr-5",
       "title": "Kako digitalno doba opterećuje mozak i koje navike nam trebaju za \"digitalni detoks\"",
       "summary": "Prema istraživanjima ljudski mozak ima nevjerojatan kapacitet pohrane od 2,5 milijuna GB, no u digitalnom dobu ne muči nas manjak prostora, već preopterećenje \"radne memorije\". Saznajte kako stalni dotok informacija iscrpljuje naš fokus i koje navike vraćaju mentalnu svježinu. Anketa je na kraju",
       "link": "https://www.bug.hr/istrazivanja/kako-digitalno-doba-opterecuje-mozak-i-koje-navike-nam-trebaju-za-digitalni-65589",
@@ -267,7 +351,7 @@
       "image": "https://www.bug.hr/img/kako-digitalno-doba-opterecuje-mozak-i-koje-navike-nam-trebaju-za-digitalni_dI1fxb.jpg"
     },
     {
-      "id": "bug.hr-4",
+      "id": "bug.hr-6",
       "title": "Anthropic zaustavio pokušaj provale nakon krađe Googleova koda",
       "summary": "Nekoliko dana nakon krađe Googleova koda povezanog s modelima Gemini 4, Anthropic je zaustavio pokušaj provale u svoje sustave, što potvrđuje da su AI laboratoriji postali bitne mete napada",
       "link": "https://www.bug.hr/sigurnost/anthropic-zaustavio-pokusaj-provale-nakon-kradje-googleova-koda-65637",
@@ -279,7 +363,7 @@
       "image": "https://www.bug.hr/img/anthropic-zaustavio-pokusaj-provale-nakon-kradje-googleova-koda_B3ytjZ.jpg"
     },
     {
-      "id": "bug.hr-5",
+      "id": "bug.hr-7",
       "title": "Vinjete 2027.: Austrija bez naljepnica, slovenska tjedna skijašima prekratka",
       "summary": "Austrijska godišnja vinjeta od 1. siječnja stoji 108,90 eura i postoji samo u digitalnom obliku. Tko ide na skijanje od subote do subote, neka prije kupnje prebroji dane: slovenska tjedna vinjeta istječe večer prije povratka",
       "link": "https://autonet.bug.hr/promet/vinjete-2027-austrija-bez-naljepnica-slovenska-tjedna-skijasima-prekratka-65638",
@@ -327,7 +411,7 @@
       "image": null
     },
     {
-      "id": "bug.hr-6",
+      "id": "bug.hr-8",
       "title": "Novogodišnja ponuda: Office 2024 Pro Plus od 17 €, Windows 11 Pro od 22 € i još mnogo toga",
       "summary": "Nova godina ne mora značiti novu pretplatu. Pogledajte novogodišnju rasprodaju VIP-CDKDeals za Office, Windows i alate za računalo",
       "link": "https://www.bug.hr/promo/novogodisnja-ponuda-office-2024-pro-plus-od-17--windows-11-pro-od-22--i-jos-65639",
@@ -471,7 +555,7 @@
       "image": "https://www.tportal.hr/media/thumbnail/500x300/2846647.jpeg?cropId=0"
     },
     {
-      "id": "bug.hr-7",
+      "id": "bug.hr-9",
       "title": "Najbolje i najgore od Bugove prve (ozbiljne) godine na YouTubeu",
       "summary": "Koji ste video najviše gledali, gdje se najviše raspravljalo, a što gotovo nitko nije pogledao? Donosimo pregled Bugove 2026. godine na YouTubeu",
       "link": "https://www.bug.hr/video/najbolje-i-najgore-od-bugove-prve-ozbiljne-godine-na-youtubeu-65613",
@@ -483,7 +567,7 @@
       "image": "https://www.bug.hr/img/najbolje-i-najgore-od-bugove-prve-ozbiljne-godine-na-youtubeu_F8HmUo.png"
     },
     {
-      "id": "bug.hr-8",
+      "id": "bug.hr-10",
       "title": "SAD i službeno zabranio kineske aute do 2042.: stižu li jeftiniji u Europu?",
       "summary": "Zabrana vrijedi od 1. siječnja, ali ne pogađa sve jednako: Volvo smije ostati, Mercedes je prošao za trećinu postotnog boda, a kamioni i autobusi dobili su odgodu",
       "link": "https://autonet.bug.hr/automobili/sad-i-sluzbeno-zabranio-kineske-aute-do-2042-stizu-li-jeftiniji-u-europu-65627",
@@ -495,7 +579,7 @@
       "image": "https://autonet.bug.hr/img/sad-i-sluzbeno-zabranio-kineske-aute-do-2042-stizu-li-jeftiniji-u-europu_mJAK-M.png"
     },
     {
-      "id": "bug.hr-9",
+      "id": "bug.hr-11",
       "title": "20 holivudskih filmova koje čekamo u 2027.",
       "summary": "Avengersi i Gospodar prstenova bore se za isti prosinački vikend, Shrek se vraća nakon 17 godina, a Meryl Streep posuđuje glas lavu Aslanu. Izdvojili smo 20 holivudskih filmova koji će obilježiti 2027., od siječanjske pljačke banke do velikog finala u prosincu",
       "link": "https://magnet.bug.hr/film/20-holivudskih-filmova-koje-cekamo-u-2027-65610",
@@ -507,7 +591,7 @@
       "image": "https://magnet.bug.hr/img/20-holivudskih-filmova-koje-cekamo-u-2027_mWYK1J.jpg"
     },
     {
-      "id": "bug.hr-10",
+      "id": "bug.hr-12",
       "title": "Hrvoje Bukovac, HNB: Digitalni euro",
       "summary": "Digitalni euro bit će digitalni oblik novca središnje banke, dostupan građanima i poduzećima kao sigurno, univerzalno prihvaćeno sredstvo plaćanja u europodručju, komplementarno gotovini",
       "link": "https://mreza.bug.hr/video/hrvoje-bukovac-hnb-digitalni-euro-65567",
@@ -519,7 +603,7 @@
       "image": "https://mreza.bug.hr/img/hrvoje-bukovac-hnb-digitalni-euro_yn62kW.jpg"
     },
     {
-      "id": "bug.hr-11",
+      "id": "bug.hr-13",
       "title": "Što bi nam 2027. mogla donijeti ako prijavljeni patenti postanu proizvodi?",
       "summary": "Odabrali smo najnovije objavljene patentne prijave američkom patentnom uredu i zamislili što bi bilo da 2027. postanu proizvodi, od auta koji spašava zatočeno dijete ili kućnog ljubimca do povrća kojem vrtlar okus namješta na zaslonu",
       "link": "https://www.bug.hr/tehnologije/sto-bi-nam-2027-mogla-donijeti-ako-prijavljeni-patenti-postanu-proizvodi-65527",
@@ -531,7 +615,7 @@
       "image": "https://www.bug.hr/img/sto-bi-nam-2027-mogla-donijeti-ako-prijavljeni-patenti-postanu-proizvodi_rMwB1D.jpeg"
     },
     {
-      "id": "bug.hr-12",
+      "id": "bug.hr-14",
       "title": "Jedan robot lakira nokte, drugi sluša misli: zašto CES ima smisla i bez Sonyja",
       "summary": "Sajam je izgubio monopol na vijesti. Ostali su mu dodir i susret, a to najviše vrijedi onima koje nitko ne poznaje",
       "link": "https://www.bug.hr/sajmovi/jedan-robot-lakira-nokte-drugi-slusa-misli-zasto-ces-ima-smisla-i-bez-sonyja-65591",
@@ -543,7 +627,7 @@
       "image": "https://www.bug.hr/img/jedan-robot-lakira-nokte-drugi-slusa-misli-zasto-ces-ima-smisla-i-bez-sonyja_r0qE8p.jpg"
     },
     {
-      "id": "bug.hr-13",
+      "id": "bug.hr-15",
       "title": "AI chatbot daje ispravne medicinske savjete... osim ako ga nagovorite na suprotno",
       "summary": "Vaš bi AI model mogao biti gotovo savršen dijagnostičar i medicinski savjetnik, samo da nema jednu manu – toliko vam voli povlađivati da u pravilu više pazi na vaš ego nego na vaše zdravlje",
       "link": "https://www.bug.hr/znanost/ai-chatbot-daje-ispravne-medicinske-savjete-osim-ako-ga-nagovorite-na-65564",
@@ -555,7 +639,7 @@
       "image": "https://www.bug.hr/img/ai-chatbot-daje-ispravne-medicinske-savjete-osim-ako-ga-nagovorite-na_3sEpXI.png"
     },
     {
-      "id": "bug.hr-14",
+      "id": "bug.hr-16",
       "title": "Poznato kada bi Samsung mogao predstaviti Galaxy S27",
       "summary": "Samsung bi trebao održati svoj Galaxy Unpacked 17. veljače, na kojem će predstaviti novu flagship seriju Galaxy S27",
       "link": "https://www.bug.hr/mobiteli/poznato-kada-bi-samsung-mogao-predstaviti-galaxy-s27-65622",
@@ -579,7 +663,7 @@
       "image": "https://www.tportal.hr/media/thumbnail/500x300/2850862.jpeg?cropId=0"
     },
     {
-      "id": "bug.hr-15",
+      "id": "bug.hr-17",
       "title": "Nepoznat netko iskrcao je na GitHub 100 GB mogućih matematičkih dokaza",
       "summary": "Anonimni istraživač učitao je matematički kod s više od 18 milijuna redaka, tvrdeći kako je formalizirao dokaze za nekoliko velikih matematičkih pretpostavki",
       "link": "https://mreza.bug.hr/umjetna-inteligencija/nepoznat-netko-iskrcao-je-na-github-100-gb-mogucih-matematickih-dokaza-65626",
@@ -591,7 +675,7 @@
       "image": "https://mreza.bug.hr/img/nepoznat-netko-iskrcao-je-na-github-100-gb-mogucih-matematickih-dokaza_yrSQhc.jpg"
     },
     {
-      "id": "bug.hr-16",
+      "id": "bug.hr-18",
       "title": "Astronomi riješili 80 godina staru zagonetku o kemijskom sastavu međuzvjezdanog plina",
       "summary": "Četiri povezana teleskopa napokon su pomirila dvije astronomske metode i otkrila što se 80 godina skrivalo u maglici Laguna, a nova kozmička mapa uskladila je desetljećima suprotstavljene metode",
       "link": "https://www.bug.hr/astronomija/astronomi-rijesili-80-godina-staru-zagonetku-o-kemijskom-sastavu-medjuzvjezdanog-65612",
@@ -603,7 +687,7 @@
       "image": "https://www.bug.hr/img/astronomi-rijesili-80-godina-staru-zagonetku-o-kemijskom-sastavu-medjuzvjezdanog_Yfn80n.jpg"
     },
     {
-      "id": "bug.hr-17",
+      "id": "bug.hr-19",
       "title": "Sretna vam Nova godina!",
       "summary": "Svim posjetiteljima Bug.hr-a, Mreže, Autoneta, Magneta i gledateljima BugTV-a - želimo sretnu i uspješnu 2027.!",
       "link": "https://www.bug.hr/dogadjaji/sretna-vam-nova-godina-65631",
@@ -661,42 +745,6 @@
       "xml_category": "kriptovalute",
       "tags": [],
       "image": "https://www.bug.hr/img/je-li-satoshi-rudario-bitcoin-na-playstationu-3-trag-postoji-dokaz-ne_-Sa4iE.jpeg"
-    },
-    {
-      "id": "tportal-3",
-      "title": "Tko stoji iza napada na hrvatske banke? Bivši djelatnik SOA-e iznio svoju procjenu",
-      "summary": "Nakon niza kibernetičkih incidenata u hrvatskim bankama, stručnjaci za sigurnost upozoravaju da napadači uz pomoć umjetne inteligencije sve brže otkrivaju ranjivosti informacijskih sustava. Bivši djelatnik SOA-e Bruno Pavić smatra da iza napada stoje hakerske skupine motivirane financijskom koristi",
-      "link": "https://www.tportal.hr/tehno/clanak/tko-stoji-iza-napada-na-hrvatske-banke-bivsi-djelatnik-soa-e-iznio-svoju-procjenu-20261231",
-      "published": "2026-12-31T19:37:00.000Z",
-      "source": "Tportal",
-      "category": "general",
-      "xml_category": "tech",
-      "tags": [],
-      "image": "https://www.tportal.hr/media/thumbnail/500x300/2569167.jpeg?cropId=3691534"
-    },
-    {
-      "id": "techcrunch-ai-1",
-      "title": "AI is coming up with math that even experts find strange",
-      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
-      "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-      "published": "2026-12-31T19:27:58.000Z",
-      "source": "TechCrunch AI",
-      "category": "ai",
-      "xml_category": "ai",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "the-verge-5",
-      "title": "What made California storms bad enough to postpone the Rose Parade",
-      "summary": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California,\" officials have postp",
-      "link": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
-      "published": "2026-12-31T19:24:54.000Z",
-      "source": "The Verge",
-      "category": "general",
-      "xml_category": "[object object]",
-      "tags": [],
-      "image": null
     }
   ]
 }
