@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "date": "2027-01-01",
-  "generated_at": "2027-01-01T13:22:27.386Z",
-  "date_hr": "Petak, 1. siječnja 2027.",
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T06:02:21.950Z",
+  "date_hr": "Subota, 2. siječnja 2027.",
   "weather": {
     "icon": "🌦️",
-    "summary": "4–11°C, pljuskovi · 2.4 mm",
+    "summary": "1–11°C, pljuskovi · 34.9 mm, vjetar 28 km/h",
     "alerts": []
   },
   "fuel": {
-    "current_date": "01.01.2027",
+    "current_date": "02.01.2027",
     "eurodiesel": [
       {
         "company": "Adria Oil",
@@ -63,11 +63,11 @@
     "upcoming_premium": null
   },
   "market": {
-    "updated_at": "2027-01-01T13:22:27.386Z",
-    "btc_usd": 49485,
-    "btc_eur": 46927,
-    "btc_change_24h": -2.81,
-    "usd_eur": 0.9459
+    "updated_at": "2027-01-02T06:02:21.950Z",
+    "btc_usd": 46831,
+    "btc_eur": 44370,
+    "btc_change_24h": -4.73,
+    "usd_eur": 0.9468
   },
   "ai_news": [
     {
@@ -76,33 +76,33 @@
       "source": "The Next Web"
     },
     {
-      "title": "AI labs have hired safety auditors, US spy chief says, but few are named",
-      "link": "https://thenextweb.com/news/ai-safety-auditors-hired-clayton-accord-openai-anthropic",
+      "title": "All six big AI developers join New York’s register as public reports open",
+      "link": "https://thenextweb.com/news/new-york-ai-register-six-developers-public-reports",
       "source": "The Next Web"
     },
     {
-      "title": "Anthropic admits Claude sent chat titles to an outside firm for 2.5 years",
-      "link": "https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy",
+      "title": "Claude Opus 5.6 built user tracking in 25 of 25 tests, researcher finds",
+      "link": "https://thenextweb.com/news/claude-opus-5-6-user-tracking-test-zhong",
       "source": "The Next Web"
     },
     {
-      "title": "OpenAI’s gravity proof may settle a 1997 bet against Stephen Hawking",
-      "link": "https://thenextweb.com/news/openais-gravity-proof-may-settle-a-1997-bet-against-stephen-hawking",
+      "title": "Musk says Grok 5 isn’t limited for AI research, but its rules ban rivals",
+      "link": "https://thenextweb.com/news/musk-grok-5-not-nerfed-ai-research-rules-ban-rivals",
       "source": "The Next Web"
     },
     {
-      "title": "OpenAI’s Codex app sent users’ unfinished code even with analytics off",
-      "link": "https://thenextweb.com/news/openai-codex-bug-code-uploads-analytics-off",
-      "source": "The Next Web"
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "The Verge"
     }
   ],
   "micro_tips": {
     "vscode": {
-      "tip": "Command Palette: brzi pristup svim komandama",
-      "keys": "Ctrl+Shift+P"
+      "tip": "Rename Symbol svuda u projektu (refactoring)",
+      "keys": "F2"
     },
-    "sql": "Nikad SELECT * u produkciji — navedi kolone, manji I/O i bolji cache plan",
-    "oracle": "/*+ PARALLEL(t 4) */ paralelno izvršavanje querija na N thread-ova",
-    "regex": "(?:group) non-capturing group: grupiraj bez pamćenja za veće performanse"
+    "sql": "Covering index: uključi sve kolone iz WHERE + SELECT u index pa nema pristupa tablici",
+    "oracle": "/*+ NO_MERGE(v) */ sprječava merging inline viewa s parent queryjem",
+    "regex": "(?=pattern) lookahead: \"iza ovog mora slijediti X\" bez konzumiranja znakova"
   }
 }
